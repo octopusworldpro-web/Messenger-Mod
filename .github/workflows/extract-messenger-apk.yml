@@ -1,0 +1,151 @@
+name: Extract Messenger APK and commit decompiled sources
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "GitHub Release tag containing the Messenger APK"
+        required: true
+        default: "v1.0.0"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: messenger-apk-extract-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  extract-and-decompile:
+    name: Extract APK, decode resources, decompile Java, and commit sources
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download APK from GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          mkdir -p input reports
+          gh release download "$RELEASE_TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --pattern "*.apk" \
+            --dir input
+          mapfile -t APKS < <(find input -maxdepth 1 -type f -name '*.apk' -print)
+          if [ "${#APKS[@]}" -ne 1 ]; then
+            echo "Expected exactly one APK asset in release $RELEASE_TAG; found ${#APKS[@]}." >&2
+            printf '%s\n' "${APKS[@]}" >&2
+            exit 1
+          fi
+          cp "${APKS[0]}" input/messenger.apk
+          test -s input/messenger.apk
+          sha256sum input/messenger.apk | tee reports/sha256.txt
+          echo "RELEASE_TAG=$RELEASE_TAG" >> "$GITHUB_ENV"
+
+      - name: Install Android APK inspection tools
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y default-jre-headless aapt unzip
+
+          APKTOOL_VERSION=2.11.1
+          sudo mkdir -p /opt/apktool
+          sudo curl -fsSL \
+            "https://github.com/iBotPeaches/Apktool/releases/download/v${APKTOOL_VERSION}/apktool_${APKTOOL_VERSION}.jar" \
+            -o /opt/apktool/apktool.jar
+          printf '%s\n' '#!/usr/bin/env bash' 'exec java -jar /opt/apktool/apktool.jar "$@"' \
+            | sudo tee /usr/local/bin/apktool >/dev/null
+          sudo chmod +x /usr/local/bin/apktool
+          apktool --version
+
+          JADX_VERSION=1.5.1
+          gh release download "v${JADX_VERSION}" \
+            --repo skylot/jadx \
+            --pattern "jadx-${JADX_VERSION}.zip" \
+            --dir /tmp
+          mkdir -p /opt/jadx
+          unzip -q "/tmp/jadx-${JADX_VERSION}.zip" -d /opt/jadx
+          echo "/opt/jadx/bin" >> "$GITHUB_PATH"
+
+      - name: Decode APK resources, manifest, and smali
+        run: |
+          set -euo pipefail
+          mkdir -p extracted/messenger
+          apktool d -f input/messenger.apk -o extracted/messenger
+
+      - name: Decompile Java source with JADX
+        run: |
+          set -euo pipefail
+          mkdir -p jadx-source/messenger
+          jadx --show-bad-code --comments-level info -d jadx-source/messenger input/messenger.apk
+          test -d jadx-source/messenger/sources
+
+      - name: Generate APK metadata and file inventory
+        run: |
+          set -euo pipefail
+          unzip -Z1 input/messenger.apk | sort > reports/apk-files.txt
+          {
+            echo "# Messenger APK extraction report"
+            echo
+            echo "- Release tag: `$RELEASE_TAG`"
+            echo "- APK asset: `$(basename "${APKS[0]:-messenger.apk}")`"
+            echo "- Generated: `$(date -u +'%Y-%m-%dT%H:%M:%SZ')`"
+            echo
+            echo "## SHA-256"
+            cat reports/sha256.txt
+            echo
+            echo "## Package and SDK metadata"
+            aapt dump badging input/messenger.apk | grep -E "^(package:|sdkVersion:|targetSdkVersion:|uses-permission:|application-label:)" || true
+            echo
+            echo "## APK contents"
+            echo "- Total entries: $(wc -l < reports/apk-files.txt)"
+            echo "- DEX files:"
+            unzip -Z1 input/messenger.apk | grep -E '^classes([0-9]+)?[.]dex$' | sort || true
+            echo "- Native libraries:"
+            unzip -Z1 input/messenger.apk | grep '^lib/.*[.]so$' | sort || true
+            echo
+            echo "## Decompiled output counts"
+            echo "- JADX Java files: $(find jadx-source/messenger/sources -type f -name '*.java' | wc -l)"
+            echo "- Apktool smali files: $(find extracted/messenger -type f -name '*.smali' | wc -l)"
+          } > reports/EXTRACTION.md
+
+      - name: Commit complete decompiled source trees
+        run: |
+          set -euo pipefail
+          DEST="decompiled/$RELEASE_TAG"
+          mkdir -p "$DEST/apktool" "$DEST/jadx"
+          cp -a extracted/messenger/. "$DEST/apktool/"
+          cp -a jadx-source/messenger/. "$DEST/jadx/"
+          cp reports/EXTRACTION.md reports/sha256.txt reports/apk-files.txt "$DEST/"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+          else
+            git commit -m "Add full decompiled Messenger APK sources for $RELEASE_TAG"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Upload complete extraction bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: messenger-apk-full-extraction-${{ inputs.release_tag }}
+          path: |
+            input/messenger.apk
+            reports/
+            jadx-source/
+            extracted/
+          if-no-files-found: error
+          retention-days: 30
