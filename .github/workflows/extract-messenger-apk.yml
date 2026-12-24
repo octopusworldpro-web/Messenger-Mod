@@ -97,7 +97,7 @@ jobs:
             echo "# Messenger APK extraction report"
             echo
             echo "- Release tag: `$RELEASE_TAG`"
-            echo "- APK asset: `$(basename "${APKS[0]:-messenger.apk}")`"
+            echo "- APK asset: `messenger.apk`"
             echo "- Generated: `$(date -u +'%Y-%m-%dT%H:%M:%SZ')`"
             echo
             echo "## SHA-256"
