@@ -41,7 +41,7 @@ jobs:
           mapfile -t APKS < <(find input -maxdepth 1 -type f -name '*.apk' -print)
           if [ "${#APKS[@]}" -ne 1 ]; then
             echo "Expected exactly one APK asset in release $RELEASE_TAG; found ${#APKS[@]}." >&2
-            printf '%s\n' "${APKS[@]}" >&2
+            printf '%s\\n' "${APKS[@]}" >&2
             exit 1
           fi
           cp "${APKS[0]}" input/messenger.apk
@@ -62,7 +62,7 @@ jobs:
           sudo curl -fsSL \
             "https://github.com/iBotPeaches/Apktool/releases/download/v${APKTOOL_VERSION}/apktool_${APKTOOL_VERSION}.jar" \
             -o /opt/apktool/apktool.jar
-          printf '%s\n' '#!/usr/bin/env bash' 'exec java -jar /opt/apktool/apktool.jar "$@"' \
+          printf '%s\\n' '#!/usr/bin/env bash' 'exec java -jar /opt/apktool/apktool.jar "$@"' \
             | sudo tee /usr/local/bin/apktool >/dev/null
           sudo chmod +x /usr/local/bin/apktool
           apktool --version
@@ -81,51 +81,111 @@ jobs:
           set -euo pipefail
           mkdir -p extracted/messenger
           apktool d -f input/messenger.apk -o extracted/messenger
+          test -s extracted/messenger/AndroidManifest.xml
+          echo "Apktool extraction completed." | tee reports/apktool-status.txt
 
-      - name: Decompile Java source with JADX
+      - name: Decompile Java source with JADX (preserve partial output)
+        id: jadx
+        continue-on-error: true
         run: |
-          set -euo pipefail
+          set -uo pipefail
           mkdir -p jadx-source/messenger
-          jadx --no-res --show-bad-code --comments-level info -d jadx-source/messenger input/messenger.apk
-          test -d jadx-source/messenger/sources
+          set +e
+          jadx --no-res --show-bad-code --comments-level info \
+            -d jadx-source/messenger input/messenger.apk 2>&1 | tee reports/jadx.log
+          JADX_STATUS=${PIPESTATUS[0]}
+          set -e
+          JAVA_COUNT=0
+          if [ -d jadx-source/messenger/sources ]; then
+            JAVA_COUNT=$(find jadx-source/messenger/sources -type f -name '*.java' | wc -l)
+          fi
+          {
+            echo "exit_code=$JADX_STATUS"
+            echo "java_files=$JAVA_COUNT"
+            if [ "$JADX_STATUS" -eq 0 ] && [ "$JAVA_COUNT" -gt 0 ]; then
+              echo "result=completed"
+            elif [ "$JAVA_COUNT" -gt 0 ]; then
+              echo "result=partial"
+            else
+              echo "result=failed_no_java_output"
+            fi
+          } | tee reports/jadx-status.txt
+          # JADX is supplementary: its failure must never discard Apktool's decoded tree.
 
       - name: Generate APK metadata and file inventory
+        if: always()
         run: |
           set -euo pipefail
-          unzip -Z1 input/messenger.apk | sort > reports/apk-files.txt
+          mkdir -p reports
+          if [ -s input/messenger.apk ]; then
+            unzip -Z1 input/messenger.apk | sort > reports/apk-files.txt
+          else
+            : > reports/apk-files.txt
+          fi
+          JAVA_COUNT=0
+          if [ -d jadx-source/messenger/sources ]; then
+            JAVA_COUNT=$(find jadx-source/messenger/sources -type f -name '*.java' | wc -l)
+          fi
+          SMALI_COUNT=0
+          if [ -d extracted/messenger ]; then
+            SMALI_COUNT=$(find extracted/messenger -type f -name '*.smali' | wc -l)
+          fi
           {
             echo "# Messenger APK extraction report"
             echo
-            echo "- Release tag: `$RELEASE_TAG`"
-            echo "- APK asset: `messenger.apk`"
-            echo "- Generated: `$(date -u +'%Y-%m-%dT%H:%M:%SZ')`"
+            echo "- Release tag: ${RELEASE_TAG:-unknown}"
+            echo "- Generated: $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
             echo
-            echo "## SHA-256"
-            cat reports/sha256.txt
+            echo "## APK SHA-256"
+            if [ -f reports/sha256.txt ]; then cat reports/sha256.txt; else echo "APK hash unavailable."; fi
+            echo
+            echo "## Apktool extraction"
+            if [ -f reports/apktool-status.txt ]; then cat reports/apktool-status.txt; else echo "Apktool did not complete."; fi
+            echo
+            echo "## JADX Java decompilation"
+            if [ -f reports/jadx-status.txt ]; then cat reports/jadx-status.txt; else echo "JADX did not run."; fi
             echo
             echo "## Package and SDK metadata"
-            aapt dump badging input/messenger.apk | grep -E "^(package:|sdkVersion:|targetSdkVersion:|uses-permission:|application-label:)" || true
+            if [ -s input/messenger.apk ]; then
+              aapt dump badging input/messenger.apk | grep -E "^(package:|sdkVersion:|targetSdkVersion:|uses-permission:|application-label:)" || true
+            else
+              echo "APK unavailable."
+            fi
             echo
             echo "## APK contents"
             echo "- Total entries: $(wc -l < reports/apk-files.txt)"
             echo "- DEX files:"
-            unzip -Z1 input/messenger.apk | grep -E '^classes([0-9]+)?[.]dex$' | sort || true
+            grep -E '^classes([0-9]+)?[.]dex$' reports/apk-files.txt | sort || true
             echo "- Native libraries:"
-            unzip -Z1 input/messenger.apk | grep '^lib/.*[.]so$' | sort || true
+            grep '^lib/.*[.]so$' reports/apk-files.txt | sort || true
             echo
-            echo "## Decompiled output counts"
-            echo "- JADX Java files: $(find jadx-source/messenger/sources -type f -name '*.java' | wc -l)"
-            echo "- Apktool smali files: $(find extracted/messenger -type f -name '*.smali' | wc -l)"
+            echo "## Extracted output counts"
+            echo "- JADX Java files: $JAVA_COUNT"
+            echo "- Apktool smali files: $SMALI_COUNT"
+            echo
+            echo "Note: JADX status is reported separately. Apktool output is retained even if JADX reports errors."
           } > reports/EXTRACTION.md
 
-      - name: Commit complete decompiled source trees
+      - name: Commit all available extracted source trees
+        if: always()
         run: |
           set -euo pipefail
-          DEST="decompiled/$RELEASE_TAG"
-          mkdir -p "$DEST/apktool" "$DEST/jadx"
-          cp -a extracted/messenger/. "$DEST/apktool/"
-          cp -a jadx-source/messenger/. "$DEST/jadx/"
-          cp reports/EXTRACTION.md reports/sha256.txt reports/apk-files.txt "$DEST/"
+          if [ ! -d extracted/messenger ] && [ ! -d jadx-source/messenger ] && [ ! -d reports ]; then
+            echo "No extraction output exists to commit."
+            exit 0
+          fi
+          DEST="decompiled/${RELEASE_TAG:-unknown}"
+          mkdir -p "$DEST"
+          if [ -d extracted/messenger ]; then
+            mkdir -p "$DEST/apktool"
+            cp -a extracted/messenger/. "$DEST/apktool/"
+          fi
+          if [ -d jadx-source/messenger ]; then
+            mkdir -p "$DEST/jadx"
+            cp -a jadx-source/messenger/. "$DEST/jadx/"
+          fi
+          mkdir -p "$DEST/reports"
+          cp -a reports/. "$DEST/reports/"
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -133,19 +193,20 @@ jobs:
           if git diff --cached --quiet; then
             echo "No source changes to commit."
           else
-            git commit -m "Add full decompiled Messenger APK sources for $RELEASE_TAG"
+            git commit -m "Add extracted Messenger APK sources for ${RELEASE_TAG:-unknown}"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
 
       - name: Upload complete extraction bundle
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: messenger-apk-full-extraction-${{ inputs.release_tag }}
           path: |
-            input/messenger.apk
+            input/
             reports/
             jadx-source/
             extracted/
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 30
