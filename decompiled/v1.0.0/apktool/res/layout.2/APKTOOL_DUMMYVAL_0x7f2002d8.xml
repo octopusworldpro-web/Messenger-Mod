@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.mapbox.mapboxsdk.maps.widgets.CompassView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0470" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" />
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0aa4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" />
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b014e" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:contentDescription="@null" />
+</merge>

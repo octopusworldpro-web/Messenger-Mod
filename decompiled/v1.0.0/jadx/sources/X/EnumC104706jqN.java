@@ -1,0 +1,286 @@
+package X;
+
+import com.oculus.settings.SettingsSyncData;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.jqN, reason: case insensitive filesystem */
+/* loaded from: classes17.dex */
+public final class EnumC104706jqN implements C0A1 {
+    public static final /* synthetic */ EnumC104706jqN[] A00;
+    public static final EnumC104706jqN A01;
+    public static final EnumC104706jqN A02;
+    public static final EnumC104706jqN A03;
+    public static final EnumC104706jqN A04;
+    public static final EnumC104706jqN A05;
+    public static final EnumC104706jqN A06;
+    public static final EnumC104706jqN A07;
+    public static final EnumC104706jqN A08;
+    public static final EnumC104706jqN A09;
+    public static final EnumC104706jqN A0A;
+    public static final EnumC104706jqN A0B;
+    public static final EnumC104706jqN A0C;
+    public static final EnumC104706jqN A0D;
+    public static final EnumC104706jqN A0E;
+    public static final EnumC104706jqN A0F;
+    public static final EnumC104706jqN A0G;
+    public static final EnumC104706jqN A0H;
+    public static final EnumC104706jqN A0I;
+    public static final EnumC104706jqN A0J;
+    public static final EnumC104706jqN A0K;
+    public static final EnumC104706jqN A0L;
+    public static final EnumC104706jqN A0M;
+    public static final EnumC104706jqN A0N;
+    public static final EnumC104706jqN A0O;
+    public static final EnumC104706jqN A0P;
+    public static final EnumC104706jqN A0Q;
+    public static final EnumC104706jqN A0R;
+    public static final EnumC104706jqN A0S;
+    public static final EnumC104706jqN A0T;
+    public static final EnumC104706jqN A0U;
+    public static final EnumC104706jqN A0V;
+    public static final EnumC104706jqN A0W;
+    public static final EnumC104706jqN A0X;
+    public static final EnumC104706jqN A0Y;
+    public static final EnumC104706jqN A0Z;
+    public static final EnumC104706jqN A0a;
+    public static final EnumC104706jqN A0b;
+    public static final EnumC104706jqN A0c;
+    public static final EnumC104706jqN A0d;
+    public static final EnumC104706jqN A0e;
+    public static final EnumC104706jqN A0f;
+    public static final EnumC104706jqN A0g;
+    public static final EnumC104706jqN A0h;
+    public static final EnumC104706jqN A0i;
+    public static final EnumC104706jqN A0j;
+    public static final EnumC104706jqN A0k;
+    public static final EnumC104706jqN A0l;
+    public static final EnumC104706jqN A0m;
+    public static final EnumC104706jqN A0n;
+    public static final EnumC104706jqN A0o;
+    public static final EnumC104706jqN A0p;
+    public static final EnumC104706jqN A0q;
+    public static final EnumC104706jqN A0r;
+    public static final EnumC104706jqN A0s;
+    public static final EnumC104706jqN A0t;
+    public static final EnumC104706jqN A0u;
+    public static final EnumC104706jqN A0v;
+    public static final EnumC104706jqN A0w;
+    public static final EnumC104706jqN A0x;
+    public static final EnumC104706jqN A0y;
+    public static final EnumC104706jqN A0z;
+    public static final EnumC104706jqN A10;
+    public final String mValue;
+
+    static {
+        EnumC104706jqN A002 = A00("IMAGINE_QP", "fb_feed_imagine_acquisition_qp", 0);
+        EnumC104706jqN A003 = A00("IMAGINE_PHOTO_EDIT_QP", "fb_feed_imagine_photo_edit_acquisition_qp", 1);
+        EnumC104706jqN A004 = A00("IMAGINE_VIDEO_EDIT_QP", "fb_feed_imagine_video_edit_acquisition_qp", 2);
+        EnumC104706jqN A005 = A00("VOICE_QP", "fb_feed_voice_acquisition_qp", 3);
+        EnumC104706jqN A006 = A00("PROMPT_QP", "fb_cifu_acquisition_qp", 4);
+        EnumC104706jqN A007 = A00("META_AI_ACQUISITION_QP", "fb_feed_meta_ai_acquisition_qp", 5);
+        EnumC104706jqN A008 = A00("META_AI_RETENTION_QP", "fb_feed_meta_ai_retention_qp", 6);
+        EnumC104706jqN A009 = A00("FB_FEED_C50_ACQUISITION_QP", "fb_feed_c50_acquisition_qp", 7);
+        EnumC104706jqN A0010 = A00("FB_FEED_C50_RETENTION_QP", "fb_feed_c50_retention_qp", 8);
+        EnumC104706jqN A0011 = A00("BOOKMARK", "fb_bookmark", 9);
+        A01 = A0011;
+        EnumC104706jqN A0012 = A00("FB_X_C50_UPSELL_NOTIF", "fb_x_c50_upsell", 10);
+        EnumC104706jqN A0013 = A00("FB_X_C50_CONNECTION_JOINED_NOTIF", "fb_x_c50_connection_joined", 11);
+        A0m = A0013;
+        EnumC104706jqN A0014 = A00("FB_X_C50_CONNECTION_SHARED_NOTIF", "c50_fb_friend_shared_notif", 12);
+        EnumC104706jqN A0015 = A00("FB_HATCH_UPSELL_NOTIF", "hatch_fb_upsell_notif", 13);
+        A0C = A0015;
+        EnumC104706jqN A0016 = A00("FB_HATCH_UPSELL_RETARGET_NOTIF", "hatch_fb_upsell_retarget_notif", 14);
+        EnumC104706jqN A0017 = A00("FB_HATCH_OFF_WAITLIST_REMINDER_NOTIF", "fb_hatch_off_waitlist_reminder", 15);
+        A0B = A0017;
+        EnumC104706jqN A0018 = A00("FB_HATCH_INVITE_REMINDER_NOTIF", "fb_hatch_invite_reminder", 16);
+        EnumC104706jqN A0019 = A00("FB_TOP_OF_FEED_HATCH_MEGAPHONE_QP", "fb_top_of_feed_hatch_megaphone_qp", 17);
+        EnumC104706jqN A0020 = A00("FB_PROFILE_MUSE_ENTRYPOINT", "fb_profile_muse_jolly", 18);
+        A0e = A0020;
+        EnumC104706jqN A0021 = A00("FB_PROFILE_MUSE_BUSINESS_ENTRY", "fb_profile_muse_business_entry", 19);
+        A0d = A0021;
+        EnumC104706jqN A0022 = A00("FB_PROFILE_MUSE_ENTRYPOINT_STALE_CLIENT", "fb_profile_muse_entrypoint", 20);
+        EnumC104706jqN A0023 = A00("FB_LEAD_GEN_TYP_TO_MUSE", "fb_lead_gen_typ_to_muse", 21);
+        A0F = A0023;
+        EnumC104706jqN A0024 = A00("FB_COLLECTIONS_BOTTOMSHEET_SAVE_TO_HATCH", "fb_collections_bottomsheet_save_to_hatch", 22);
+        A03 = A0024;
+        EnumC104706jqN A0025 = A00("FB_SAVED_HOME_SAVE_TO_HATCH", "fb_saved_home_save_to_hatch", 23);
+        EnumC104706jqN A0026 = A00("MSGR_HATCH_BOOKMARK", "hatch_msgr_bookmark", 24);
+        A0r = A0026;
+        EnumC104706jqN A0027 = A00("FB_MARKETPLACE_MUSE_SERP_ACQUISITION_PROMO", "fb_marketplace_hatch_serp_acquisition_promo", 25);
+        A0W = A0027;
+        EnumC104706jqN A0028 = A00("FB_MARKETPLACE_MUSE_SERP_RETENTION_PROMO", "fb_marketplace_hatch_serp_retention_promo", 26);
+        A0Z = A0028;
+        EnumC104706jqN A0029 = A00("FB_MARKETPLACE_MUSE_SERP_LOW_INVENTORY_ACQUISITION_PROMO", "fb_marketplace_hatch_serp_low_inventory_acquisition_promo", 27);
+        A0X = A0029;
+        EnumC104706jqN A0030 = A00("FB_MARKETPLACE_MUSE_SERP_LOW_INVENTORY_RETENTION_PROMO", "fb_marketplace_hatch_serp_low_inventory_retention_promo", 28);
+        A0Y = A0030;
+        EnumC104706jqN A0031 = A00("FB_MARKETPLACE_MUSE_SEARCH_NULLSTATE_ACQUISITION_PROMO", "fb_marketplace_hatch_search_nullstate_acquisition_promo", 29);
+        A0S = A0031;
+        EnumC104706jqN A0032 = A00("FB_MARKETPLACE_MUSE_SEARCH_NULLSTATE_RETENTION_PROMO", "fb_marketplace_hatch_search_nullstate_retention_promo", 30);
+        A0T = A0032;
+        EnumC104706jqN A0033 = A00("FB_MARKETPLACE_MUSE_PDP_ACQUISITION_PROMO", "fb_marketplace_hatch_pdp_acquisition_promo", 31);
+        A0M = A0033;
+        EnumC104706jqN A0034 = A00("FB_MARKETPLACE_MUSE_PDP_RETENTION_PROMO", "fb_marketplace_hatch_pdp_retention_promo", 32);
+        A0P = A0034;
+        EnumC104706jqN A0035 = A00("FB_MARKETPLACE_MUSE_PDP_MEDIA_PILL_VTON_ACQUISITION_PROMO", "fb_marketplace_hatch_pdp_media_pill_vton_acquisition_promo", 33);
+        A0N = A0035;
+        EnumC104706jqN A0036 = A00("FB_MARKETPLACE_MUSE_PDP_MEDIA_PILL_VTON_RETENTION_PROMO", "fb_marketplace_hatch_pdp_media_pill_vton_retention_promo", 34);
+        A0O = A0036;
+        EnumC104706jqN A0037 = A00("FB_MARKETPLACE_MUSE_INBOX_ACQUISITION_PROMO", "fb_marketplace_hatch_inbox_acquisition_promo", 35);
+        A0I = A0037;
+        EnumC104706jqN A0038 = A00("FB_MARKETPLACE_MUSE_INBOX_RETENTION_PROMO", "fb_marketplace_hatch_inbox_retention_promo", 36);
+        A0J = A0038;
+        EnumC104706jqN A0039 = A00("FB_MARKETPLACE_MUSE_MIB_INBOX_ACQUISITION_PROMO", "fb_marketplace_hatch_mib_inbox_acquisition_promo", 37);
+        A0K = A0039;
+        EnumC104706jqN A0040 = A00("FB_MARKETPLACE_MUSE_MIB_INBOX_RETENTION_PROMO", "fb_marketplace_hatch_mib_inbox_retention_promo", 38);
+        A0L = A0040;
+        EnumC104706jqN A0041 = A00("MSGR_MARKETPLACE_MUSE_INBOX_ACQUISITION_PROMO", "msgr_marketplace_hatch_inbox_acquisition_promo", 39);
+        A0u = A0041;
+        EnumC104706jqN A0042 = A00("MSGR_MARKETPLACE_MUSE_INBOX_RETENTION_PROMO", "msgr_marketplace_hatch_inbox_retention_promo", 40);
+        A0v = A0042;
+        EnumC104706jqN A0043 = A00("FB_MARKETPLACE_MUSE_SELLER_HUB_ACQUISITION_PROMO", "fb_marketplace_hatch_seller_hub_acquisition_promo", 41);
+        A0U = A0043;
+        EnumC104706jqN A0044 = A00("FB_MARKETPLACE_MUSE_SELLER_HUB_RETENTION_PROMO", "fb_marketplace_hatch_seller_hub_retention_promo", 42);
+        A0V = A0044;
+        EnumC104706jqN A0045 = A00("FB_MARKETPLACE_MUSE_COMPOSER_ACQUISITION_PROMO", "fb_marketplace_hatch_composer_acquisition_promo", 43);
+        A0G = A0045;
+        EnumC104706jqN A0046 = A00("FB_MARKETPLACE_MUSE_COMPOSER_RETENTION_PROMO", "fb_marketplace_hatch_composer_retention_promo", 44);
+        A0H = A0046;
+        EnumC104706jqN A0047 = A00("FB_MARKETPLACE_MUSE_VEHICLE_COMPOSER_ACQUISITION_PROMO", "fb_marketplace_hatch_vehicle_composer_acquisition_promo", 45);
+        A0a = A0047;
+        EnumC104706jqN A0048 = A00("FB_MARKETPLACE_MUSE_VEHICLE_COMPOSER_RETENTION_PROMO", "fb_marketplace_hatch_vehicle_composer_retention_promo", 46);
+        A0b = A0048;
+        EnumC104706jqN A0049 = A00("FB_MARKETPLACE_MUSE_SAVED_SEARCH_ACQUISITION_PROMO", "fb_marketplace_hatch_saved_search_acquisition_promo", 47);
+        A0Q = A0049;
+        EnumC104706jqN A0050 = A00("FB_MARKETPLACE_MUSE_SAVED_SEARCH_RETENTION_PROMO", "fb_marketplace_hatch_saved_search_retention_promo", 48);
+        A0R = A0050;
+        EnumC104706jqN A0051 = A00("FB_STORY_MUSE_ATTRIBUTION", "fb_story_attribution", 49);
+        A0j = A0051;
+        EnumC104706jqN A0052 = A00("FB_STORY_MUSE_CROSSPOST_LINK_STICKER", "fb_story_muse_crosspost_link_sticker", 50);
+        A0k = A0052;
+        EnumC104706jqN A0053 = A00("FB_STORY_MUSE_SHARE_STICKER", "fb_story_muse_share_sticker", 51);
+        EnumC104706jqN A0054 = A00("FB_STORIES_MUSE_HOMEBASE", "fb_stories_muse_homebase", 52);
+        EnumC104706jqN A0055 = A00("FB_FEED_TRY_MUSE_CHIP", "fb_feed_try_muse_chip", 53);
+        A0A = A0055;
+        EnumC104706jqN A0056 = A00("FB_META_ONE_PRO_MUSE_HANDOFF", "fb_meta_one_pro_muse_handoff", 54);
+        A0c = A0056;
+        EnumC104706jqN A0057 = A00("FB_C50_INSTALL_SCREEN_ZARI", "fb_c50_install_screen_zari", 55);
+        EnumC104706jqN A0058 = A00("FB_C50_INSTALL_SCREEN_STANDARD", "fb_c50_install_screen_standard", 56);
+        EnumC104706jqN A0059 = A00("OTHER", "other", 57);
+        A0z = A0059;
+        EnumC104706jqN A0060 = A00("PROACTIVE_MESSAGE", "fb_proactive_message", 58);
+        A10 = A0060;
+        EnumC104706jqN A0061 = A00("MSGR_THREAD_HEADER_SUBTITLE", "msgr_thread_header_subtitle", 59);
+        A0w = A0061;
+        EnumC104706jqN A0062 = A00("MSGR_THREAD_INFO_SUBTITLE", "msgr_thread_info_subtitle", 60);
+        A0y = A0062;
+        EnumC104706jqN A0063 = A00("MSGR_THREAD_INFO", "msgr_thread_info", 61);
+        A0x = A0063;
+        EnumC104706jqN A0064 = A00("MSGR_CONTEXTUAL_IMAGINE_MUSTACHE_UPSELL", "msgr_contextual_imagine_mustache_upsell", 62);
+        A0o = A0064;
+        EnumC104706jqN A0065 = A00("MSGR_CONTEXTUAL_IMAGINE_ADMIN_RATE_LIMITED_UPSELL", "msgr_contextual_imagine_admin_rate_limited_upsell", 63);
+        A0n = A0065;
+        EnumC104706jqN A0066 = A00("FB_CONTEXTUAL_IMAGINE_ADMIN_RATE_LIMITED_UPSELL", "fb_contextual_imagine_admin_rate_limited_upsell", 64);
+        EnumC104706jqN A0067 = A00("FB_IMAGINE_INTENT_SHEET_CONTEXTUAL_UPSELL", "fb_imagine_intent_sheet_contextual_upsell", 65);
+        A0D = A0067;
+        EnumC104706jqN A0068 = A00("MSGR_IMAGINE_INTENT_SHEET_CONTEXTUAL_UPSELL", "msgr_imagine_intent_sheet_contextual_upsell", 66);
+        A0s = A0068;
+        EnumC104706jqN A0069 = A00("FB_IMAGINE_INTENT_SHEET_RATE_LIMITED_UPSELL", "fb_imagine_intent_sheet_rate_limited_upsell", 67);
+        A0E = A0069;
+        EnumC104706jqN A0070 = A00("MSGR_IMAGINE_INTENT_SHEET_RATE_LIMITED_UPSELL", "msgr_imagine_intent_sheet_rate_limited_upsell", 68);
+        A0t = A0070;
+        EnumC104706jqN A0071 = A00("FB_REELS_DIRECT_SHARE", "fb_reels_direct_share", 69);
+        A0f = A0071;
+        EnumC104706jqN A0072 = A00("FB_STORY_DIRECT_SHARE", "fb_story_direct_share", 70);
+        A0i = A0072;
+        EnumC104706jqN A0073 = A00("FB_REELS_RESHARE", "fb_reels_reshare", 71);
+        A0g = A0073;
+        EnumC104706jqN A0074 = A00("FB_STORY_RESHARE", "fb_story_reshare", 72);
+        A0l = A0074;
+        EnumC104706jqN A0075 = A00("FB_FEED_RESHARE_SHARE_TO_META_AI", "fb_feed_reshare_share_to_meta_ai", 73);
+        A09 = A0075;
+        EnumC104706jqN A0076 = A00("FB_FEED_RESHARE_SHARE_TO_HATCH", "fb_feed_reshare_share_to_hatch", 74);
+        A08 = A0076;
+        EnumC104706jqN A0077 = A00("FB_CONCORD_CAROUSEL_ACQUISITION_QP", "fb_feed_concord_carousel_acquisition_qp", 75);
+        EnumC104706jqN A0078 = A00("FB_CONCORD_CAROUSEL_RETENTION_QP", "fb_feed_concord_carousel_retention_qp", 76);
+        EnumC104706jqN A0079 = A00("FB_CONCORD_RIFU_ACQUISITION_QP", "fb_feed_concord_rifu_acquisition_qp", 77);
+        A04 = A0079;
+        EnumC104706jqN A0080 = A00("FB_CONCORD_RIFU_RETENTION_QP", "fb_feed_concord_rifu_retention_qp", 78);
+        A05 = A0080;
+        EnumC104706jqN A0081 = A00("FB_FEED_PLAYABLE_RIFU_QP_ACQUISITION", "fb_feed_playable_rifu_qp_acquisition", 79);
+        EnumC104706jqN A0082 = A00("FB_FEED_PLAYABLE_RIFU_QP_RETENTION", "fb_feed_playable_rifu_qp_retention", 80);
+        EnumC104706jqN A0083 = A00("FB_BOOKMARK_QP", "fb_bookmark_qp", 81);
+        A02 = A0083;
+        EnumC104706jqN A0084 = A00("FB_STORY_MIDCARD_META_AI_ACQUISITION", "fb_story_midcard_meta_ai_acquisition", 82);
+        EnumC104706jqN A0085 = A00("FB_STORY_MIDCARD_META_AI_RETENTION", "fb_story_midcard_meta_ai_retention", 83);
+        EnumC104706jqN A0086 = A00("FB_REEL_MIDCARD_META_AI_ACQUISITION", "fb_reel_midcard_meta_ai_acquisition", 84);
+        EnumC104706jqN A0087 = A00("FB_REEL_MIDCARD_META_AI_RETENTION", "fb_reel_midcard_meta_ai_retention", 85);
+        EnumC104706jqN A0088 = A00("FB_REEL_PERSONALIZED_MIDCARD_ACQUISITION", "fb_reel_personalized_midcard_acquisition", 86);
+        EnumC104706jqN A0089 = A00("FB_REEL_PERSONALIZED_MIDCARD_RETENTION", "fb_reel_personalized_midcard_retention", 87);
+        EnumC104706jqN A0090 = A00("FB_C50_REELS_DIRECT_SHARE", "fb_c50_reels_direct_share", 88);
+        EnumC104706jqN A0091 = A00("FB_C50_STORY_DIRECT_SHARE", "fb_c50_story_direct_share", 89);
+        EnumC104706jqN A0092 = A00("FB_C50_REELS_RESHARE", "fb_c50_reels_reshare", 90);
+        EnumC104706jqN A0093 = A00("FB_C50_STORY_RESHARE", "fb_c50_story_reshare", 91);
+        EnumC104706jqN A0094 = A00("FB_FEED_CONCORD_PRODUCTION_ACQUISITION_QP", "fb_feed_concord_production_acquisition_qp", 92);
+        A06 = A0094;
+        EnumC104706jqN A0095 = A00("FB_FEED_CONCORD_PRODUCTION_RETENTION_QP", "fb_feed_concord_production_retention_qp", 93);
+        A07 = A0095;
+        EnumC104706jqN A0096 = A00("IGD_DIRECT_MESSAGE_SHARE", "igd_direct_message_share", 94);
+        EnumC104706jqN A0097 = A00("MSGR_DIRECT_MESSAGE_SHARE", "msgr_direct_message_share", 95);
+        A0q = A0097;
+        EnumC104706jqN A0098 = A00("IG_ADD_ME_REQUEST_XMA", "ig_add_me_request_xma", 96);
+        EnumC104706jqN A0099 = A00("MSGR_DIRECT_ADDME_INVITATION", "msgr_direct_addme_invitation", 97);
+        A0p = A0099;
+        EnumC104706jqN A00100 = A00("FB_FEED_META_AI_FOR_YOU_ACQUISITION_QP", "fb_feed_meta_ai_for_you_acquisition_qp", 98);
+        EnumC104706jqN A00101 = A00("FB_FEED_META_AI_FOR_YOU_RETENTION_QP", "fb_feed_meta_ai_for_you_retention_qp", 99);
+        EnumC104706jqN A00102 = A00("FB_FEED_HATCH_IN_FEED_ACQUISITION_QP", "fb_feed_hatch_in_feed_acquisition_qp", 100);
+        EnumC104706jqN A00103 = A00("FB_FEED_HATCH_IN_FEED_RETENTION_QP", "fb_feed_hatch_in_feed_retention_qp", 101);
+        EnumC104706jqN A00104 = A00("FB_LITE_META_AI_THREAD_SETTINGS_BOOKMARK", "fb_lite_meta_ai_thread_settings_bookmark", 102);
+        EnumC104706jqN A00105 = A00("FB_LITE_META_AI_THREAD_CONTEXT_HEADER", "fb_lite_meta_ai_thread_context_header", 103);
+        EnumC104706jqN A00106 = A00("FB_LITE_META_AI_THREAD_NAVIGATION_BAR", "fb_lite_meta_ai_thread_navigation_bar", 104);
+        EnumC104706jqN A00107 = A00("FB_REELS_VIRU_ACQUISITION_QP", "fb_reels_viru_acquisition_qp", SettingsSyncData.CAPTURE_MODE_FIELD_NUMBER);
+        EnumC104706jqN A00108 = A00("FB_REELS_VIRU_RETENTION_QP", "fb_reels_viru_retention_qp", SettingsSyncData.QUICK_ACTIONS_FIELD_NUMBER);
+        EnumC104706jqN A00109 = A00("FB_REELS_HATCH_IN_REELS_ACQUISITION_QP", "fb_reels_hatch_in_reels_acquisition_qp", SettingsSyncData.LIVE_AI_VOICE_ONLY_FIELD_NUMBER);
+        EnumC104706jqN A00110 = A00("FB_REELS_HATCH_IN_REELS_RETENTION_QP", "fb_reels_hatch_in_reels_retention_qp", 108);
+        EnumC104706jqN A00111 = A00("FB_STORY_ARTIFACT_SHARE", "fb_story_artifact_share", SettingsSyncData.RESOLUTION_AND_FRAMERATE_FIELD_NUMBER);
+        A0h = A00111;
+        EnumC104706jqN A00112 = A00("FB_SEARCH_C50_UPSELL_AI_SUMMARY", "fb_search_c50_upsell_ai_summary", SettingsSyncData.ACTION_BUTTON_ASSISTANT_CUSTOM_PROMPT_FIELD_NUMBER);
+        EnumC104706jqN A00113 = A00("FB_SEARCH_C50_UPSELL_FDD", "fb_search_c50_upsell_fdd", 111);
+        EnumC104706jqN A00114 = A00("FB_SEARCH_MUSE_UPSELL", "fb_search_muse_upsell", 112);
+        EnumC104706jqN A00115 = A00("FB_PROMO_ADS_MUSE_UPSELL", "fb_promo_ads_muse_upsell", SettingsSyncData.HEARING_BOOST_NUX_COMPLETED_FIELD_NUMBER);
+        EnumC104706jqN A00116 = A00("FB_REELS_SHOPPABLE_VIDEO_MUSE", "fb_reels_shoppable_video_muse", 114);
+        EnumC104706jqN A00117 = A00("FB_REELS_SHOPPABLE_VIDEO_MUSE_ACQUISITION", "fb_reels_shoppable_video_muse_acquisition", SettingsSyncData.PALM_AUTH_ENABLED_FIELD_NUMBER);
+        EnumC104706jqN A00118 = A00("IAB_SHOP_NUDGE_VIEW_BUTTON_MUSE", "iab_shop_nudge_view_button_muse", SettingsSyncData.IS_C50_WITH_IN_APP_META_AI_ENABLED_FIELD_NUMBER);
+        EnumC104706jqN A00119 = A00("FB_C50_PROACTIVE_FEED_NOTIF", "fb_c50_proactive_feed_notif", SettingsSyncData.EMG_INSTANT_ACTION_FIELD_NUMBER);
+        EnumC104706jqN A00120 = A00("FB_C50_PROACTIVE_FEED_ACQUISITION_NOTIF", "fb_c50_proactive_feed_acquisition_notif", SettingsSyncData.CAPTURE_AUTO_REVIEW_FIELD_NUMBER);
+        EnumC104706jqN[] enumC104706jqNArr = new EnumC104706jqN[SettingsSyncData.MUTE_ANNOUNCEMENTS_MODE_FIELD_NUMBER];
+        System.arraycopy(new EnumC104706jqN[]{A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023, A0024, A0025, A0026, A0027, A0028}, 0, enumC104706jqNArr, 0, 27);
+        System.arraycopy(new EnumC104706jqN[]{A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050, A0051, A0052, A0053, A0054, A0055}, 0, enumC104706jqNArr, 27, 27);
+        System.arraycopy(new EnumC104706jqN[]{A0056, A0057, A0058, A0059, A0060, A0061, A0062, A0063, A0064, A0065, A0066, A0067, A0068, A0069, A0070, A0071, A0072, A0073, A0074, A0075, A0076, A0077, A0078, A0079, A0080, A0081, A0082}, 0, enumC104706jqNArr, 54, 27);
+        System.arraycopy(new EnumC104706jqN[]{A0083, A0084, A0085, A0086, A0087, A0088, A0089, A0090, A0091, A0092, A0093, A0094, A0095, A0096, A0097, A0098, A0099, A00100, A00101, A00102, A00103, A00104, A00105, A00106, A00107, A00108, A00109}, 0, enumC104706jqNArr, 81, 27);
+        System.arraycopy(new EnumC104706jqN[]{A00110, A00111, A00112, A00113, A00114, A00115, A00116, A00117, A00118, A00119, A00120}, 0, enumC104706jqNArr, 108, 11);
+        A00 = enumC104706jqNArr;
+    }
+
+    public EnumC104706jqN(String str, int i, String str2) {
+        this.mValue = str2;
+    }
+
+    public static EnumC104706jqN A00(String str, String str2, int i) {
+        return new EnumC104706jqN(str, i, str2);
+    }
+
+    public static EnumC104706jqN valueOf(String str) {
+        return (EnumC104706jqN) Enum.valueOf(EnumC104706jqN.class, str);
+    }
+
+    public static EnumC104706jqN[] values() {
+        return (EnumC104706jqN[]) A00.clone();
+    }
+
+    @Override // X.C0A1
+    public /* bridge */ /* synthetic */ Object getValue() {
+        return this.mValue;
+    }
+}

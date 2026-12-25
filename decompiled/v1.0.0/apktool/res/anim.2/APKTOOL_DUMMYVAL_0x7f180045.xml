@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:shareInterpolator="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <scale android:interpolator="@android:anim/linear_interpolator" android:duration="@integer/APKTOOL_DUMMYVAL_0x7f0c0009" android:pivotX="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00bb" android:pivotY="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00ba" android:fromXScale="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00a3" android:toXScale="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00b9" android:fromYScale="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00a3" android:toYScale="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00b9" />
+    <alpha android:interpolator="@android:anim/linear_interpolator" android:duration="@integer/APKTOOL_DUMMYVAL_0x7f0c0009" android:fromAlpha="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00a3" android:toAlpha="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00b8" />
+</set>

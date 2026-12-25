@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.resources.ui.FbLinearLayout android:layout_gravity="top" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b029b" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0298" android:layout_width="fill_parent" android:layout_height="fill_parent" app:APKTOOL_DUMMYVAL_0x7f0407da="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407ee="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407f1="@id/APKTOOL_DUMMYVAL_0x7f0b029b" />
+    </com.facebook.resources.ui.FbLinearLayout>
+</merge>

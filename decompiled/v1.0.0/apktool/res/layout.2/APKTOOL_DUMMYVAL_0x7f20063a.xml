@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12ba" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <ImageButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b11e0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040c9d" />
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b11e1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android_layout_gravity="top|right" style="?APKTOOL_DUMMYVAL_0x7f040c9b" />
+        </FrameLayout>
+        <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b11e2" android:background="?APKTOOL_DUMMYVAL_0x7f04040a" android:visibility="gone" android:layout_width="1.0dip" android:layout_height="36.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12b0" android:scrollbars="none" android:layout_width="0.0dip" android:layout_height="fill_parent" android:fillViewport="true" android:layout_weight="1.0" />
+        <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06c5" android:background="?APKTOOL_DUMMYVAL_0x7f04040a" android:visibility="gone" android:layout_width="1.0dip" android:layout_height="36.0dip" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <ImageButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06c3" android:visibility="gone" android:layout_height="fill_parent" style="?APKTOOL_DUMMYVAL_0x7f040c9c" />
+            <com.facebook.resources.ui.FbTextView android:layout_gravity="center|right|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06c4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040c9b" />
+        </FrameLayout>
+    </LinearLayout>
+</merge>

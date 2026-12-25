@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b08ae" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbTextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/black" android:gravity="center" android:layout_gravity="center|top" android:background="@drawable.3/hatch_jollybot_bubble_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0099" android:minWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00d2" android:minHeight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:text="@null" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" />
+    <ImageView android:layout_gravity="center|top" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0010" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0010" android:src="@drawable.2/project_hatch_muse_image_jolly_avatar_50px" android:importantForAccessibility="no" />
+</com.facebook.resources.ui.FbFrameLayout>

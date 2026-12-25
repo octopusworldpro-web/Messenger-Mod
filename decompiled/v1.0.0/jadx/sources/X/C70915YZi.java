@@ -1,0 +1,26 @@
+package X;
+
+import java.nio.Buffer;
+import java.nio.DoubleBuffer;
+import java.util.Arrays;
+import org.pytorch.executorch.Tensor;
+
+/* renamed from: X.YZi, reason: case insensitive filesystem */
+/* loaded from: classes13.dex */
+public final class C70915YZi extends Tensor {
+    public DoubleBuffer A00;
+
+    @Override // org.pytorch.executorch.Tensor
+    public EnumC67097WlI dtype() {
+        return EnumC67097WlI.A02;
+    }
+
+    @Override // org.pytorch.executorch.Tensor
+    public Buffer getRawDataBuffer() {
+        return this.A00;
+    }
+
+    public String toString() {
+        return C0PJ.A0q("Tensor(", Arrays.toString(this.shape), ", dtype=torch.float64)");
+    }
+}

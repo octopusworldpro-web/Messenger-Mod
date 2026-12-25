@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ed9" android:layout_width="fill_parent" android:layout_height="wrap_content" fb:APKTOOL_DUMMYVAL_0x7f0407c7="APKTOOL_DUMMYVAL_0x7f0b03b7" fb:APKTOOL_DUMMYVAL_0x7f0407c8="APKTOOL_DUMMYVAL_0x7f0b0996" />
+</merge>

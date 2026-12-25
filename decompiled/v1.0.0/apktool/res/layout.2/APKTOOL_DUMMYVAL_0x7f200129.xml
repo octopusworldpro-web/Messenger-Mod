@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0811" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true" app:APKTOOL_DUMMYVAL_0x7f0407f2="APKTOOL_DUMMYVAL_0x7f0b0de6" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0812" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" app:APKTOOL_DUMMYVAL_0x7f0407e8="APKTOOL_DUMMYVAL_0x7f0b0de6" />
+    <Space android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03eb" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:APKTOOL_DUMMYVAL_0x7f0407e9="@id/APKTOOL_DUMMYVAL_0x7f0b0812" />
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0504" android:layout_width="0.0dip" android:layout_height="0.0dip" app:APKTOOL_DUMMYVAL_0x7f0407d5="@id/APKTOOL_DUMMYVAL_0x7f0b0506" app:APKTOOL_DUMMYVAL_0x7f0407e9="@id/APKTOOL_DUMMYVAL_0x7f0b03eb" app:APKTOOL_DUMMYVAL_0x7f0407ec="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407f1="@id/APKTOOL_DUMMYVAL_0x7f0b0811">
+        <com.facebook.messaging.rtc.incall.impl.coplay.views.CoplayPlayerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0509" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.messaging.rtc.incall.impl.coplay.views.CoplayErrorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0507" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.messaging.rtc.incall.impl.coplay.views.CoplayNonJoinerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0508" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.facebook.resources.ui.FbFrameLayout>
+    <com.facebook.messaging.rtc.incall.impl.coplay.views.CoplayE2eeDisclaimerLabelView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0032" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190268" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0506" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:text="@null" app:APKTOOL_DUMMYVAL_0x7f0407d4="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407da="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407ee="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407f1="@id/APKTOOL_DUMMYVAL_0x7f0b0504" />
+</merge>

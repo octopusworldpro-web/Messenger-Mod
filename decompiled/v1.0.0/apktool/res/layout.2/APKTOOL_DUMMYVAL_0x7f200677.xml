@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1416" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" />
+    <com.facebook.iorg.common.upsell.IorgTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190133" android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1417" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@null" android:layout_weight="1.0" />
+</merge>

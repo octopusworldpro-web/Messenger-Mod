@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1389" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20003b" />
+    <LinearLayout android:orientation="vertical" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <com.facebook.widget.text.BetterTextView android:textAppearance="@style.2/APKTOOL_DUMMYVAL_0x7f2103ca" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b7d" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" />
+        <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textColor="?APKTOOL_DUMMYVAL_0x7f040460" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05ca" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b7c" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.facebook.widget.CustomLinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.fbui.widget.layout.SegmentedLinearLayout android:background="?APKTOOL_DUMMYVAL_0x7f0404da" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0785" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" style="@style.2/APKTOOL_DUMMYVAL_0x7f210502" />
+        <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10cc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" style="@style.2/APKTOOL_DUMMYVAL_0x7f210502" />
+    </com.facebook.widget.CustomLinearLayout>
+</com.facebook.widget.CustomLinearLayout>

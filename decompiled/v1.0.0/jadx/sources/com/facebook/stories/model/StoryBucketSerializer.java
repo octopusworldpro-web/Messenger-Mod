@@ -1,0 +1,21 @@
+package com.facebook.stories.model;
+
+import X.AbstractC92394fbR;
+import X.AnonymousClass001;
+import X.C110415ej;
+import X.C3Fg;
+import com.fasterxml.jackson.databind.JsonSerializer;
+
+/* loaded from: classes17.dex */
+public class StoryBucketSerializer extends JsonSerializer {
+    static {
+        C110415ej.A03(new StoryBucketSerializer(), StoryBucket.class);
+    }
+
+    @Override // com.fasterxml.jackson.databind.JsonSerializer
+    public /* bridge */ /* synthetic */ void A0C(AbstractC92394fbR abstractC92394fbR, C3Fg c3Fg, Object obj) {
+        abstractC92394fbR.A0R();
+        abstractC92394fbR.A0T();
+        throw AnonymousClass001.A0V("getBucketType");
+    }
+}

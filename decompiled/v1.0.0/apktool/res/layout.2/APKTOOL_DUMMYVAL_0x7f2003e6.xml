@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10ee" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10ed" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+    </com.facebook.resources.ui.FbLinearLayout>
+    <com.facebook.messaging.montage.viewer.animation.MontageSuperLikeAnimationView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b126e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.facebook.resources.ui.FbFrameLayout>

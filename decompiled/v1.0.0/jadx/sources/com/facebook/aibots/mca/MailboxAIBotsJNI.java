@@ -1,0 +1,45 @@
+package com.facebook.aibots.mca;
+
+import com.facebook.soloader.SoLoader;
+import java.util.List;
+
+/* loaded from: classes12.dex */
+public class MailboxAIBotsJNI {
+    static {
+        SoLoader.loadLibrary("mailboxaibotsjni");
+    }
+
+    public static final native Object dispatchCqlOIJO(int i, int i2, long j, Object obj);
+
+    public static final native Object dispatchCqlOJO(int i, long j, Object obj);
+
+    public static final native Object dispatchCqlOJOOO(int i, long j, Object obj, Object obj2, Object obj3);
+
+    public static final native Object dispatchCqlOJOZ(int i, long j, Object obj, boolean z);
+
+    public static final native Object dispatchCqlOOO(int i, Object obj, Object obj2);
+
+    public static final native Object dispatchDasmOIJJJOOOOOOOOZ(int i, int i2, long j, long j2, long j3, Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, Object obj7, Object obj8, boolean z);
+
+    public static final native Object dispatchDasmOJJOO(int i, long j, long j2, Object obj, Object obj2);
+
+    public static final native Object dispatchDasmOJJOOOOOOOO(int i, long j, long j2, Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, Object obj7, Object obj8);
+
+    public static final native Object dispatchDasmOJO(int i, long j, Object obj);
+
+    public static final native Object dispatchDasmOO(int i, Object obj);
+
+    public static final native Object dispatchOJOO(int i, long j, Object obj, Object obj2);
+
+    public static final native Object dispatchOJOOO(int i, long j, Object obj, Object obj2, Object obj3);
+
+    public static final native Object dispatchOOO(int i, Object obj, Object obj2);
+
+    public static final native Object dispatchOOOO(int i, Object obj, Object obj2, Object obj3);
+
+    public static final native Object dispatchOOOOO(int i, Object obj, Object obj2, Object obj3, Object obj4);
+
+    public static final native void dispatchVOO(int i, Object obj, Object obj2);
+
+    public static final native List getHeaderFields();
+}

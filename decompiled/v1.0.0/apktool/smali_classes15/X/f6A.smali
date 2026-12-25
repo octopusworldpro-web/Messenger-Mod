@@ -1,0 +1,89 @@
+.class public final synthetic LX/f6A;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# static fields
+.field public static final __redex_internal_original_name:Ljava/lang/String; = "HeroServicePlayer$$ExternalSyntheticLambda9"
+
+
+# instance fields
+.field public final synthetic A00:LX/A8D;
+
+.field public final synthetic A01:LX/8P3;
+
+.field public final synthetic A02:LX/7RL;
+
+.field public final synthetic A03:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(LX/A8D;LX/8P3;LX/7RL;Z)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, LX/f6A;->A01:LX/8P3;
+
+    iput-object p3, p0, LX/f6A;->A02:LX/7RL;
+
+    iput-object p1, p0, LX/f6A;->A00:LX/A8D;
+
+    iput-boolean p4, p0, LX/f6A;->A03:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 6
+
+    iget-object v5, p0, LX/f6A;->A01:LX/8P3;
+
+    iget-object v1, p0, LX/f6A;->A02:LX/7RL;
+
+    iget-object v4, p0, LX/f6A;->A00:LX/A8D;
+
+    iget-boolean v0, p0, LX/f6A;->A03:Z
+
+    invoke-virtual {v5, v4, v1, v0}, LX/8P3;->A27(LX/A8D;LX/7RL;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, v5, LX/8P3;->A3f:LX/7RL;
+
+    iget-object v0, v0, LX/7RL;->A06:LX/BVu;
+
+    invoke-interface {v0}, LX/BVi;->CxJ()Z
+
+    move-result v3
+
+    iget v2, v5, LX/8P3;->A05:F
+
+    const/4 v1, 0x1
+
+    const/4 v0, 0x0
+
+    invoke-static {v5, v1, v0}, LX/8P3;->A1H(LX/8P3;ZZ)V
+
+    invoke-static {v4, v5, v0, v0}, LX/8P3;->A0o(LX/A8D;LX/8P3;ZZ)V
+
+    invoke-static {v5}, LX/8P3;->A11(LX/8P3;)V
+
+    invoke-static {v5, v2}, LX/8P3;->A14(LX/8P3;F)V
+
+    if-eqz v3, :cond_0
+
+    const-wide/16 v0, 0x0
+
+    invoke-static {v5, v0, v1}, LX/8P3;->A17(LX/8P3;J)V
+
+    :cond_0
+    return-void
+.end method

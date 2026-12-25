@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="end" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002b"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

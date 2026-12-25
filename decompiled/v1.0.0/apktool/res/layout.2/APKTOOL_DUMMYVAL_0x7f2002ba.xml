@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.messaging.search.singlepickerview.SinglePickerSearchView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10ad" android:background="?APKTOOL_DUMMYVAL_0x7f040d52" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.widget.text.BetterTextView android:textStyle="bold" android:gravity="start|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10f6" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="72.0dip" android:text="@null" android:maxLines="2" android:drawableLeft="@drawable.4/msgr_ic_places" android:drawablePadding="24.0dip" app:APKTOOL_DUMMYVAL_0x7f040d95="true" />
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0abf" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

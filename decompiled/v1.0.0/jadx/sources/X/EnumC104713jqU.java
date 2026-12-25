@@ -1,0 +1,102 @@
+package X;
+
+import com.facebook.messaging.quicksnap.countdown.nativegame.MsgrQuicksnapCountdownCanvas;
+import com.instagram.filterkit.intf.FilterIds;
+import com.oculus.settings.SettingsSyncData;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.jqU, reason: case insensitive filesystem */
+/* loaded from: classes17.dex */
+public final class EnumC104713jqU implements InterfaceC80599c6h {
+    public static final /* synthetic */ EnumC104713jqU[] A00;
+    public static final EnumC104713jqU A01;
+    public static final EnumC104713jqU A02;
+    public static final EnumC104713jqU A03;
+    public static final EnumC104713jqU A04;
+    public static final EnumC104713jqU A05;
+    public final int zzad;
+
+    static {
+        EnumC104713jqU enumC104713jqU = new EnumC104713jqU("NO_ERROR", 0, 0);
+        A03 = enumC104713jqU;
+        EnumC104713jqU enumC104713jqU2 = new EnumC104713jqU("INCOMPATIBLE_INPUT", 1, 1);
+        EnumC104713jqU enumC104713jqU3 = new EnumC104713jqU("INCOMPATIBLE_OUTPUT", 2, 2);
+        EnumC104713jqU enumC104713jqU4 = new EnumC104713jqU("INCOMPATIBLE_TFLITE_VERSION", 3, 3);
+        EnumC104713jqU enumC104713jqU5 = new EnumC104713jqU("MISSING_OP", 4, 4);
+        EnumC104713jqU A002 = A00("DATA_TYPE_ERROR", 5, 6);
+        EnumC104713jqU A003 = A00("TFLITE_INTERNAL_ERROR", 6, 7);
+        EnumC104713jqU A004 = A00("TFLITE_UNKNOWN_ERROR", 7, 8);
+        EnumC104713jqU A005 = A00("MEDIAPIPE_ERROR", 8, 9);
+        EnumC104713jqU A006 = A00("TIME_OUT_FETCHING_MODEL_METADATA", 9, 5);
+        EnumC104713jqU A007 = A00("MODEL_NOT_DOWNLOADED", 10, 100);
+        A05 = A007;
+        EnumC104713jqU A008 = A00("URI_EXPIRED", 11, 101);
+        EnumC104713jqU A009 = A00("NO_NETWORK_CONNECTION", 12, 102);
+        EnumC104713jqU A0010 = A00("METERED_NETWORK", 13, 103);
+        EnumC104713jqU A0011 = A00("DOWNLOAD_FAILED", 14, 104);
+        EnumC104713jqU A0012 = A00("MODEL_INFO_DOWNLOAD_UNSUCCESSFUL_HTTP_STATUS", 15, SettingsSyncData.CAPTURE_MODE_FIELD_NUMBER);
+        EnumC104713jqU A0013 = A00("MODEL_INFO_DOWNLOAD_NO_HASH", 16, SettingsSyncData.QUICK_ACTIONS_FIELD_NUMBER);
+        EnumC104713jqU A0014 = A00("MODEL_INFO_DOWNLOAD_CONNECTION_FAILED", 17, SettingsSyncData.LIVE_AI_VOICE_ONLY_FIELD_NUMBER);
+        EnumC104713jqU A0015 = A00("NO_VALID_MODEL", 18, 108);
+        EnumC104713jqU A0016 = A00("LOCAL_MODEL_INVALID", 19, SettingsSyncData.RESOLUTION_AND_FRAMERATE_FIELD_NUMBER);
+        EnumC104713jqU A0017 = A00("REMOTE_MODEL_INVALID", 20, SettingsSyncData.ACTION_BUTTON_ASSISTANT_CUSTOM_PROMPT_FIELD_NUMBER);
+        EnumC104713jqU A0018 = A00("REMOTE_MODEL_LOADER_ERROR", 21, 111);
+        EnumC104713jqU A0019 = A00("REMOTE_MODEL_LOADER_LOADS_NO_MODEL", 22, 112);
+        EnumC104713jqU A0020 = A00("SMART_REPLY_LANG_ID_DETECTAION_FAILURE", 23, SettingsSyncData.HEARING_BOOST_NUX_COMPLETED_FIELD_NUMBER);
+        EnumC104713jqU A0021 = A00("MODEL_NOT_REGISTERED", 24, 114);
+        EnumC104713jqU A0022 = A00("MODEL_TYPE_MISUSE", 25, SettingsSyncData.PALM_AUTH_ENABLED_FIELD_NUMBER);
+        EnumC104713jqU A0023 = A00("MODEL_HASH_MISMATCH", 26, SettingsSyncData.IS_C50_WITH_IN_APP_META_AI_ENABLED_FIELD_NUMBER);
+        EnumC104713jqU A0024 = A00("OPTIONAL_MODULE_NOT_AVAILABLE", 27, SettingsSyncData.DEVELOPER_CHARGING_LEDS_ENABLED_FIELD_NUMBER);
+        A01 = A0024;
+        EnumC104713jqU A0025 = A00("OPTIONAL_MODULE_INIT_ERROR", 28, SettingsSyncData.COMMS_IN_HATCH_ENABLED_FIELD_NUMBER);
+        A02 = A0025;
+        EnumC104713jqU A0026 = A00("OPTIONAL_MODULE_INFERENCE_ERROR", 29, SettingsSyncData.CROWDSOURCING_ENABLED_FIELD_NUMBER);
+        EnumC104713jqU A0027 = A00("OPTIONAL_MODULE_RELEASE_ERROR", 30, SettingsSyncData.HOMER_RESET_ENABLED_FIELD_NUMBER);
+        EnumC104713jqU A0028 = A00("OPTIONAL_TFLITE_MODULE_INIT_ERROR", 31, SettingsSyncData.META_AI_HANDWRITING_ENABLED_FIELD_NUMBER);
+        EnumC104713jqU A0029 = A00("NATIVE_LIBRARY_LOAD_ERROR", 32, SettingsSyncData.DASHCAM_FALL_DETECTION_ENABLED_FIELD_NUMBER);
+        EnumC104713jqU A0030 = A00("OPTIONAL_MODULE_CREATE_ERROR", 33, SettingsSyncData.TEST_SETTING_BOOL_FIELD_NUMBER);
+        EnumC104713jqU A0031 = A00("CAMERAX_SOURCE_ERROR", 34, 301);
+        EnumC104713jqU A0032 = A00("CAMERA1_SOURCE_CANT_START_ERROR", 35, 302);
+        EnumC104713jqU A0033 = A00("CAMERA1_SOURCE_NO_SUITABLE_SIZE_ERROR", 36, 303);
+        EnumC104713jqU A0034 = A00("CAMERA1_SOURCE_NO_SUITABLE_FPS_ERROR", 37, 304);
+        EnumC104713jqU A0035 = A00("CAMERA1_SOURCE_NO_BYTE_SOURCE_FOUND_ERROR", 38, 305);
+        EnumC104713jqU A0036 = A00("CODE_SCANNER_UNAVAILABLE", 39, 400);
+        EnumC104713jqU A0037 = A00("CODE_SCANNER_CANCELLED", 40, 401);
+        EnumC104713jqU A0038 = A00("CODE_SCANNER_CAMERA_PERMISSION_NOT_GRANTED", 41, 402);
+        EnumC104713jqU A0039 = A00("CODE_SCANNER_APP_NAME_UNAVAILABLE", 42, 403);
+        EnumC104713jqU A0040 = A00("CODE_SCANNER_TASK_IN_PROGRESS", 43, 404);
+        EnumC104713jqU A0041 = A00("CODE_SCANNER_PIPELINE_INITIALIZATION_ERROR", 44, 405);
+        EnumC104713jqU A0042 = A00("CODE_SCANNER_PIPELINE_INFERENCE_ERROR", 45, 406);
+        EnumC104713jqU A0043 = A00("CODE_SCANNER_GOOGLE_PLAY_SERVICES_VERSION_TOO_OLD", 46, 407);
+        EnumC104713jqU A0044 = A00("LOW_LIGHT_AUTO_EXPOSURE_COMPUTATION_FAILURE", 47, 500);
+        EnumC104713jqU A0045 = A00("LOW_LIGHT_IMAGE_CAPTURE_PROCESSING_FAILURE", 48, 501);
+        EnumC104713jqU A0046 = A00("PERMISSION_DENIED", 49, MsgrQuicksnapCountdownCanvas.BOLD_WEIGHT);
+        EnumC104713jqU A0047 = A00("CANCELLED", 50, 601);
+        EnumC104713jqU A0048 = A00("GOOGLE_PLAY_SERVICES_VERSION_TOO_OLD", 51, 602);
+        EnumC104713jqU A0049 = A00("LOW_MEMORY", 52, FilterIds.LUDWIG);
+        EnumC104713jqU A0050 = A00("UNKNOWN_ERROR", 53, 9999);
+        A04 = A0050;
+        EnumC104713jqU[] enumC104713jqUArr = new EnumC104713jqU[54];
+        System.arraycopy(new EnumC104713jqU[]{enumC104713jqU, enumC104713jqU2, enumC104713jqU3, enumC104713jqU4, enumC104713jqU5, A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023}, 0, enumC104713jqUArr, 0, 27);
+        System.arraycopy(new EnumC104713jqU[]{A0024, A0025, A0026, A0027, A0028, A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050}, 0, enumC104713jqUArr, 27, 27);
+        A00 = enumC104713jqUArr;
+    }
+
+    public EnumC104713jqU(String str, int i, int i2) {
+        this.zzad = i2;
+    }
+
+    public static EnumC104713jqU A00(String str, int i, int i2) {
+        return new EnumC104713jqU(str, i, i2);
+    }
+
+    public static EnumC104713jqU[] values() {
+        return (EnumC104713jqU[]) A00.clone();
+    }
+
+    @Override // X.InterfaceC80599c6h
+    public final int Grz() {
+        return this.zzad;
+    }
+}

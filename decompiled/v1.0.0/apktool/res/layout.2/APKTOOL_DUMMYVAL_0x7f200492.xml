@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable.3/orca_platform_game_admin_message_body_background" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ec3" android:layout_width="fill_parent" android:layout_height="wrap_content" fb:APKTOOL_DUMMYVAL_0x7f04004a="APKTOOL_DUMMYVAL_0x7f0b03b8" fb:APKTOOL_DUMMYVAL_0x7f040a4b="@color.2/APKTOOL_DUMMYVAL_0x7f1900f5" fb:APKTOOL_DUMMYVAL_0x7f040af4="false" fb:APKTOOL_DUMMYVAL_0x7f040af5="false" fb:APKTOOL_DUMMYVAL_0x7f040b01="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" fb:APKTOOL_DUMMYVAL_0x7f040b04="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002e" fb:APKTOOL_DUMMYVAL_0x7f040da8="1.91" />
+    <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ec5" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0056" style="@style.2/APKTOOL_DUMMYVAL_0x7f210273" />
+    <com.facebook.widget.text.BetterTextView android:layout_gravity="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ec7" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21062e" />
+</LinearLayout>

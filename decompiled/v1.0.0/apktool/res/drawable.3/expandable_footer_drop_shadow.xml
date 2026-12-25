@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <padding android:top="1.0dip" />
+            <solid android:color="#00cccccc" />
+            <corners android:radius="16.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="1.0dip" />
+            <solid android:color="#10cccccc" />
+            <corners android:radius="16.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="1.0dip" />
+            <solid android:color="#20cccccc" />
+            <corners android:radius="16.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="1.0dip" />
+            <solid android:color="#30cccccc" />
+            <corners android:radius="16.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="1.0dip" />
+            <solid android:color="#40cccccc" />
+            <corners android:radius="16.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="1.0dip" />
+            <solid android:color="#48cccccc" />
+            <corners android:radius="16.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="?APKTOOL_DUMMYVAL_0x7f0404b1" />
+            <corners android:topLeftRadius="16.0dip" android:topRightRadius="16.0dip" android:bottomLeftRadius="0.0dip" android:bottomRightRadius="0.0dip" />
+        </shape>
+    </item>
+</layer-list>

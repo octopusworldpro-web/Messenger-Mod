@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0836" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+    <com.facebook.widget.CustomFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0835" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_above="@id/APKTOOL_DUMMYVAL_0x7f0b048e" android:layout_below="@id/APKTOOL_DUMMYVAL_0x7f0b0836">
+        <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0838" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0839" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b083f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.facebook.widget.CustomFrameLayout>
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b083b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/APKTOOL_DUMMYVAL_0x7f0b048e" />
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b048e" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.facebook.resources.ui.FbImageButton android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0837" android:background="@drawable.3/close_button_background" android:visibility="gone" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:scaleType="fitXY" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" />
+        <com.facebook.resources.ui.FbLinearLayout android:layout_gravity="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0841" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005">
+            <com.facebook.ui.edittext.AnimatedHintsTextLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0834" android:background="@android:color/transparent" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.facebook.widget.text.BetterEditTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0840" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" android:inputType="text" android:imeOptions="actionDone" />
+            </com.facebook.ui.edittext.AnimatedHintsTextLayout>
+            <com.facebook.resources.ui.FbImageButton android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0833" android:background="@drawable.3/close_button_background" android:visibility="gone" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:scaleType="fitXY" android:layout_marginHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" />
+        </com.facebook.resources.ui.FbLinearLayout>
+    </com.facebook.resources.ui.FbFrameLayout>
+    <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b083a" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>

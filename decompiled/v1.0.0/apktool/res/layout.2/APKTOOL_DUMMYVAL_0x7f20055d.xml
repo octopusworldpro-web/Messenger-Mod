@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f69" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbLinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b08da" android:visibility="gone" style="@style.2/APKTOOL_DUMMYVAL_0x7f21018a">
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b08d9" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f210189" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b088b" android:visibility="gone" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f210189" />
+    </com.facebook.resources.ui.FbLinearLayout>
+    <com.facebook.widget.text.BetterTextView android:gravity="center" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04fc" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" android:textAlignment="center" android:paddingStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" style="@style.2/APKTOOL_DUMMYVAL_0x7f210195" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0288" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:visibility="gone" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0287" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.facebook.resources.ui.FbLinearLayout>

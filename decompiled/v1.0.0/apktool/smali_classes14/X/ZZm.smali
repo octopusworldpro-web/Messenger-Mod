@@ -1,0 +1,44 @@
+.class public final LX/ZZm;
+.super LX/ZXt;
+.source ""
+
+# interfaces
+.implements LX/c6g;
+
+
+# static fields
+.field public static final zze:LX/ZZm;
+
+.field public static volatile zzf:LX/c4B;
+
+
+# instance fields
+.field public zzc:I
+
+.field public zzd:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    new-instance v1, LX/ZZm;
+
+    invoke-direct {v1}, LX/ZXt;-><init>()V
+
+    sput-object v1, LX/ZZm;->zze:LX/ZZm;
+
+    const-class v0, LX/ZZm;
+
+    invoke-static {v1, v0}, LX/ZXt;->A03(LX/ZXt;Ljava/lang/Class;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, LX/ZXt;-><init>()V
+
+    return-void
+.end method

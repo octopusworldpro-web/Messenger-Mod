@@ -1,0 +1,43 @@
+.class public abstract LX/D9K;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:LX/2uH;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 12
+
+    const/4 v1, 0x0
+
+    const/high16 v2, 0x40400000    # 3.0f
+
+    const/16 v7, 0xb
+
+    const/16 v8, 0x30
+
+    const/high16 v4, 0x41200000    # 10.0f
+
+    const/high16 v5, 0x42140000    # 37.0f
+
+    const/16 v9, 0x10
+
+    const/high16 v6, 0x40100000    # 2.25f
+
+    const/16 v10, 0x16
+
+    const/16 v11, 0x20
+
+    new-instance v0, LX/2uH;
+
+    move v3, v2
+
+    invoke-direct/range {v0 .. v11}, LX/2uH;-><init>(Ljava/lang/Integer;FFFFFIIIII)V
+
+    sput-object v0, LX/D9K;->A00:LX/2uH;
+
+    return-void
+.end method

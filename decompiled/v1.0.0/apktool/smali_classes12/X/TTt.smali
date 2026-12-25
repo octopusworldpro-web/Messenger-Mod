@@ -1,0 +1,314 @@
+.class public final LX/TTt;
+.super LX/1Rh;
+.source ""
+
+
+# instance fields
+.field public A00:Lcom/facebook/auth/usersession/FbUserSession;
+
+.field public A01:LX/2Ev;
+
+.field public A02:LX/UQO;
+
+.field public A03:LX/VYU;
+
+.field public A04:Lcom/facebook/messaging/navigation/home/drawer/model/DrawerFolderKey;
+
+.field public A05:LX/VaA;
+
+.field public A06:LX/VaB;
+
+.field public A07:LX/VaC;
+
+.field public A08:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+.field public A09:Ljava/lang/Integer;
+
+.field public A0A:Ljava/util/List;
+
+
+# virtual methods
+.method public render(LX/2KW;)LX/1HM;
+    .locals 21
+
+    const/4 v6, 0x0
+
+    move-object/from16 v4, p1
+
+    invoke-static {v4, v6}, LX/Vlt;->A17(Ljava/lang/Object;I)V
+
+    const v0, -0x3b55fb27
+
+    invoke-virtual {v4, v0, v6}, LX/2KW;->A0B(II)V
+
+    :try_start_0
+    move-object/from16 v7, p0
+
+    iget-object v0, v7, LX/TTt;->A02:LX/UQO;
+
+    iget-object v3, v0, LX/UQO;->A03:LX/1We;
+
+    const/4 v2, 0x1
+
+    const v0, -0x53d03c3b
+
+    invoke-virtual {v4, v0, v6}, LX/2KW;->A0B(II)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    :try_start_1
+    new-array v1, v6, [Ljava/lang/Object;
+
+    const/4 v8, 0x4
+
+    new-instance v0, LX/Mno;
+
+    invoke-direct {v0, v4, v8}, LX/Mno;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v4, v0, v1}, LX/2KY;->A00(LX/2KW;Lkotlin/jvm/functions/Function0;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/19w;->A01(Ljava/lang/Object;)F
+
+    move-result v5
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :try_start_2
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    const v0, -0x53d03c3a
+
+    invoke-virtual {v4, v0, v6}, LX/2KW;->A0B(II)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    :try_start_3
+    new-array v9, v6, [Ljava/lang/Object;
+
+    const/16 v1, 0x1d
+
+    new-instance v0, LX/Sgf;
+
+    invoke-direct {v0, v4, v1}, LX/Sgf;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v4, v0, v9}, LX/2KY;->A00(LX/2KW;Lkotlin/jvm/functions/Function0;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/001;->A1T(Ljava/lang/Object;)Z
+
+    move-result v1
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    :try_start_4
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    const v0, -0x53d03c39
+
+    invoke-virtual {v4, v0, v6}, LX/2KW;->A0B(II)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    :try_start_5
+    new-instance v0, LX/VR6;
+
+    invoke-direct {v0, v5, v1}, LX/VR6;-><init>(FZ)V
+
+    invoke-static {v4, v3, v0}, LX/5Wm;->A00(LX/2KW;LX/1We;Lkotlin/jvm/functions/Function1;)LX/1We;
+
+    move-result-object v9
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_0
+
+    :try_start_6
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    const v0, -0x53d03c38
+
+    invoke-virtual {v4, v0, v6}, LX/2KW;->A0B(II)V
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+
+    :try_start_7
+    new-instance v0, LX/VRA;
+
+    invoke-direct {v0, v5, v8}, LX/VRA;-><init>(FI)V
+
+    invoke-static {v4, v3, v0}, LX/5Wm;->A00(LX/2KW;LX/1We;Lkotlin/jvm/functions/Function1;)LX/1We;
+
+    move-result-object v8
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_0
+
+    :try_start_8
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    const v0, -0x53d03c37
+
+    invoke-virtual {v4, v0, v6}, LX/2KW;->A0B(II)V
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_1
+
+    :try_start_9
+    const/16 v1, 0x28
+
+    new-instance v0, LX/Sgj;
+
+    invoke-direct {v0, v1}, LX/Sgj;-><init>(I)V
+
+    invoke-static {v4, v3, v0}, LX/5Wm;->A00(LX/2KW;LX/1We;Lkotlin/jvm/functions/Function1;)LX/1We;
+
+    move-result-object v0
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_0
+
+    :try_start_a
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    invoke-static {v9, v6}, LX/Vlt;->A17(Ljava/lang/Object;I)V
+
+    invoke-static {v8, v2, v0}, LX/8Or;->A1J(Ljava/lang/Object;ILjava/lang/Object;)V
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_1
+
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    const v0, -0x3b55fb26
+
+    invoke-virtual {v4, v0, v6}, LX/2KW;->A0B(II)V
+
+    :try_start_b
+    iget-object v3, v7, LX/TTt;->A06:LX/VaB;
+
+    iget-object v0, v7, LX/TTt;->A07:LX/VaC;
+
+    filled-new-array {v3, v0}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    const/16 v1, 0x8
+
+    new-instance v0, LX/iYg;
+
+    invoke-direct {v0, v7, v1}, LX/iYg;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v4, v0, v2}, LX/2Zx;->A00(LX/2KW;Lkotlin/jvm/functions/Function0;[Ljava/lang/Object;)V
+    :try_end_b
+    .catchall {:try_start_b .. :try_end_b} :catchall_1
+
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    const v0, -0x3b55fb25
+
+    invoke-virtual {v4, v0, v6}, LX/2KW;->A0B(II)V
+
+    :try_start_c
+    const/16 v1, 0x14
+
+    new-instance v0, LX/VN6;
+
+    invoke-direct {v0, v7, v1}, LX/VN6;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v4, v0}, LX/Bab;->A0z(LX/2KW;Lkotlin/jvm/functions/Function0;)Lkotlin/jvm/functions/Function0;
+
+    move-result-object v2
+    :try_end_c
+    .catchall {:try_start_c .. :try_end_c} :catchall_1
+
+    sget-object v5, LX/1Yw;->A02:LX/23J;
+
+    invoke-static {}, LX/001;->A11()Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    invoke-interface {v3}, LX/VaB;->isShowing()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v3, v7, LX/TTt;->A08:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+    const/4 v10, 0x0
+
+    invoke-static {v3}, LX/Vlt;->A14(Ljava/lang/Object;)V
+
+    invoke-static {v2}, LX/Vlt;->A0v(Ljava/lang/Object;)V
+
+    new-instance v1, LX/TQ7;
+
+    invoke-direct {v1}, LX/1HM;-><init>()V
+
+    iput-object v8, v1, LX/TQ7;->A00:LX/1We;
+
+    iput-object v3, v1, LX/TQ7;->A02:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+    iput-object v2, v1, LX/TQ7;->A03:Lkotlin/jvm/functions/Function0;
+
+    iput-object v10, v1, LX/TQ7;->A01:LX/1We;
+
+    sput v6, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    invoke-virtual {v4, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    iget-object v12, v7, LX/TTt;->A03:LX/VYU;
+
+    iget-object v8, v7, LX/TTt;->A00:Lcom/facebook/auth/usersession/FbUserSession;
+
+    iget-object v2, v7, LX/TTt;->A05:LX/VaA;
+
+    iget-object v1, v7, LX/TTt;->A0A:Ljava/util/List;
+
+    iget-object v14, v7, LX/TTt;->A04:Lcom/facebook/messaging/navigation/home/drawer/model/DrawerFolderKey;
+
+    iget-object v11, v7, LX/TTt;->A01:LX/2Ev;
+
+    iget-object v0, v7, LX/TTt;->A09:Ljava/lang/Integer;
+
+    new-instance v7, LX/Tax;
+
+    move-object v13, v10
+
+    move-object/from16 v17, v10
+
+    move-object/from16 v19, v1
+
+    move/from16 v20, v6
+
+    move-object/from16 v16, v3
+
+    move-object/from16 v18, v0
+
+    move-object v15, v2
+
+    invoke-direct/range {v7 .. v20}, LX/Tax;-><init>(Lcom/facebook/auth/usersession/FbUserSession;LX/1We;LX/2rC;LX/2Ev;LX/VYU;LX/UHN;Lcom/facebook/messaging/navigation/home/drawer/model/DrawerFolderKey;LX/VaA;Lcom/facebook/mig/scheme/interfaces/MigColorScheme;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/List;Z)V
+
+    invoke-virtual {v4, v7}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    invoke-static {v5, v4, v6}, LX/Bad;->A0Y(LX/1Yw;Ljava/util/List;Z)LX/2LR;
+
+    move-result-object v0
+
+    return-object v0
+
+    :catchall_0
+    :try_start_d
+    move-exception v0
+
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    throw v0
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-virtual {v4}, LX/2KW;->A08()V
+
+    throw v0
+.end method

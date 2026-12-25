@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.fbui.widget.slidingviewgroup.SlidingViewGroup android:layout_gravity="bottom|center" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04d1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center_horizontal" android:background="@drawable.3/bottom_sheet_art_picker_top_notch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="20.0dip" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10ad" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10c5" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0de1" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <com.facebook.fbui.widget.pagerindicator.TabbedViewPagerIndicator android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0de2" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0056" app:APKTOOL_DUMMYVAL_0x7f0404e2="true" app:APKTOOL_DUMMYVAL_0x7f040c8a="@layout.2/APKTOOL_DUMMYVAL_0x7f2000ab" />
+    </LinearLayout>
+</com.facebook.fbui.widget.slidingviewgroup.SlidingViewGroup>

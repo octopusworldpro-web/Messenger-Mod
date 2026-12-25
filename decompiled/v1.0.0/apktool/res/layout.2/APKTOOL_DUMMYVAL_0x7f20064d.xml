@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0502" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10bb" android:layout_width="fill_parent" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f04031d="false">
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10bc" android:layout_width="fill_parent" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f040810="APKTOOL_DUMMYVAL_0x7f0b06c7|APKTOOL_DUMMYVAL_0x7f0b1099|APKTOOL_DUMMYVAL_0x7f0b1179" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <ViewStub android:layout_gravity="end|center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10bd" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005b7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" app:APKTOOL_DUMMYVAL_0x7f040810="APKTOOL_DUMMYVAL_0x7f0b06c7|APKTOOL_DUMMYVAL_0x7f0b1099|APKTOOL_DUMMYVAL_0x7f0b1179" />
+    <com.facebook.threadview.ThreadViewMessagesRecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1349" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:APKTOOL_DUMMYVAL_0x7f0407ca="com.facebook.messaging.threadview.coordinator.CoordinatorLayoutBehaviorDelegator" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

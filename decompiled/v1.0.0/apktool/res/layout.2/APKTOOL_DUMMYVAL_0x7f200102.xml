@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.tabs.TabLayout android:layout_gravity="bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12b9" android:background="@android:color/transparent" android:layout_width="36.0dip" android:layout_height="5.0dip" android:layout_marginBottom="8.0dip" app:APKTOOL_DUMMYVAL_0x7f040c7c="@drawable.3/tab_dot" app:APKTOOL_DUMMYVAL_0x7f040c88="0.0dip" />
+    <androidx.viewpager.widget.ViewPager android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0463" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="14.0dip" />
+</com.facebook.widget.CustomFrameLayout>

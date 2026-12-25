@@ -1,0 +1,38 @@
+.class public final LX/Hze;
+.super LX/3I9;
+.source ""
+
+# interfaces
+.implements LX/JsF;
+
+
+# direct methods
+.method public constructor <init>(I[I)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, LX/fbX;-><init>(I[I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public AQZ()LX/KAv;
+    .locals 4
+
+    const-class v3, LX/Hzd;
+
+    const v2, 0x3980d034
+
+    const v1, 0x2d5559d6
+
+    const v0, -0x2b6870dd
+
+    invoke-virtual {p0, v1, v0, v3, v2}, LX/3I9;->getCachedNullableConcreteReinterpret(IILjava/lang/Class;I)Lcom/facebook/graphservice/tree/TreeJNI;
+
+    move-result-object v0
+
+    check-cast v0, LX/KAv;
+
+    return-object v0
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b13" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.fresco.vito.view.ImageViewWithAspectRatio android:id="@id/APKTOOL_DUMMYVAL_0x7f0b134b" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.fbui.widget.text.ImageWithTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b07b6" android:layout_width="fill_parent" android:layout_height="fill_parent" app:APKTOOL_DUMMYVAL_0x7f0402d0="APKTOOL_DUMMYVAL_0x7f0b1397" />
+</com.facebook.widget.CustomFrameLayout>

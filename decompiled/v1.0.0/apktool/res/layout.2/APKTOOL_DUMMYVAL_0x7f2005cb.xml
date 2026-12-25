@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1084" android:layout_width="40.0dip" android:layout_height="4.0dip" android:layout_marginTop="8.0dip" android:paddingVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002b" />
+    <android.widget.LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002b">
+        <com.facebook.smartcapture.ui.ResourcesTextView android:textStyle="bold" android:textColor="?APKTOOL_DUMMYVAL_0x7f040b37" android:gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1086" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+        <com.facebook.smartcapture.ui.ResourcesTextView android:textColor="?APKTOOL_DUMMYVAL_0x7f040b3f" android:gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1085" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+    </android.widget.LinearLayout>
+    <View android:background="?APKTOOL_DUMMYVAL_0x7f040b14" android:layout_width="fill_parent" android:layout_height="0.5dip" android:paddingVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002b" />
+    <android.widget.LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.smartcapture.ui.ResourcesTextView android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1902f9" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1083" android:background="@drawable.3/sc_elevated_background_action" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:paddingHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002b" />
+        <com.facebook.smartcapture.ui.ResourcesTextView android:textColor="?APKTOOL_DUMMYVAL_0x7f040b37" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1081" android:background="@drawable.3/sc_elevated_background_action" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:paddingHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002b" />
+    </android.widget.LinearLayout>
+</merge>

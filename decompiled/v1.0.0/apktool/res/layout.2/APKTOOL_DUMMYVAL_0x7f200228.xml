@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03a4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerVertical="true">
+        <com.facebook.resources.ui.FbFrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.facebook.quicksilver.views.loading.progress.CircularProgressView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a5d" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00cb" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00cb" fb:APKTOOL_DUMMYVAL_0x7f040aa5="@color.2/APKTOOL_DUMMYVAL_0x7f190068" fb:APKTOOL_DUMMYVAL_0x7f040aa8="@color.2/APKTOOL_DUMMYVAL_0x7f19008e" fb:APKTOOL_DUMMYVAL_0x7f040aa9="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0035" />
+            <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a61" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0028" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0028" />
+        </com.facebook.resources.ui.FbFrameLayout>
+        <com.facebook.quicksilver.views.loading.progress.ProgressTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00c9" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f19012a" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a69" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif-medium" />
+        <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00ca" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190052" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a6b" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b11db" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true" />
+</merge>

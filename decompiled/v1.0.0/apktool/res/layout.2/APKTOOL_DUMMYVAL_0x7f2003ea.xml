@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="@android:color/white" android:gravity="center" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@null"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

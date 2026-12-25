@@ -1,0 +1,74 @@
+package X;
+
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.emojigames.kit.EmojiGameInput;
+import com.facebook.mobileconfig.factory.MobileConfigUnsafeContext;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.b9l, reason: case insensitive filesystem */
+/* loaded from: classes14.dex */
+public final class C77217b9l implements InterfaceC64506Vcr {
+    public static final C77217b9l A00 = new C77217b9l();
+    public static final EnumC73626Zwf A01 = EnumC73626Zwf.CATCH;
+    public static final java.util.Set A02 = AbstractC57732wO.A0S(new String[]{"🐟", "🐠", "🐡", "🎣", "🦈", "🐙", "🦑", "🐳", "🦞", "🦀", "🦐"});
+
+    @Override // X.InterfaceC64506Vcr
+    public EnumC73626Zwf C1V() {
+        return A01;
+    }
+
+    @Override // X.InterfaceC64506Vcr
+    public java.util.Set Dlp() {
+        return A02;
+    }
+
+    @Override // X.InterfaceC64506Vcr
+    public boolean ERT(FbUserSession fbUserSession) {
+        Object A04;
+        long j;
+        if (KDD.A1W(fbUserSession)) {
+            A04 = C59412zN.A07();
+            j = 36321404552168645L;
+        } else {
+            A04 = C59412zN.A04();
+            j = 72343230839207662L;
+        }
+        return MobileConfigUnsafeContext.A0C(A04, j);
+    }
+
+    @Override // X.InterfaceC64506Vcr
+    public void EdO(FbUserSession fbUserSession, C74493aBF c74493aBF, EmojiGameInput emojiGameInput) {
+        String str = emojiGameInput.A01;
+        boolean z = emojiGameInput.A03;
+        Integer num = emojiGameInput.A00;
+        C72277Yyn c72277Yyn = new C72277Yyn();
+        c72277Yyn.A0H = fbUserSession;
+        c72277Yyn.setArguments(AbstractC71806Yoj.A09(num, str, z));
+        VZM vzm = c74493aBF.A02;
+        if (vzm != null) {
+            c72277Yyn.A0Z = new C58169Skj(vzm, 10);
+        }
+        InterfaceC80506c54 interfaceC80506c54 = c74493aBF.A03;
+        if (interfaceC80506c54 != null) {
+            c72277Yyn.A0Y = AbstractC71803Yog.A0z(interfaceC80506c54, 23);
+        }
+        Function0 function0 = c74493aBF.A04;
+        if (function0 != null) {
+            c72277Yyn.A0X = function0;
+            Function1 function1 = c74493aBF.A05;
+            if (function1 != null) {
+                c72277Yyn.A0X = new C64013VNt(c72277Yyn, function1, 12);
+            }
+        }
+        InterfaceC80695c8O interfaceC80695c8O = c74493aBF.A01;
+        if (interfaceC80695c8O != null) {
+            c72277Yyn.A0K = interfaceC80695c8O;
+        }
+        InterfaceC80638c7O interfaceC80638c7O = c74493aBF.A00;
+        c72277Yyn.A0J = interfaceC80638c7O;
+        if (interfaceC80638c7O != null) {
+            interfaceC80638c7O.Gbg(c72277Yyn, "emoji_catch_fragment_tag");
+        }
+    }
+}

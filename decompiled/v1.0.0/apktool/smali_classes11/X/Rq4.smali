@@ -1,0 +1,211 @@
+.class public final LX/Rq4;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/Sa3;
+
+
+# instance fields
+.field public A00:Lcom/facebook/auth/usersession/FbUserSession;
+
+.field public A01:LX/R9v;
+
+
+# virtual methods
+.method public EtR(LX/Pup;Ljava/lang/String;Ljava/lang/String;IIIZ)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public FDS(J)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public FDb(LX/PsX;LX/Pup;LX/Pns;IIII)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public synthetic FHJ()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public synthetic FMD(Lcom/facebook/messaging/model/threadkey/ThreadKey;LX/PsX;LX/Pup;LX/Pns;IIIII)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public synthetic FNT(JZ)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public synthetic FNU(Lcom/facebook/messaging/model/threadkey/ThreadKey;J)V
+    .locals 0
+
+    invoke-static {p1, p0, p2, p3}, LX/RS9;->A00(Lcom/facebook/messaging/model/threadkey/ThreadKey;LX/Sa3;J)V
+
+    return-void
+.end method
+
+.method public synthetic FNV(JZ)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public synthetic FNW(Lcom/facebook/messaging/model/threadkey/ThreadKey;J)V
+    .locals 0
+
+    invoke-static {p1, p0, p2, p3}, LX/RS9;->A01(Lcom/facebook/messaging/model/threadkey/ThreadKey;LX/Sa3;J)V
+
+    return-void
+.end method
+
+.method public FNX(JZ)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public Fc6(LX/PsX;LX/Pup;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public FcF(LX/PsX;LX/Pup;LX/Pns;IIIII)V
+    .locals 5
+
+    invoke-static {p3}, LX/Vlt;->A13(Ljava/lang/Object;)V
+
+    invoke-virtual {p3}, LX/Pns;->A04()LX/Pnz;
+
+    move-result-object v2
+
+    instance-of v0, v2, LX/Pnw;
+
+    if-eqz v0, :cond_2
+
+    iget-object v1, p0, LX/Rq4;->A01:LX/R9v;
+
+    check-cast v2, LX/Pnw;
+
+    iget-object v0, v2, LX/Pnw;->A00:Lcom/facebook/user/model/User;
+
+    invoke-static {v0}, LX/Vlt;->A13(Ljava/lang/Object;)V
+
+    iget-object v4, v1, LX/R9v;->A00:LX/QwQ;
+
+    iget-object v3, v0, Lcom/facebook/user/model/User;->A0p:Lcom/facebook/user/model/UserKey;
+
+    invoke-static {v3}, LX/Vlt;->A0r(Ljava/lang/Object;)V
+
+    iget-object v2, v4, LX/QwQ;->A06:LX/Q5P;
+
+    if-eqz v2, :cond_1
+
+    iget-object v0, v2, LX/Q5P;->A05:LX/0T4;
+
+    invoke-interface {v0}, LX/0T4;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/view/inputmethod/InputMethodManager;
+
+    iget-object v0, v2, LX/Q5P;->A01:Lcom/facebook/litho/LithoView;
+
+    if-nez v0, :cond_0
+
+    invoke-static {}, LX/Bab;->A1A()V
+
+    invoke-static {}, LX/0PS;->createAndThrow()LX/0PS;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    invoke-static {v0, v1}, LX/Baf;->A17(Landroid/view/View;Landroid/view/inputmethod/InputMethodManager;)V
+
+    :cond_1
+    iget-object v0, v4, LX/QwQ;->A04:LX/13Y;
+
+    invoke-static {v0}, LX/19w;->A0l(LX/13X;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/KEx;
+
+    const/4 v1, 0x5
+
+    new-instance v0, LX/M7x;
+
+    invoke-direct {v0, v4, v1}, LX/M7x;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v2, v0, v3}, LX/KEx;->A04(LX/SX3;Lcom/facebook/user/model/UserKey;)V
+
+    :cond_2
+    return-void
+.end method
+
+.method public synthetic FcG(Lcom/facebook/messaging/model/threadkey/ThreadKey;LX/PsX;LX/Pup;LX/Pns;IIIII)V
+    .locals 9
+
+    move-object v2, p0
+
+    move-object v0, p2
+
+    move-object v1, p3
+
+    move-object v3, p4
+
+    move v4, p5
+
+    move v5, p6
+
+    move/from16 v6, p7
+
+    move/from16 v7, p8
+
+    move/from16 v8, p9
+
+    invoke-static/range {v0 .. v8}, LX/RS9;->A02(LX/PsX;LX/Pup;LX/Sa3;LX/Pns;IIIII)V
+
+    return-void
+.end method
+
+.method public FcZ()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public synthetic FgY(LX/PsX;LX/Pup;LX/Pns;Lcom/facebook/user/model/UserKey;IIIIIZ)Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public FhG(LX/PsX;LX/Pup;LX/Pns;IIIIIJ)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public Gc9()V
+    .locals 0
+
+    return-void
+.end method

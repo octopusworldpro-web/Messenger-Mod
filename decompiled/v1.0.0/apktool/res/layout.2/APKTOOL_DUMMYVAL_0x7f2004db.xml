@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.fbui.widget.layout.ImageBlockLayout android:gravity="center_vertical" android:background="@drawable.3/payment_preference_divider" android:layout_width="fill_parent" android:layout_height="64.0dip" uib:APKTOOL_DUMMYVAL_0x7f040d0c="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:uib="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0146" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginStart="6.0dip" uib:APKTOOL_DUMMYVAL_0x7f040813="true" />
+    <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0073" android:textColor="?APKTOOL_DUMMYVAL_0x7f040476" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e20" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001d" android:textColor="?APKTOOL_DUMMYVAL_0x7f0404a2" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e21" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" />
+</com.facebook.fbui.widget.layout.ImageBlockLayout>

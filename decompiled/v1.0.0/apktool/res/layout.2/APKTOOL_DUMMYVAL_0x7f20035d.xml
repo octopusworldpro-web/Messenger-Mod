@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13fe" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.messaging.montage.viewer.progressindicator.MontageProgressIndicatorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f2d" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13fd" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.facebook.resources.ui.FbLinearLayout>

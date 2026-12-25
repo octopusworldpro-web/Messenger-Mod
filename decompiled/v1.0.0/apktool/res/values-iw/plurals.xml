@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">יש להקליד לפחות %1$d תווים.</item>
+        <item quantity="one">יש להקליד לפחות תו אחד (%1$d).</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">%1$d שיחות</item>
+        <item quantity="one">%1$d שיחה</item>
+    </plurals>
+</resources>

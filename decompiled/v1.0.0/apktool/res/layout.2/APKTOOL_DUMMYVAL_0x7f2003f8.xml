@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b064a" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0028" />
+    <androidx.cardview.widget.CardView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0648" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/APKTOOL_DUMMYVAL_0x7f070008">
+        <com.facebook.messaging.rtc.incall.impl.active.drawer.ui.ActiveDrawerContainer android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0647" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

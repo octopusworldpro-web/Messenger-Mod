@@ -1,0 +1,112 @@
+.class public final LX/bTG;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/cGh;
+
+
+# static fields
+.field public static final A00:LX/bTG;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, LX/bTG;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/bTG;->A00:LX/bTG;
+
+    const-string v0, "sdkVersion"
+
+    invoke-static {v0}, LX/bQ2;->A00(Ljava/lang/String;)LX/Zqd;
+
+    move-result-object v2
+
+    const-string v0, "osBuild"
+
+    invoke-static {v2, v0}, LX/bQ2;->A06(LX/Zqd;Ljava/lang/String;)V
+
+    const-string v0, "brand"
+
+    invoke-static {v2, v0}, LX/bQ2;->A07(LX/Zqd;Ljava/lang/String;)V
+
+    const-string v0, "device"
+
+    invoke-static {v2, v0}, LX/bQ2;->A08(LX/Zqd;Ljava/lang/String;)V
+
+    const-string v0, "hardware"
+
+    invoke-static {v2, v0}, LX/bQ2;->A09(LX/Zqd;Ljava/lang/String;)V
+
+    const-string v0, "manufacturer"
+
+    invoke-static {v2, v0}, LX/bQ2;->A0A(LX/Zqd;Ljava/lang/String;)V
+
+    const-string v0, "model"
+
+    invoke-static {v2, v0}, LX/bQ2;->A0B(LX/Zqd;Ljava/lang/String;)V
+
+    const-string v0, "product"
+
+    invoke-static {v0}, LX/Yoh;->A0d(Ljava/lang/String;)LX/hCx;
+
+    move-result-object v1
+
+    const/16 v0, 0x8
+
+    invoke-static {v2, v1, v0}, LX/bQ2;->A05(LX/Zqd;LX/hCx;I)V
+
+    const-string v0, "soc"
+
+    invoke-static {v0}, LX/Yoh;->A0d(Ljava/lang/String;)LX/hCx;
+
+    move-result-object v1
+
+    const/16 v0, 0x9
+
+    invoke-static {v2, v1, v0}, LX/bQ2;->A05(LX/Zqd;LX/hCx;I)V
+
+    const-string v0, "socMetaBuildId"
+
+    invoke-static {v0}, LX/Yoh;->A0d(Ljava/lang/String;)LX/hCx;
+
+    move-result-object v1
+
+    const/16 v0, 0xa
+
+    invoke-static {v2, v1, v0}, LX/bQ2;->A05(LX/Zqd;LX/hCx;I)V
+
+    const-string v0, "fingerprint"
+
+    invoke-static {v0}, LX/Yoh;->A0d(Ljava/lang/String;)LX/hCx;
+
+    move-result-object v1
+
+    const/16 v0, 0xb
+
+    invoke-static {v2, v1, v0}, LX/bQ2;->A05(LX/Zqd;LX/hCx;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic AsM(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    throw v0
+.end method

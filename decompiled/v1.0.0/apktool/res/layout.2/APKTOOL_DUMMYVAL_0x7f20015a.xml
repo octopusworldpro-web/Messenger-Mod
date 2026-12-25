@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="?APKTOOL_DUMMYVAL_0x7f040b09" android:padding="40.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.smartcapture.ui.ResourcesTextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="?APKTOOL_DUMMYVAL_0x7f040b38" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13de" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" />
+    <com.facebook.smartcapture.ui.ResourcesTextView android:textSize="15.0sp" android:textColor="?APKTOOL_DUMMYVAL_0x7f040b40" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dip" android:text="@string/APKTOOL_DUMMYVAL_0x7f14009d" />
+    <com.facebook.smartcapture.ui.ResourcesButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02ee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="@string/APKTOOL_DUMMYVAL_0x7f14009b" android:paddingVertical="10.0dip" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102a4" />
+    <com.facebook.smartcapture.ui.ResourcesButton android:textSize="15.0sp" android:textColor="?APKTOOL_DUMMYVAL_0x7f040b38" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02ef" android:background="?APKTOOL_DUMMYVAL_0x7f040b09" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_DUMMYVAL_0x7f14009c" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbTextView android:textColor="?android:textColorSecondary" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fa9" android:padding="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@null" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0faa" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</merge>

@@ -1,0 +1,12 @@
+{
+  "assets/internalprefs/arm64-v8a/downloadnative2.so": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "assets/internalprefs/arm64-v8a/libcxx4.so": "d3e601417aa94c60c487612c771f4cc053ccf24ba082f0f65b2d8118d2389a26",
+  "assets/internalprefs/arm64-v8a/liborca_internalprefs.so": "ebc6c8fa7ae801c3451861db37f5650afe0deb1eb3b2027543bcb814792818fa",
+  "assets/internalprefs/arm64-v8a/libsomenative.so": "5e66155b69890cea3effd37cdbb68abd2cef94f4bc75debe58f9ab1c0edd8e34",
+  "assets/internalprefs/libs.txt": "1e93c5cf19ef3c4836be683cc53109b63e3b7aa2eba949144a4fc10081c266c4",
+  "assets/internalprefs/metadata.txt": "4554ae9d838164fa5b5f962c60479fa5a54b3988f3580b1d1b9fb34293ae98fc",
+  "assets/internalprefs/qpl_marker_names/marker_names.tsv": "99ed3d33acb9a3f6435a88b8ed5d53542613924977f728557ceb51098b5bc29c",
+  "assets/internalprefs/store-0.dex.spo": "7fc9a75a4874eb98bbd0e96969dd03108a4e406fb060d4757e6232effa4c2a55",
+  "lib/arm64-v8a/downloadnative1.so": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "lib/arm64-v8a/libcxx3.so": "4b836a4d902227520b0d86817291e406d603d5ceea7e7ba377ba102e8eb25307"
+}

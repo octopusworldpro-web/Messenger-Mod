@@ -1,0 +1,13 @@
+package X;
+
+import java.io.Closeable;
+
+/* renamed from: X.YBq, reason: case insensitive filesystem */
+/* loaded from: classes13.dex */
+public final class C70347YBq implements Closeable {
+    public static final C70347YBq A00 = new C70347YBq();
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+    }
+}

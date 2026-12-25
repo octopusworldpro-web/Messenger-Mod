@@ -1,0 +1,142 @@
+package X;
+
+import com.facebook.msys.mca.Mailbox;
+import com.facebook.msys.mca.MailboxCallback;
+import com.facebook.msys.mca.MailboxFeature;
+
+/* renamed from: X.RwC, reason: case insensitive filesystem */
+/* loaded from: classes11.dex */
+public final class C56499RwC implements MailboxCallback {
+    public final /* synthetic */ int A00;
+    public final /* synthetic */ int A01;
+    public final /* synthetic */ int A02;
+    public final /* synthetic */ int A03;
+    public final /* synthetic */ int A04;
+    public final /* synthetic */ int A05;
+    public final /* synthetic */ long A06;
+    public final /* synthetic */ long A07;
+    public final /* synthetic */ C48642ex A08;
+    public final /* synthetic */ C28N A09;
+    public final /* synthetic */ Boolean A0A;
+    public final /* synthetic */ Number A0B;
+    public final /* synthetic */ Number A0C;
+    public final /* synthetic */ Number A0D;
+    public final /* synthetic */ Number A0E;
+    public final /* synthetic */ Number A0F;
+    public final /* synthetic */ Number A0G;
+    public final /* synthetic */ Number A0H;
+    public final /* synthetic */ Number A0I;
+    public final /* synthetic */ Number A0J;
+    public final /* synthetic */ Number A0K;
+    public final /* synthetic */ Number A0L;
+    public final /* synthetic */ Number A0M;
+    public final /* synthetic */ Number A0N;
+    public final /* synthetic */ Number A0O;
+    public final /* synthetic */ String A0P;
+    public final /* synthetic */ String A0Q;
+    public final /* synthetic */ String A0R;
+    public final /* synthetic */ String A0S;
+    public final /* synthetic */ String A0T;
+    public final /* synthetic */ String A0U;
+    public final /* synthetic */ String A0V;
+    public final /* synthetic */ String A0W;
+    public final /* synthetic */ String A0X;
+    public final /* synthetic */ String A0Y;
+    public final /* synthetic */ String A0Z;
+    public final /* synthetic */ String A0a;
+    public final /* synthetic */ String A0b;
+    public final /* synthetic */ String A0c;
+    public final /* synthetic */ String A0d;
+    public final /* synthetic */ String A0e;
+    public final /* synthetic */ String A0f;
+    public final /* synthetic */ String A0g;
+
+    public C56499RwC(C48642ex c48642ex, C28N c28n, Boolean bool, Number number, Number number2, Number number3, Number number4, Number number5, Number number6, Number number7, Number number8, Number number9, Number number10, Number number11, Number number12, Number number13, Number number14, String str, String str2, String str3, String str4, String str5, String str6, String str7, String str8, String str9, String str10, String str11, String str12, String str13, String str14, String str15, String str16, String str17, String str18, int i, int i2, int i3, int i4, int i5, int i6, long j, long j2) {
+        this.A03 = i;
+        this.A08 = c48642ex;
+        this.A05 = i2;
+        this.A04 = i3;
+        this.A00 = i4;
+        this.A01 = i5;
+        this.A02 = i6;
+        this.A06 = j;
+        this.A07 = j2;
+        this.A0d = str;
+        this.A0c = str2;
+        this.A0L = number;
+        this.A0Q = str3;
+        this.A0S = str4;
+        this.A0e = str5;
+        this.A0b = str6;
+        this.A0G = number2;
+        this.A0F = number3;
+        this.A0f = str7;
+        this.A0g = str8;
+        this.A0N = number4;
+        this.A0O = number5;
+        this.A0X = str9;
+        this.A0D = number6;
+        this.A0M = number7;
+        this.A0V = str10;
+        this.A0R = str11;
+        this.A0B = number8;
+        this.A0K = number9;
+        this.A0C = number10;
+        this.A0U = str12;
+        this.A0P = str13;
+        this.A0Z = str14;
+        this.A0H = number11;
+        this.A0A = bool;
+        this.A0J = number12;
+        this.A0I = number13;
+        this.A0T = str15;
+        this.A0a = str16;
+        this.A0Y = str17;
+        this.A0W = str18;
+        this.A0E = number14;
+        this.A09 = c28n;
+    }
+
+    @Override // com.facebook.msys.mca.MailboxCallback
+    public /* bridge */ /* synthetic */ void onCompletion(Object obj) {
+        int i = this.A03;
+        AbstractC48652ey.A06(i);
+        C48642ex c48642ex = this.A08;
+        REX rex = new REX();
+        int i2 = this.A05;
+        int i3 = this.A04;
+        int i4 = this.A00;
+        int i5 = this.A01;
+        int i6 = this.A02;
+        long j = this.A06;
+        long j2 = this.A07;
+        String str = this.A0d;
+        String str2 = this.A0c;
+        Number number = this.A0L;
+        String str3 = this.A0Q;
+        String str4 = this.A0S;
+        String str5 = this.A0e;
+        String str6 = this.A0b;
+        Number number2 = this.A0G;
+        Number number3 = this.A0F;
+        String str7 = this.A0f;
+        String str8 = this.A0g;
+        Number number4 = this.A0N;
+        Number number5 = this.A0O;
+        String str9 = this.A0X;
+        Number number6 = this.A0D;
+        Number number7 = this.A0M;
+        String str10 = this.A0V;
+        String str11 = this.A0R;
+        Number number8 = this.A0B;
+        Number number9 = this.A0K;
+        Number number10 = this.A0C;
+        String str12 = this.A0U;
+        String str13 = this.A0P;
+        String str14 = this.A0Z;
+        Number number11 = this.A0H;
+        C56526Rwe c56526Rwe = new C56526Rwe(this, this.A0A, number, number2, number3, number4, number5, number6, number7, number8, number9, number10, number11, this.A0J, this.A0I, this.A0E, str, str2, str3, str4, str5, str6, str7, str8, str9, str10, str11, str12, str13, str14, this.A0T, this.A0a, this.A0Y, this.A0W, i, i2, i3, i4, i5, i6, j, j2);
+        AbstractC32170Gq7 abstractC32170Gq7 = C28N.A00;
+        MailboxFeature.safeDispatchToDbConnectionAndResolve((Mailbox) obj, c48642ex, rex, 0, 1, null, "TamClientXmaReplyWithAttachment", c56526Rwe);
+    }
+}

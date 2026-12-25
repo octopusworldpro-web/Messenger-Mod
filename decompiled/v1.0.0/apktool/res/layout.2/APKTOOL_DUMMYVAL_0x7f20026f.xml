@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1346" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.widget.CustomRelativeLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1347" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" fb:APKTOOL_DUMMYVAL_0x7f040d59="ThreadListFragmentContainer">
+        <com.facebook.widget.CustomFrameLayout android:layout_gravity="center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0978" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/APKTOOL_DUMMYVAL_0x7f0b0f44">
+            <com.facebook.widget.FbSwipeRefreshLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1345" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.facebook.messaging.inbox.fragment.gesture.VerticalSwipeGestureHandlingLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1348" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <com.facebook.widget.recyclerview.BetterRecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b132a" android:background="@drawable.3/thread_list_no_highlight_hack" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                </com.facebook.messaging.inbox.fragment.gesture.VerticalSwipeGestureHandlingLayout>
+            </com.facebook.widget.FbSwipeRefreshLayout>
+        </com.facebook.widget.CustomFrameLayout>
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f44" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200547" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0f44" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0487" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20010f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b150c" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2000e5" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b150b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+        <com.facebook.widget.listview.EmptyListViewItem android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1329" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06f9" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200142" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b06f9" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0516" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200133" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.facebook.widget.CustomRelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,33 @@
+.class public final LX/IxB;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final A00:LX/13X;
+
+.field public final A01:LX/13X;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const v0, 0x1c25b
+
+    invoke-static {v0}, LX/2wR;->A00(I)LX/2wR;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/IxB;->A00:LX/13X;
+
+    invoke-static {}, LX/5NA;->A0L()LX/2wP;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/IxB;->A01:LX/13X;
+
+    return-void
+.end method

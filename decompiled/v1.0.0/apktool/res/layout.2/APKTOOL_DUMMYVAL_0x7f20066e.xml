@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.fbui.widget.layout.ImageBlockLayout android:gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0952" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="wrap_content" android:layout_height="wrap_content" fb:APKTOOL_DUMMYVAL_0x7f040d0c="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a014b"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.resources.ui.FbFrameLayout android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e32" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" fb:APKTOOL_DUMMYVAL_0x7f040813="true">
+        <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:layout_gravity="start|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e30" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" fb:APKTOOL_DUMMYVAL_0x7f04004a="APKTOOL_DUMMYVAL_0x7f0b078f" fb:APKTOOL_DUMMYVAL_0x7f040a4c="APKTOOL_DUMMYVAL_0x7f0b078f" fb:APKTOOL_DUMMYVAL_0x7f040b01="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" />
+        <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:layout_gravity="end|bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e2c" android:visibility="gone" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" fb:APKTOOL_DUMMYVAL_0x7f04004a="APKTOOL_DUMMYVAL_0x7f0b078f" />
+    </com.facebook.resources.ui.FbFrameLayout>
+    <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e36" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f210194" />
+    <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e34" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f210193" />
+</com.facebook.fbui.widget.layout.ImageBlockLayout>

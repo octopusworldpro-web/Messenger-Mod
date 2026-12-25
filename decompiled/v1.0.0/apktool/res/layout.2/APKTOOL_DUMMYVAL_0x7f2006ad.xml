@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentStart="true">
+        <com.facebook.picassolike.PicassoLikeViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14f8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0073" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900ab" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14f9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" />
+    </LinearLayout>
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0538" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+</com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105b5"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:orca="http://schemas.android.com/apk/res-auto">
+    <com.facebook.widget.tiles.ThreadTileView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e02" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000f" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000f" orca:APKTOOL_DUMMYVAL_0x7f04007a="true" orca:APKTOOL_DUMMYVAL_0x7f040cf3="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000f" />
+    <com.facebook.messaging.ui.name.ThreadNameView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e01" android:layout_marginTop="18.0dip" android:layout_marginBottom="4.0dip" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105c0" />
+    <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0dff" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105bb" />
+</LinearLayout>

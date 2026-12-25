@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0930" android:layout_width="wrap_content" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0407de="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a006c" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05c5" android:layout_width="wrap_content" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0407de="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0071" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05c6" android:layout_width="wrap_content" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0407de="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0072" />
+    <com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0019" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0407d4="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407db="@id/APKTOOL_DUMMYVAL_0x7f0b05c6" app:APKTOOL_DUMMYVAL_0x7f0407ed="@id/APKTOOL_DUMMYVAL_0x7f0b0930" app:APKTOOL_DUMMYVAL_0x7f0407f2="APKTOOL_DUMMYVAL_0x7f0b0de6">
+        <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f41" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" />
+        <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f40" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/APKTOOL_DUMMYVAL_0x7f0b0f41" android:layout_toEndOf="@id/APKTOOL_DUMMYVAL_0x7f0b0f41" style="@style.2/APKTOOL_DUMMYVAL_0x7f210190" />
+    </com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

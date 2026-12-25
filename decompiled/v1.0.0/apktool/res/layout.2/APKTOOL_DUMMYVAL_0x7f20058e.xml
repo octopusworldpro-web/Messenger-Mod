@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20058c" />
+    <TextView android:textColor="@color/APKTOOL_DUMMYVAL_0x7f060016" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f65" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@null" style="@android:style/TextAppearance.Material.Notification.Title" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0081" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:textSize="14.0sp" android:ellipsize="end" android:gravity="start|center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1425" android:paddingBottom="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:minHeight="0.0dip" android:text="@null" android:singleLine="true" android:paddingStart="0.0dip" style="?android:borderlessButtonStyle" />
+        <Button android:textSize="14.0sp" android:ellipsize="end" android:gravity="start|center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0cf7" android:paddingBottom="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:minHeight="0.0dip" android:text="@null" android:singleLine="true" android:paddingStart="20.0dip" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

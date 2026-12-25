@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0709" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.fbui.widget.facepile.FacepileView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0708" android:layout_width="wrap_content" android:layout_height="@dimen/APKTOOL_DUMMYVAL_0x7f070083" android:layout_weight="1.0" fb:APKTOOL_DUMMYVAL_0x7f04033a="@dimen/APKTOOL_DUMMYVAL_0x7f070083" fb:APKTOOL_DUMMYVAL_0x7f040728="-8.0dip" fb:APKTOOL_DUMMYVAL_0x7f040afa="true" fb:APKTOOL_DUMMYVAL_0x7f040b02="?APKTOOL_DUMMYVAL_0x7f0404b1" fb:APKTOOL_DUMMYVAL_0x7f040b04="2.0dip" />
+    <com.facebook.resources.ui.FbTextView android:textSize="14.0sp" android:textColor="?APKTOOL_DUMMYVAL_0x7f0404a2" android:ellipsize="end" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05cb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxWidth="240.0dip" android:maxLines="2" android:lineHeight="18.0sp" />
+</com.facebook.resources.ui.FbLinearLayout>

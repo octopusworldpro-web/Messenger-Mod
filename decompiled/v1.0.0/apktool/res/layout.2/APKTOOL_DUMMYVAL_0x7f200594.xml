@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content" xmlns:fb="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b08c1" android:background="@drawable.3/rapid_reporting_background_pressed_white" android:padding="12.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable.2/fb_ic_arrow_left_filled_24" android:contentDescription="@null" fb:APKTOOL_DUMMYVAL_0x7f0406e5="@color.2/APKTOOL_DUMMYVAL_0x7f190171" />
+        <com.facebook.resources.ui.FbTextView android:layout_gravity="start|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02a4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@null" android:layout_weight="1.0" style="@style.2/APKTOOL_DUMMYVAL_0x7f210369" />
+        <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b08c3" android:background="@drawable.3/rapid_reporting_background_pressed_white" android:padding="12.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable.2/fb_ic_cross_outline_24" android:contentDescription="@null" fb:APKTOOL_DUMMYVAL_0x7f0406e5="@color.2/APKTOOL_DUMMYVAL_0x7f190171" />
+    </LinearLayout>
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03e1" android:background="?APKTOOL_DUMMYVAL_0x7f04040a" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.rapidreporting.ui.reportconfirmation.ReportConfirmationPromptView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f46" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <LinearLayout android:orientation="horizontal" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b038b" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_weight="1.0" android:layout_marginEnd="6.0dip" />
+            <com.facebook.litho.LithoView android:enabled="false" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b124c" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_weight="1.0" android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

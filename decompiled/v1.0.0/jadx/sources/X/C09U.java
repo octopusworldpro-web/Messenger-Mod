@@ -1,0 +1,10 @@
+package X;
+
+import java.util.concurrent.Semaphore;
+
+/* renamed from: X.09U, reason: invalid class name */
+/* loaded from: classes.dex */
+public final class C09U {
+    public final Semaphore A01 = new Semaphore(1);
+    public int A00 = 1;
+}

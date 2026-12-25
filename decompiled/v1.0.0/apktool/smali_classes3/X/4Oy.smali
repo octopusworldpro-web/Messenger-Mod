@@ -1,0 +1,31 @@
+.class public final LX/4Oy;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final A00:LX/0T4;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+    .annotation build Ldalvik/annotation/optimization/NeverInline;
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0x8
+
+    new-instance v1, LX/51l;
+
+    invoke-direct {v1, v0}, LX/51l;-><init>(I)V
+
+    new-instance v0, LX/0SE;
+
+    invoke-direct {v0, v1}, LX/0SE;-><init>(Lkotlin/jvm/functions/Function0;)V
+
+    iput-object v0, p0, LX/4Oy;->A00:LX/0T4;
+
+    return-void
+.end method

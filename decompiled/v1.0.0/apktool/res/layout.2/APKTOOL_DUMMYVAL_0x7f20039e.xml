@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b038e" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b131c" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200420" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0643" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20041e" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b149f" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200421" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09a9" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200364" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1010" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20041f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.widget.FbImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1478" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0cb4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0458" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20041d" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20039f" />
+    <ViewStub android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b056b" android:visibility="gone" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200144" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</merge>

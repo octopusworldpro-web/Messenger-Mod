@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05ac" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200156" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="2.0" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b010c" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200060" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+</merge>

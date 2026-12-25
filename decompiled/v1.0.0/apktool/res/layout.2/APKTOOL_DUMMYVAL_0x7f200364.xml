@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.messaging.montage.composer.cameracore.view.InstructionView android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b037c" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00aa" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00aa" />
+    <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00be" android:textColor="@android:color/white" android:gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b037d" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" />
+</com.facebook.messaging.montage.composer.cameracore.view.InstructionView>

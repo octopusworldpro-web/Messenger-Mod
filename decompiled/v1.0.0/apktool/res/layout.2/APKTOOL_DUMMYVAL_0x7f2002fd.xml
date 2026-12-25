@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.widget.FbImageView android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c2f" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0038" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0038" android:scaleType="fitCenter" />
+    <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textStyle="bold" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900b4" android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c31" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:shadowColor="@color.2/APKTOOL_DUMMYVAL_0x7f19023d" android:fontFamily="sans-serif" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.messaging.montage.composer.ComposerCanvasViewPager android:id="@id/APKTOOL_DUMMYVAL_0x7f0b049e" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="1.0px" app:APKTOOL_DUMMYVAL_0x7f040065="false" />
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b066e" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.messaging.montage.composer.canvas.CanvasEditorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b066d" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.facebook.resources.ui.FbFrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b085d" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13a9" android:background="@drawable.3/msgr_montage_composer_top_gradient" android:layout_width="fill_parent" android:layout_height="0.0dip" app:APKTOOL_DUMMYVAL_0x7f0407e0="APKTOOL_DUMMYVAL_0x7f0b0e59" app:APKTOOL_DUMMYVAL_0x7f0407e3="0.2" />
+        <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0291" android:background="@drawable.3/msgr_montage_composer_bottom_gradient" android:layout_width="fill_parent" android:layout_height="0.0dip" app:APKTOOL_DUMMYVAL_0x7f0407d4="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407da="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407e0="APKTOOL_DUMMYVAL_0x7f0b0e59" app:APKTOOL_DUMMYVAL_0x7f0407e3="0.2" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0dab" android:background="@android:color/transparent" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14a9" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0090" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200692" />
+    <ViewStub android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f3a" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200366" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:layout_gravity="top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0378" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2000df" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="50.0dip" android:layout_marginRight="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+</com.facebook.resources.ui.FbFrameLayout>

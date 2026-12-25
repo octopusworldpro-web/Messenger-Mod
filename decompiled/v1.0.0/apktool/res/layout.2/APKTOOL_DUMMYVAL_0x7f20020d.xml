@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b07f1" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f5d" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20054f" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0f5e" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b07f3" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20020e" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10f2" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005bd" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.messaging.contactstab.FriendsTabViewPager android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04d5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.facebook.widget.CustomLinearLayout>

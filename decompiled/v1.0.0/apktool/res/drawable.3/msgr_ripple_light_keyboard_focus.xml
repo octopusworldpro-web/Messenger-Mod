@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable.3/msgr_ripple_light" />
+    <item>
+        <selector>
+            <item android:state_focused="true" android:drawable="@drawable.3/msgr_keyboard_focus" />
+        </selector>
+    </item>
+</layer-list>

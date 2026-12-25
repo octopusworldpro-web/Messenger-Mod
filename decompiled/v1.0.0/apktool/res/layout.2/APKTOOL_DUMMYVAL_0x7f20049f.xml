@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.video.player.FbVideoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0992" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0dac" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900b4" android:gravity="center" android:layout_gravity="end|bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1469" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0049" android:shadowColor="@color.2/APKTOOL_DUMMYVAL_0x7f19002e" android:shadowRadius="2.0" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" />
+</merge>

@@ -1,0 +1,28 @@
+.class public final LX/I5p;
+.super LX/3I9;
+.source ""
+
+# interfaces
+.implements LX/PZ9;
+
+
+# direct methods
+.method public constructor <init>(I[I)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, LX/fbX;-><init>(I[I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public AJI()LX/PjG;
+    .locals 1
+
+    invoke-static {p0}, LX/Gq2;->A0h(LX/3I9;)LX/PjG;
+
+    move-result-object v0
+
+    return-object v0
+.end method

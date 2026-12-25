@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f4b" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0018">
+        <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f4c" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0040" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0040" android:src="@drawable.3/neue_orca_spinner_clockwise_ptr" android:layout_centerInParent="true" />
+        <com.facebook.widget.FacebookProgressCircleView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f4d" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0040" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0040" android:layout_centerInParent="true" fb:APKTOOL_DUMMYVAL_0x7f040a9d="255" fb:APKTOOL_DUMMYVAL_0x7f040a9e="@color.2/APKTOOL_DUMMYVAL_0x7f190056" fb:APKTOOL_DUMMYVAL_0x7f040a9f="0" fb:APKTOOL_DUMMYVAL_0x7f040aa1="true" fb:APKTOOL_DUMMYVAL_0x7f040aa2="6.0dip" fb:APKTOOL_DUMMYVAL_0x7f040aa3="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0040" />
+    </com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f4a" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" />
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f49" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

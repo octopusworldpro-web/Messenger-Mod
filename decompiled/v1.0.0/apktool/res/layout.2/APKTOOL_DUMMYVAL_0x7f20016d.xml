@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b07dc" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.tabs.TabLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12b4" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.tabs.TabItem android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12b2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="DEX" />
+        <com.google.android.material.tabs.TabItem android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12b3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="JIT" />
+        <com.google.android.material.tabs.TabItem android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12b8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="PGO" />
+    </com.google.android.material.tabs.TabLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04cb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

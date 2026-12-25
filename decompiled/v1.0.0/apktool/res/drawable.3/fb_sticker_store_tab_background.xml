@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape>
+            <solid android:color="?APKTOOL_DUMMYVAL_0x7f0404b1" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="?APKTOOL_DUMMYVAL_0x7f040446" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="?APKTOOL_DUMMYVAL_0x7f0404dc" />
+        </shape>
+    </item>
+</selector>

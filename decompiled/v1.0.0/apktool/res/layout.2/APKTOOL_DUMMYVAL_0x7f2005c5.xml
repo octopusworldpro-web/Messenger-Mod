@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="?android:selectableItemBackground" android:clipChildren="false" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbRadioButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09c4" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/APKTOOL_DUMMYVAL_0x7f07005c" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/APKTOOL_DUMMYVAL_0x7f07005c" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00be" android:gravity="start" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09c5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" style="@style.2/APKTOOL_DUMMYVAL_0x7f210375" />
+        <com.facebook.widget.text.BetterTextView android:gravity="start" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09c3" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105ea" />
+    </LinearLayout>
+</LinearLayout>

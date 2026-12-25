@@ -1,0 +1,18 @@
+{
+  "assets/npu_sr_qnn/libs.spo": "6b40c86c0f2c599adf956a5e8c1b5d431b8976edb1dd68c905ded410132220ec",
+  "assets/npu_sr_qnn/libs.txt": "e641f7067ae036e7db55e662facebad1645364978e73e48bb7ff08f61832418a",
+  "lib/arm64-v8a/libQnnHtp.so": "aaaf6f963ff6d87db516b231182b9be68893fe58498ce510f1cb4ad0c95df0ef",
+  "lib/arm64-v8a/libQnnHtpV68Skel.so": "f659d93d893aea52a63d02418cf653fca47452ac56814a39f7efed5269d1ff28",
+  "lib/arm64-v8a/libQnnHtpV68Stub.so": "36eeeb71d39209ec4076c85135de183eaceedde338a4ee902b685f309eb9ccd7",
+  "lib/arm64-v8a/libQnnHtpV69Skel.so": "c9ef587e500d671cab2847c39fcb89823614ccc93c4eec219b8e295453e6ebb8",
+  "lib/arm64-v8a/libQnnHtpV69Stub.so": "19a5f83239ccfa181414ec73c0a4bbba070780b7cab658c6852ad34ffc5e2b6a",
+  "lib/arm64-v8a/libQnnHtpV73Skel.so": "e31a64774447bcd8b01534da0731a24b420eff0f035afb074a65e84bd20b14c5",
+  "lib/arm64-v8a/libQnnHtpV73Stub.so": "6dda6575d5477f3a6ca8f599fbfc976e27dd7168f75c7c62ce1bca7b557d6b5c",
+  "lib/arm64-v8a/libQnnHtpV75Skel.so": "980480ac816ceb2b5d56eaeff1020cb911dfe455d9b404535b23bf2657ab3f5b",
+  "lib/arm64-v8a/libQnnHtpV75Stub.so": "7ba71148cf6d12f1f985962dfaef1f27c81efe9af2f014d52d678b0a782ab9e5",
+  "lib/arm64-v8a/libQnnHtpV79Skel.so": "3c2d9554d59c001fad28d43078f7df1226f4f6bdf6e88499ead972ee1282f3a5",
+  "lib/arm64-v8a/libQnnHtpV79Stub.so": "3792ca21a41d60db80813753f825134b6e9fcdedd83afb32b07b4afcae69902b",
+  "lib/arm64-v8a/libQnnHtpV81Skel.so": "47e3dac2df82e398c219be00db130cfb587b8b358e4c466a947b1342abd842e4",
+  "lib/arm64-v8a/libQnnHtpV81Stub.so": "e77e64ce7f22d094234c2f606c34841c45036d7f5469e9d5bcb1e6e632e29628",
+  "lib/arm64-v8a/libQnnSystem.so": "199371bf2d3e61188bdfd19fbc6c34273d53ba11794444d85ef60e482807ce54"
+}

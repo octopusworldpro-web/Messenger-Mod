@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.LithoAwareNestedScrollView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1257" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.resources.ui.FbLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10af" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e">
+            <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10ba" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginRight="4.0dip" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginEnd="4.0dip" android:layout_marginVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" />
+            <com.facebook.ui.edittext.AnimatedHintsTextLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0101" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.facebook.widget.text.BetterEditTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0030" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1259" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLength="100" android:inputType="text" android:paddingVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" />
+            </com.facebook.ui.edittext.AnimatedHintsTextLayout>
+        </com.facebook.resources.ui.FbLinearLayout>
+        <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b125a" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.facebook.widget.LithoAwareNestedScrollView>

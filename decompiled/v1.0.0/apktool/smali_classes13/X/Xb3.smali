@@ -1,0 +1,67 @@
+.class public abstract LX/Xb3;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(Lkotlin/jvm/functions/Function0;)LX/Xm9;
+    .locals 1
+
+    new-instance v0, LX/Xm9;
+
+    invoke-direct {v0, p0}, LX/Xm9;-><init>(Lkotlin/jvm/functions/Function0;)V
+
+    return-object v0
+.end method
+
+.method public static final A01(Ljava/lang/Object;Landroid/view/View;)V
+    .locals 2
+
+    instance-of v0, p0, Landroid/window/OnBackInvokedCallback;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Landroid/view/View;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v0, 0x0
+
+    check-cast p0, Landroid/window/OnBackInvokedCallback;
+
+    invoke-interface {v1, v0, p0}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static final A02(Ljava/lang/Object;Landroid/view/View;)V
+    .locals 1
+
+    instance-of v0, p0, Landroid/window/OnBackInvokedCallback;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Landroid/view/View;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Landroid/window/OnBackInvokedCallback;
+
+    invoke-interface {v0, p0}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static final A03(Lkotlin/jvm/functions/Function0;)V
+    .locals 0
+
+    invoke-interface {p0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    return-void
+.end method

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="APKTOOL_DUMMYVAL_0x7f060008">@color.2/APKTOOL_DUMMYVAL_0x7f190033</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060009">@color.2/APKTOOL_DUMMYVAL_0x7f19012c</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f06000d">#ff65686c</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f06000e">#ffffb300</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f06000f">@color.2/APKTOOL_DUMMYVAL_0x7f19025c</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060010">@color.2/APKTOOL_DUMMYVAL_0x7f190263</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060011">@color.2/APKTOOL_DUMMYVAL_0x7f190248</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060012">@color.2/APKTOOL_DUMMYVAL_0x7f190068</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060013">@android:color/white</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060014">@color.2/APKTOOL_DUMMYVAL_0x7f190165</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060015">@color.2/APKTOOL_DUMMYVAL_0x7f19017d</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060016">@color.2/APKTOOL_DUMMYVAL_0x7f190039</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060017">#ffcee0ff</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060018">#ffe8f3ff</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f060019">@color.2/APKTOOL_DUMMYVAL_0x7f190068</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f06001a">@color.2/APKTOOL_DUMMYVAL_0x7f190141</color>
+    <color name="APKTOOL_DUMMYVAL_0x7f06001b">@color.2/APKTOOL_DUMMYVAL_0x7f19012c</color>
+</resources>

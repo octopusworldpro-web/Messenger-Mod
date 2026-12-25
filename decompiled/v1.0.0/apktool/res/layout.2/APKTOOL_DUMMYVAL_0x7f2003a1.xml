@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.RoundedCornersFrameLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1044" android:layout_width="fill_parent" android:layout_height="fill_parent" app:APKTOOL_DUMMYVAL_0x7f0400d6="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" app:APKTOOL_DUMMYVAL_0x7f0400da="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" app:APKTOOL_DUMMYVAL_0x7f040af7="@color.2/APKTOOL_DUMMYVAL_0x7f190096"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.messaging.widget.toolbar.ThemeCompatToolbar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1389" android:layout_width="fill_parent" android:layout_height="?APKTOOL_DUMMYVAL_0x7f040014" app:APKTOOL_DUMMYVAL_0x7f040d1d="@null" app:APKTOOL_DUMMYVAL_0x7f040d39="?APKTOOL_DUMMYVAL_0x7f04001a" style="?APKTOOL_DUMMYVAL_0x7f040016" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fb4" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="?APKTOOL_DUMMYVAL_0x7f040014" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a6e" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.facebook.widget.RoundedCornersFrameLayout>

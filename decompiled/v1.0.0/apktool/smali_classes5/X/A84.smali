@@ -1,0 +1,23 @@
+.class public final LX/A84;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final A00:Ljava/util/Map;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, LX/19w;->A11()Ljava/util/LinkedHashMap;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/A84;->A00:Ljava/util/Map;
+
+    return-void
+.end method

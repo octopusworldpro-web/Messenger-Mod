@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_enabled="true" app:state_dragged="true">
+        <set>
+            <objectAnimator android:interpolator="@interpolator/fast_out_slow_in" android:duration="@integer/APKTOOL_DUMMYVAL_0x7f0c0025" android:valueTo="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:valueType="floatType" android:propertyName="translationZ" android:startDelay="@integer/APKTOOL_DUMMYVAL_0x7f0c001c" />
+        </set>
+    </item>
+    <item android:state_enabled="true">
+        <set>
+            <objectAnimator android:interpolator="@anim.2/APKTOOL_DUMMYVAL_0x7f180077" android:duration="@integer/APKTOOL_DUMMYVAL_0x7f0c0025" android:valueTo="0.0dip" android:valueType="floatType" android:propertyName="translationZ" />
+        </set>
+    </item>
+</selector>

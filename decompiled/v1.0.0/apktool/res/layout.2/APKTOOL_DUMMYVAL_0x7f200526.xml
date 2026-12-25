@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.messaging.montage.composer.art.circularpicker.CircularArtPickerView android:layout_width="fill_parent" android:layout_height="fill_parent" orca:APKTOOL_DUMMYVAL_0x7f040197="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000a" orca:APKTOOL_DUMMYVAL_0x7f040198="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0046" orca:APKTOOL_DUMMYVAL_0x7f040714="true" orca:APKTOOL_DUMMYVAL_0x7f040c62="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:orca="http://schemas.android.com/apk/res-auto" />

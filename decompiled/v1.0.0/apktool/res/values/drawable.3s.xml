@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable.3" name="messenger_from_meta_logo_dark_primarydex">@drawable.2/messenger_from_meta_dark</item>
+    <item type="drawable.3" name="messenger_from_meta_logo_light_primarydex">@drawable.2/messenger_from_meta_light</item>
+    <item type="drawable.3" name="messenger_logo_bolt_primarydex">@drawable.2/messenger_splash_screen_animation_assets_messenger_bolt</item>
+    <item type="drawable.3" name="messenger_logo_bubble_primarydex">@drawable.2/messenger_splash_screen_animation_assets_messenger_bubble</item>
+    <item type="drawable.3" name="messenger_logo_light_primarydex">@drawable.2/messenger_logo_light</item>
+    <item type="drawable.3" name="mig_button_flat_disabled_background">@android:color/transparent</item>
+    <item type="drawable.3" name="orca_notification_icon_primarydex">@drawable/orca_notification_icon</item>
+</resources>

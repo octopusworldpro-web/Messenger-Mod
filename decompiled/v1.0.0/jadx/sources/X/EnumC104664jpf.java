@@ -1,0 +1,246 @@
+package X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.jpf, reason: case insensitive filesystem */
+/* loaded from: classes17.dex */
+public final class EnumC104664jpf {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ EnumC104664jpf[] A01;
+    public static final EnumC104664jpf A02;
+    public static final EnumC104664jpf A03;
+    public static final EnumC104664jpf A04;
+    public static final EnumC104664jpf A05;
+    public static final EnumC104664jpf A06;
+    public static final EnumC104664jpf A07;
+    public static final EnumC104664jpf A08;
+    public static final EnumC104664jpf A09;
+    public static final EnumC104664jpf A0A;
+    public static final EnumC104664jpf A0B;
+    public static final EnumC104664jpf A0C;
+    public static final EnumC104664jpf A0D;
+    public static final EnumC104664jpf A0E;
+    public static final EnumC104664jpf A0F;
+    public static final EnumC104664jpf A0G;
+    public static final EnumC104664jpf A0H;
+    public static final EnumC104664jpf A0I;
+    public static final EnumC104664jpf A0J;
+    public static final EnumC104664jpf A0K;
+    public static final EnumC104664jpf A0L;
+    public static final EnumC104664jpf A0M;
+    public static final EnumC104664jpf A0N;
+    public static final EnumC104664jpf A0O;
+    public static final EnumC104664jpf A0P;
+    public static final EnumC104664jpf A0Q;
+    public static final EnumC104664jpf A0R;
+    public static final EnumC104664jpf A0S;
+    public static final EnumC104664jpf A0T;
+    public static final EnumC104664jpf A0U;
+    public static final EnumC104664jpf A0V;
+    public static final EnumC104664jpf A0W;
+    public static final EnumC104664jpf A0X;
+    public static final EnumC104664jpf A0Y;
+    public static final EnumC104664jpf A0Z;
+    public static final EnumC104664jpf A0a;
+    public static final EnumC104664jpf A0b;
+    public static final EnumC104664jpf A0c;
+    public static final EnumC104664jpf A0d;
+    public static final EnumC104664jpf A0e;
+    public static final EnumC104664jpf A0f;
+    public static final EnumC104664jpf A0g;
+    public static final EnumC104664jpf A0h;
+    public static final EnumC104664jpf A0i;
+    public static final EnumC104664jpf A0j;
+    public static final EnumC104664jpf A0k;
+    public static final EnumC104664jpf A0l;
+    public static final EnumC104664jpf A0m;
+    public static final EnumC104664jpf A0n;
+    public static final EnumC104664jpf A0o;
+    public static final EnumC104664jpf A0p;
+    public static final EnumC104664jpf A0q;
+    public static final EnumC104664jpf A0r;
+    public static final EnumC104664jpf A0s;
+    public static final EnumC104664jpf A0t;
+    public static final EnumC104664jpf A0u;
+    public static final EnumC104664jpf A0v;
+    public static final EnumC104664jpf A0w;
+    public static final EnumC104664jpf A0x;
+    public static final EnumC104664jpf A0y;
+    public static final EnumC104664jpf A0z;
+    public static final EnumC104664jpf A10;
+    public static final EnumC104664jpf A11;
+    public static final EnumC104664jpf A12;
+    public static final EnumC104664jpf A13;
+    public static final EnumC104664jpf A14;
+    public static final EnumC104664jpf A15;
+    public final int value;
+
+    static {
+        EnumC104664jpf enumC104664jpf = new EnumC104664jpf("UNIT_FOCUSED", 0, 0);
+        EnumC104664jpf enumC104664jpf2 = new EnumC104664jpf("SCROLLED_AWAY", 1, 1);
+        A0n = enumC104664jpf2;
+        EnumC104664jpf enumC104664jpf3 = new EnumC104664jpf("AD_CLICKED", 2, 2);
+        A02 = enumC104664jpf3;
+        EnumC104664jpf enumC104664jpf4 = new EnumC104664jpf("LIKED", 3, 3);
+        EnumC104664jpf enumC104664jpf5 = new EnumC104664jpf("COMMENTS_CLICKED", 4, 4);
+        A0D = enumC104664jpf5;
+        EnumC104664jpf enumC104664jpf6 = new EnumC104664jpf("SHARE_CLICKED", 5, 5);
+        A0p = enumC104664jpf6;
+        EnumC104664jpf enumC104664jpf7 = new EnumC104664jpf("PROFILE_CLICKED", 6, 6);
+        A0l = enumC104664jpf7;
+        EnumC104664jpf enumC104664jpf8 = new EnumC104664jpf("THREE_DOTS_CLICKED", 7, 7);
+        EnumC104664jpf enumC104664jpf9 = new EnumC104664jpf("HIDE_CLICKED", 8, 8);
+        EnumC104664jpf enumC104664jpf10 = new EnumC104664jpf("REPORT_CLICKED", 9, 9);
+        EnumC104664jpf enumC104664jpf11 = new EnumC104664jpf("INTERESTED_CLICKED", 10, 10);
+        EnumC104664jpf enumC104664jpf12 = new EnumC104664jpf("NOT_INTERESTED_CLICKED", 11, 11);
+        EnumC104664jpf enumC104664jpf13 = new EnumC104664jpf("APP_BACKGROUND", 12, 12);
+        A05 = enumC104664jpf13;
+        EnumC104664jpf enumC104664jpf14 = new EnumC104664jpf("NAVIGATION", 13, 13);
+        A0g = enumC104664jpf14;
+        EnumC104664jpf enumC104664jpf15 = new EnumC104664jpf("IAB_DWELL_TIME", 14, 14);
+        EnumC104664jpf enumC104664jpf16 = new EnumC104664jpf("IAB_THREE_DOTS_CLICKED", 15, 15);
+        A0a = enumC104664jpf16;
+        EnumC104664jpf enumC104664jpf17 = new EnumC104664jpf("IAB_DWELL_START", 16, 16);
+        A0W = enumC104664jpf17;
+        EnumC104664jpf enumC104664jpf18 = new EnumC104664jpf("IAB_DWELL_END", 17, 17);
+        A0V = enumC104664jpf18;
+        EnumC104664jpf enumC104664jpf19 = new EnumC104664jpf("IAB_BOUNCE", 18, 18);
+        A0T = enumC104664jpf19;
+        EnumC104664jpf enumC104664jpf20 = new EnumC104664jpf("IAB_CLICK_REPORT", 19, 19);
+        A0U = enumC104664jpf20;
+        EnumC104664jpf enumC104664jpf21 = new EnumC104664jpf("IAB_OPEN_IN_EXTERNAL_BROWSER", 20, 20);
+        A0Y = enumC104664jpf21;
+        EnumC104664jpf enumC104664jpf22 = new EnumC104664jpf("SAVE_CLICKED", 21, 21);
+        A0m = enumC104664jpf22;
+        EnumC104664jpf enumC104664jpf23 = new EnumC104664jpf("PLAY_CLICKED", 22, 22);
+        A0k = enumC104664jpf23;
+        EnumC104664jpf enumC104664jpf24 = new EnumC104664jpf("SEE_MORE_CLICKED", 23, 23);
+        A0o = enumC104664jpf24;
+        EnumC104664jpf enumC104664jpf25 = new EnumC104664jpf("IAB_MORE_INFO_CLICKED", 24, 24);
+        A0X = enumC104664jpf25;
+        EnumC104664jpf enumC104664jpf26 = new EnumC104664jpf("IAB_SHARE_CLICKED", 25, 25);
+        A0Z = enumC104664jpf26;
+        EnumC104664jpf enumC104664jpf27 = new EnumC104664jpf("PAUSE_CLICKED", 26, 26);
+        A0h = enumC104664jpf27;
+        EnumC104664jpf A002 = A00("ENTERED_FOCUSED_WORKING_RANGE", 27, 31);
+        EnumC104664jpf A003 = A00("TIMEOUT_EXCEEDED", 28, 32);
+        EnumC104664jpf A004 = A00("APP_QUIT", 29, 33);
+        A06 = A004;
+        EnumC104664jpf A005 = A00("CTA_BUTTON_CLICKED", 30, 34);
+        A0G = A005;
+        EnumC104664jpf A006 = A00("FLOATING_CTA_ON_PROFILE_CLICKED", 31, 35);
+        A0P = A006;
+        EnumC104664jpf A007 = A00("FLOATING_CTA_ON_COMMENTS_CLICKED", 32, 36);
+        A0N = A007;
+        EnumC104664jpf A008 = A00("FLOATING_CTA_ON_PERMALINK_CLICKED", 33, 37);
+        A0O = A008;
+        EnumC104664jpf A009 = A00("VIDEO_CLICKED", 34, 38);
+        A11 = A009;
+        EnumC104664jpf A0010 = A00("HEADER_CLICKED", 35, 39);
+        A0R = A0010;
+        EnumC104664jpf A0011 = A00("STORY_TEXT_CLICKED", 36, 40);
+        A0u = A0011;
+        EnumC104664jpf A0012 = A00("TOOLTIP_CTA_CLICKED", 37, 41);
+        A0z = A0012;
+        EnumC104664jpf A0013 = A00("ATTACHMENT_CLICKED", 38, 42);
+        A07 = A0013;
+        EnumC104664jpf A0014 = A00("CTA_ON_PERMALINK_CLICKED", 39, 43);
+        A0I = A0014;
+        EnumC104664jpf A0015 = A00("CAROUSEL_TILE_CLICKED", 40, 44);
+        A0A = A0015;
+        EnumC104664jpf A0016 = A00("INSTANT_EXPERIENCE_LINK_CLICKED", 41, 45);
+        A0c = A0016;
+        EnumC104664jpf A0017 = A00("HASHTAG_CLICKED", 42, 46);
+        A0Q = A0017;
+        EnumC104664jpf A0018 = A00("TEXT_BODY_LINK_CLICKED", 43, 47);
+        A0w = A0018;
+        EnumC104664jpf A0019 = A00("UFI_CLICKED", 44, 49);
+        A10 = A0019;
+        EnumC104664jpf A0020 = A00("HEADLINE_CLICKED", 45, 50);
+        A0S = A0020;
+        EnumC104664jpf A0021 = A00("SUBTITLE_CLICKED", 46, 51);
+        A0v = A0021;
+        EnumC104664jpf A0022 = A00("DESCRIPTION_CLICKED", 47, 52);
+        A0J = A0022;
+        EnumC104664jpf A0023 = A00("INLINE_COMMENT_CLICKED", 48, 53);
+        A0b = A0023;
+        EnumC104664jpf A0024 = A00("ATTACHMENT_FOOTER_CLICKED", 49, 54);
+        A08 = A0024;
+        EnumC104664jpf A0025 = A00("ALBUM_CLICKED", 50, 55);
+        A04 = A0025;
+        EnumC104664jpf A0026 = A00("AD_EXTENSIONS_CARD_CLICKED", 51, 56);
+        A03 = A0026;
+        EnumC104664jpf A0027 = A00("SNOWFLAKE_PHOTO_CLICKED", 52, 57);
+        A0q = A0027;
+        EnumC104664jpf A0028 = A00("CAROUSEL_CARD_STORY_CLICKED", 53, 58);
+        A09 = A0028;
+        EnumC104664jpf A0029 = A00("COMMENT_LINK_CLICKED", 54, 59);
+        A0E = A0029;
+        EnumC104664jpf A0030 = A00("COLLECTION_PRODUCT_TILE_CLICKED", 55, 60);
+        A0B = A0030;
+        EnumC104664jpf A0031 = A00("THUMBNAIL_LINK_CLICKED", 56, 61);
+        A0x = A0031;
+        EnumC104664jpf A0032 = A00("SNOWFLAKE_STORY_CLICKED", 57, 62);
+        A0r = A0032;
+        EnumC104664jpf A0033 = A00("CTA_MARGIN_AREA_CLICKED", 58, 63);
+        A0H = A0033;
+        EnumC104664jpf A0034 = A00("STORY_CLICKED", 59, 64);
+        A0t = A0034;
+        EnumC104664jpf A0035 = A00("SPONSORED_STORY_CLICKED", 60, 65);
+        A0s = A0035;
+        EnumC104664jpf A0036 = A00("LIKE_CLICKED", 61, 75);
+        A0e = A0036;
+        EnumC104664jpf A0037 = A00("TITLE_CLICKED", 62, 76);
+        A0y = A0037;
+        EnumC104664jpf A0038 = A00("PHOTO_CLICKED", 63, 77);
+        A0j = A0038;
+        EnumC104664jpf A0039 = A00("FEEDBACK_SECTION_CLICKED", 64, 78);
+        A0M = A0039;
+        EnumC104664jpf A0040 = A00("PERMALINK_CLICKED", 65, 79);
+        A0i = A0040;
+        EnumC104664jpf A0041 = A00("VIDEO_IN_PLAY_CTA_BUTTON_CLICKED", 66, 80);
+        A13 = A0041;
+        EnumC104664jpf A0042 = A00("VIDEO_ENDSCREEN_CTA_CLICKED", 67, 81);
+        A12 = A0042;
+        EnumC104664jpf A0043 = A00("COMMERCE_BUY_SELL_GROUPS_STORY_ATTACHMENT", 68, 83);
+        A0F = A0043;
+        EnumC104664jpf A0044 = A00("LEAD_GEN_OFFSITE_CLICK", 69, 84);
+        A0d = A0044;
+        EnumC104664jpf A0045 = A00("COLLECTION_TILE", 70, 85);
+        A0C = A0045;
+        EnumC104664jpf A0046 = A00("LINK", 71, 86);
+        A0f = A0046;
+        EnumC104664jpf A0047 = A00("WATCH_AND_SHOP_BAU", 72, 87);
+        A15 = A0047;
+        EnumC104664jpf A0048 = A00("WATCH_AND_NAVIGATION", 73, 88);
+        A14 = A0048;
+        EnumC104664jpf A0049 = A00("DYNAMIC_LANDING_PAGE_PE", 74, 89);
+        A0L = A0049;
+        EnumC104664jpf A0050 = A00("DYNAMIC_LANDING_PAGE", 75, 90);
+        A0K = A0050;
+        EnumC104664jpf[] enumC104664jpfArr = new EnumC104664jpf[76];
+        System.arraycopy(new EnumC104664jpf[]{enumC104664jpf, enumC104664jpf2, enumC104664jpf3, enumC104664jpf4, enumC104664jpf5, enumC104664jpf6, enumC104664jpf7, enumC104664jpf8, enumC104664jpf9, enumC104664jpf10, enumC104664jpf11, enumC104664jpf12, enumC104664jpf13, enumC104664jpf14, enumC104664jpf15, enumC104664jpf16, enumC104664jpf17, enumC104664jpf18, enumC104664jpf19, enumC104664jpf20, enumC104664jpf21, enumC104664jpf22, enumC104664jpf23, enumC104664jpf24, enumC104664jpf25, enumC104664jpf26, enumC104664jpf27}, 0, enumC104664jpfArr, 0, 27);
+        System.arraycopy(new EnumC104664jpf[]{A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023, A0024, A0025, A0026, A0027, A0028}, 0, enumC104664jpfArr, 27, 27);
+        System.arraycopy(new EnumC104664jpf[]{A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050}, 0, enumC104664jpfArr, 54, 22);
+        A01 = enumC104664jpfArr;
+        A00 = C3BA.A00(enumC104664jpfArr);
+    }
+
+    public EnumC104664jpf(String str, int i, int i2) {
+        this.value = i2;
+    }
+
+    public static EnumC104664jpf A00(String str, int i, int i2) {
+        return new EnumC104664jpf(str, i, i2);
+    }
+
+    public static EnumC104664jpf valueOf(String str) {
+        return (EnumC104664jpf) Enum.valueOf(EnumC104664jpf.class, str);
+    }
+
+    public static EnumC104664jpf[] values() {
+        return (EnumC104664jpf[]) A01.clone();
+    }
+}

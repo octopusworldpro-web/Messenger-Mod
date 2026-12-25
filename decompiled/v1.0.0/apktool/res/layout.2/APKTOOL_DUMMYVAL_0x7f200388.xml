@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:layout_gravity="bottom|center" android:background="@drawable.3/msgr_montage_camera_modes_background" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0027"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.messaging.montage.widget.reboundhorizontalscrollview.ReboundHorizontalScrollView android:ellipsize="none" android:layout_gravity="bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0bf8" android:background="@android:color/transparent" android:scrollbars="none" android:fadingEdgeLength="20.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="12.0dip" android:requiresFadingEdge="horizontal" />
+    <com.facebook.widget.FbImageView android:layout_gravity="bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10fb" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-8.0dip" android:src="@drawable.2/fb_ic_triangle_up_filled_24" android:tint="@color.2/APKTOOL_DUMMYVAL_0x7f190068" />
+</com.facebook.resources.ui.FbFrameLayout>

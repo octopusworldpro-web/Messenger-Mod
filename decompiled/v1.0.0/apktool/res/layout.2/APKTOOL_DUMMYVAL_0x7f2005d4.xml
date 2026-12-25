@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1117" app:APKTOOL_DUMMYVAL_0x7f040110="?APKTOOL_DUMMYVAL_0x7f040466" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101ac">
+        <com.facebook.resources.ui.FbLinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.facebook.resources.ui.FbTextView android:textColor="?APKTOOL_DUMMYVAL_0x7f04046d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" />
+        </com.facebook.resources.ui.FbLinearLayout>
+    </androidx.cardview.widget.CardView>
+</merge>

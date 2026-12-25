@@ -1,0 +1,108 @@
+.class public final LX/2fZ;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final A00:Lcom/facebook/auth/usersession/FbUserSession;
+
+.field public final A01:LX/13Y;
+
+.field public final A02:LX/13Y;
+
+.field public final A03:Ljava/util/Map;
+
+
+# direct methods
+.method public constructor <init>(Lcom/facebook/auth/usersession/FbUserSession;)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0}, LX/Vlt;->A17(Ljava/lang/Object;I)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/2fZ;->A00:Lcom/facebook/auth/usersession/FbUserSession;
+
+    const/16 v0, 0x4512
+
+    invoke-static {p1, v0}, LX/1Cx;->A01(LX/PTU;I)LX/1Dz;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/2fZ;->A02:LX/13Y;
+
+    const/16 v1, 0x45fe
+
+    new-instance v0, LX/2wP;
+
+    invoke-direct {v0, v1}, LX/2wP;-><init>(I)V
+
+    iput-object v0, p0, LX/2fZ;->A01:LX/13Y;
+
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    invoke-static {v0}, Ljava/util/Collections;->synchronizedMap(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/2fZ;->A03:Ljava/util/Map;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00()V
+    .locals 6
+
+    iget-object v0, p0, LX/2fZ;->A02:LX/13Y;
+
+    invoke-interface {v0}, LX/13X;->DrS()Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-static {v5}, LX/Vlt;->A0r(Ljava/lang/Object;)V
+
+    check-cast v5, Lcom/facebook/msys/mca/MailboxFeature;
+
+    const/16 v0, 0x1b
+
+    new-instance v1, LX/3Bn;
+
+    invoke-direct {v1, p0, v0}, LX/3Bn;-><init>(Ljava/lang/Object;I)V
+
+    iget-object v0, v5, Lcom/facebook/msys/mca/MailboxFeature;->mMailboxApiHandleMetaProvider:LX/Drz;
+
+    const/4 v4, 0x0
+
+    invoke-interface {v0, v4}, LX/Drz;->Atd(I)LX/3B6;
+
+    move-result-object v3
+
+    new-instance v2, Lcom/facebook/msys/mca/MailboxFutureImpl;
+
+    invoke-direct {v2, v3}, Lcom/facebook/msys/mca/MailboxFutureImpl;-><init>(LX/3B6;)V
+
+    invoke-virtual {v2, v1}, LX/3Ao;->GTh(Lcom/facebook/msys/mca/MailboxCallback;)V
+
+    const/16 v1, 0x19
+
+    new-instance v0, LX/3Bo;
+
+    invoke-direct {v0, v5, v2, v1}, LX/3Bo;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    invoke-interface {v3, v0}, LX/3B6;->GBz(Lcom/facebook/msys/mca/MailboxCallback;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {v2, v4}, LX/3Ao;->cancel(Z)Z
+
+    :cond_0
+    return-void
+.end method

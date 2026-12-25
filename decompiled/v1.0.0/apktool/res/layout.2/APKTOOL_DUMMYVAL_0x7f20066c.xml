@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0614" android:layout_width="wrap_content" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0407de="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a006a" />
+    <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b08c0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a006e" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a006e" app:APKTOOL_DUMMYVAL_0x7f0407d4="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407ed="@id/APKTOOL_DUMMYVAL_0x7f0b0614" app:APKTOOL_DUMMYVAL_0x7f0407f2="APKTOOL_DUMMYVAL_0x7f0b0de6" style="@style.2/APKTOOL_DUMMYVAL_0x7f210192" />
+</androidx.constraintlayout.widget.ConstraintLayout>

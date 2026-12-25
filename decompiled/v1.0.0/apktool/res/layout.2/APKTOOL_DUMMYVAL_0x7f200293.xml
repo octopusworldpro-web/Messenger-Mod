@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.fbui.widget.layout.SegmentedLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09e3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00dd" fb:APKTOOL_DUMMYVAL_0x7f0402b7="@color.2/APKTOOL_DUMMYVAL_0x7f19010b" fb:APKTOOL_DUMMYVAL_0x7f0402bd="1.0dip" fb:APKTOOL_DUMMYVAL_0x7f040bc1="APKTOOL_DUMMYVAL_0x7f0b0bb9"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.messaging.xma.ui.XMALinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b47" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200295" />
+        <include android:id="@id/APKTOOL_DUMMYVAL_0x7f0b01f0" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200294" />
+    </com.facebook.messaging.xma.ui.XMALinearLayout>
+    <com.facebook.messaging.xma.ui.XMALinearLayout android:orientation="vertical" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1484" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200296" />
+    </com.facebook.messaging.xma.ui.XMALinearLayout>
+</com.facebook.fbui.widget.layout.SegmentedLinearLayout>

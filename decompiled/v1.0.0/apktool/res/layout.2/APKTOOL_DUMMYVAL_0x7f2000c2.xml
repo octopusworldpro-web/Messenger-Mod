@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.browser.lite.chrome.widgets.menu.MenuItemNavigationView android:orientation="vertical" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e5"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0853" android:background="@drawable.3/clickable_item_bg" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable.3/navigation_back" android:scaleType="center" android:layout_weight="1.0" />
+        <View android:layout_gravity="center_vertical" android:background="#ffe5e5e5" android:layout_width="1.0dip" android:layout_height="24.0dip" />
+        <ImageButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0854" android:background="@drawable.3/clickable_item_bg" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable.3/navigation_forward" android:scaleType="center" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b41" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101c0" />
+</com.facebook.browser.lite.chrome.widgets.menu.MenuItemNavigationView>

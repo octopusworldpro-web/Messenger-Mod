@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <size android:height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" />
+            <corners android:radius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190264" />
+            <padding android:left="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:top="0.0dip" android:right="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:bottom="0.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" />
+            <corners android:radius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190263" />
+            <padding android:left="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:top="0.0dip" android:right="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:bottom="0.0dip" />
+        </shape>
+    </item>
+</selector>

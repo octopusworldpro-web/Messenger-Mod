@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b0f" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20037a" />
+    <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b0e" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="1.0px">
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e8f" android:visibility="gone" android:fadingEdgeLength="0.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.facebook.resources.ui.FbLinearLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a73" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1235" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2003be" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" />
+    <ScrollView android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fdd" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200378" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06d8" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200377" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.facebook.widget.CustomFrameLayout>

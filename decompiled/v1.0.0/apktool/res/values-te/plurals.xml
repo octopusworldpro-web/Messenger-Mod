@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">దయచేసి కనీసం %1$d క్యారెక్టర్‌లను టైప్ చేయండి.</item>
+        <item quantity="one">దయచేసి కనీసం %1$d క్యారెక్టర్‌ను టైప్ చేయండి.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">%1$d సంభాషణలు</item>
+        <item quantity="one">%1$d సంభాషణ</item>
+    </plurals>
+</resources>

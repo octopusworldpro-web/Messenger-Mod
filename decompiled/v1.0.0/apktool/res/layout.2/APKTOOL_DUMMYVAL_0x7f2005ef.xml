@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00a5" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190125" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10dd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:drawableLeft="@drawable.4/lock" android:drawablePadding="8.0dip" />
+</merge>

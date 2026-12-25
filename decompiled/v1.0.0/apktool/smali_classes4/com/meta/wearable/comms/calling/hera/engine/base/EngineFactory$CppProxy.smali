@@ -1,0 +1,85 @@
+.class public final Lcom/meta/wearable/comms/calling/hera/engine/base/EngineFactory$CppProxy;
+.super Lcom/meta/wearable/comms/calling/hera/engine/base/EngineFactory;
+.source ""
+
+
+# instance fields
+.field public final destroyed:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+.field public final nativeRef:J
+
+
+# direct methods
+.method public constructor <init>(J)V
+    .locals 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, LX/5NA;->A16()Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/meta/wearable/comms/calling/hera/engine/base/EngineFactory$CppProxy;->destroyed:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    const-wide/16 v1, 0x0
+
+    cmp-long v0, p1, v1
+
+    if-eqz v0, :cond_0
+
+    iput-wide p1, p0, Lcom/meta/wearable/comms/calling/hera/engine/base/EngineFactory$CppProxy;->nativeRef:J
+
+    return-void
+
+    :cond_0
+    invoke-static {}, LX/5NA;->A0t()Ljava/lang/RuntimeException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public static native create()Lcom/meta/wearable/comms/calling/hera/engine/base/Engine;
+.end method
+
+.method private native nativeDestroy(J)V
+.end method
+
+
+# virtual methods
+.method public _djinni_private_destroy()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/meta/wearable/comms/calling/hera/engine/base/EngineFactory$CppProxy;->destroyed:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-static {v0}, LX/5NA;->A1Z(Ljava/util/concurrent/atomic/AtomicBoolean;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-wide v0, p0, Lcom/meta/wearable/comms/calling/hera/engine/base/EngineFactory$CppProxy;->nativeRef:J
+
+    invoke-direct {p0, v0, v1}, Lcom/meta/wearable/comms/calling/hera/engine/base/EngineFactory$CppProxy;->nativeDestroy(J)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public finalize()V
+    .locals 2
+
+    const v0, -0xde29361
+
+    invoke-static {v0}, LX/07F;->A03(I)I
+
+    move-result v1
+
+    invoke-virtual {p0}, Lcom/meta/wearable/comms/calling/hera/engine/base/EngineFactory$CppProxy;->_djinni_private_destroy()V
+
+    const v0, 0x789faf20
+
+    invoke-static {v0, v1}, LX/07F;->A09(II)V
+
+    return-void
+.end method

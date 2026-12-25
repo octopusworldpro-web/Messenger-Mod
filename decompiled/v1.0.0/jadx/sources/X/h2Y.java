@@ -1,0 +1,80 @@
+package X;
+
+/* loaded from: classes16.dex */
+public abstract class h2Y {
+    public static final long A00;
+    public static final long A01;
+    public static final long A02;
+    public static final long A03;
+    public static final long A04;
+    public static final long A05;
+    public static final long A06;
+    public static final long A07;
+    public static final long A08;
+    public static final long A09;
+    public static final long A0A;
+    public static final long A0B;
+    public static final long A0C;
+    public static final long A0D;
+    public static final long A0E;
+    public static final long A0F;
+    public static final long A0G;
+    public static final long A0H;
+    public static final long A0I;
+    public static final long A0J;
+    public static final long A0K;
+    public static final long A0L;
+    public static final long A0M;
+    public static final long A0N;
+    public static final long A0O;
+    public static final long A0P;
+    public static final long A0Q;
+    public static final long A0R;
+    public static final long A0S;
+    public static final long A0T;
+    public static final long A0U;
+    public static final long A0V;
+    public static final long A0W;
+    public static final long A0X;
+    public static final long A0Y;
+
+    static {
+        long j = AbstractC96758h2d.A0N;
+        A00 = j;
+        A01 = AbstractC96758h2d.A04;
+        A02 = AbstractC96758h2d.A06;
+        A03 = AbstractC96758h2d.A0L;
+        A04 = AbstractC96758h2d.A0Y;
+        A05 = AbstractC96758h2d.A0C;
+        long j2 = AbstractC96758h2d.A08;
+        A06 = j2;
+        A07 = AbstractC96758h2d.A01;
+        A08 = AbstractC96758h2d.A00;
+        A09 = AbstractC96758h2d.A0U;
+        A0A = AbstractC96758h2d.A0T;
+        A0B = AbstractC96758h2d.A0b;
+        A0C = AbstractC96758h2d.A0a;
+        A0D = j2;
+        A0E = AbstractC96758h2d.A0O;
+        A0F = AbstractC96758h2d.A0i;
+        A0G = AbstractC96758h2d.A0h;
+        A0H = AbstractC96758h2d.A0P;
+        A0I = AbstractC96758h2d.A0R;
+        A0J = AbstractC96758h2d.A0X;
+        A0K = AbstractC96758h2d.A0Z;
+        A0L = AbstractC96758h2d.A07;
+        A0M = AbstractC96758h2d.A0e;
+        A0N = AbstractC96758h2d.A0g;
+        A0O = j;
+        A0P = j;
+        A0Q = AbstractC96758h2d.A0K;
+        A0R = AbstractC96758h2d.A0J;
+        A0S = AbstractC96758h2d.A0I;
+        A0T = AbstractC96758h2d.A0M;
+        A0U = AbstractC96758h2d.A09;
+        A0V = AbstractC96758h2d.A0H;
+        A0W = AbstractC96758h2d.A0S;
+        A0X = AbstractC96758h2d.A0l;
+        A0Y = AbstractC96758h2d.A0n;
+    }
+}

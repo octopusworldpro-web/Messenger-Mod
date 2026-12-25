@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1344" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.common.ui.keyboard.SoftInputDetectingLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b138b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:outlineProvider="bounds" />
+        <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b133f" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+        <com.facebook.widget.RoundedCornersFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1342" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" fb:APKTOOL_DUMMYVAL_0x7f0400d6="?APKTOOL_DUMMYVAL_0x7f040cfc" fb:APKTOOL_DUMMYVAL_0x7f0400da="?APKTOOL_DUMMYVAL_0x7f040cfc" fb:APKTOOL_DUMMYVAL_0x7f040af7="@color.2/APKTOOL_DUMMYVAL_0x7f190096" />
+        <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20013f" />
+    </com.facebook.common.ui.keyboard.SoftInputDetectingLinearLayout>
+</com.facebook.resources.ui.FbFrameLayout>

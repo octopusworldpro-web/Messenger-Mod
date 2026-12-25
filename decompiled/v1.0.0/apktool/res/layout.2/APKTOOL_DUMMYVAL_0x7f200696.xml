@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b046f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" android:maxLines="2" android:lineSpacingExtra="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" android:fontFamily="sans-serif-medium" />
+    <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900ab" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b046e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" android:maxLines="1" android:lineSpacingExtra="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" android:fontFamily="sans-serif" />
+    <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</com.facebook.widget.CustomLinearLayout>

@@ -1,0 +1,97 @@
+.class public final enum LX/Wlc;
+.super Ljava/lang/Enum;
+.source ""
+
+
+# static fields
+.field public static final synthetic A00:Lkotlin/enums/EnumEntries;
+
+.field public static final synthetic A01:[LX/Wlc;
+
+.field public static final enum A02:LX/Wlc;
+
+
+# instance fields
+.field public final badgingType:LX/6Wc;
+
+.field public final tag:Ljava/lang/String;
+
+.field public final taskKey:Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    sget-object v1, LX/6Wc;->A08:LX/6Wc;
+
+    new-instance v0, LX/Wlc;
+
+    invoke-direct {v0, v1}, LX/Wlc;-><init>(LX/6Wc;)V
+
+    sput-object v0, LX/Wlc;->A02:LX/Wlc;
+
+    filled-new-array {v0}, [LX/Wlc;
+
+    move-result-object v0
+
+    sput-object v0, LX/Wlc;->A01:[LX/Wlc;
+
+    invoke-static {v0}, LX/3BA;->A00([Ljava/lang/Enum;)LX/3BA;
+
+    move-result-object v0
+
+    sput-object v0, LX/Wlc;->A00:Lkotlin/enums/EnumEntries;
+
+    return-void
+.end method
+
+.method public constructor <init>(LX/6Wc;)V
+    .locals 4
+
+    const-string v3, "PAGES"
+
+    const/4 v2, 0x0
+
+    const-string v1, "PagesComposerShortcuts"
+
+    const-string v0, "pages_composer_shortcuts"
+
+    invoke-direct {p0, v3, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    iput-object v1, p0, LX/Wlc;->tag:Ljava/lang/String;
+
+    iput-object v0, p0, LX/Wlc;->taskKey:Ljava/lang/String;
+
+    iput-object p1, p0, LX/Wlc;->badgingType:LX/6Wc;
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LX/Wlc;
+    .locals 1
+
+    const-class v0, LX/Wlc;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object v0
+
+    check-cast v0, LX/Wlc;
+
+    return-object v0
+.end method
+
+.method public static values()[LX/Wlc;
+    .locals 1
+
+    sget-object v0, LX/Wlc;->A01:[LX/Wlc;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LX/Wlc;
+
+    return-object v0
+.end method

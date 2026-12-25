@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">يرجى كتابة %1$d من الحروف على الأقل.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">%1$d محادثة</item>
+        <item quantity="two">%1$d محادثتان</item>
+        <item quantity="few">%1$d محادثات</item>
+    </plurals>
+</resources>

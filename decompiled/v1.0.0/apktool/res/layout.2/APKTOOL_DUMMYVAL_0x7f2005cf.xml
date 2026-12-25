@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09c7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:tint="?APKTOOL_DUMMYVAL_0x7f040b35" android:contentDescription="@string/APKTOOL_DUMMYVAL_0x7f14018f" android:rotationY="@integer/APKTOOL_DUMMYVAL_0x7f0c0008" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+    <com.facebook.smartcapture.ui.ResourcesProgressBar android:layout_gravity="center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e50" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.facebook.smartcapture.ui.drawable.DashedOvalView android:layout_gravity="center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1109" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.facebook.smartcapture.ui.view.FaceCaptureProgressView android:layout_gravity="center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06fd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000f" android:layout_marginHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a005b">
+        <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ea6" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.facebook.smartcapture.ui.view.FaceCaptureProgressView>
+    <com.facebook.smartcapture.ui.view.ArrowHintView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0137" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" />
+    <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a5b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <com.facebook.smartcapture.ui.ResourcesTextView android:textStyle="?APKTOOL_DUMMYVAL_0x7f040b94" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13e9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="?APKTOOL_DUMMYVAL_0x7f040b1a" />
+        <com.facebook.smartcapture.ui.ResourcesTextView android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13e5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+    </LinearLayout>
+    <com.facebook.smartcapture.ui.ResourcesTextView android:textSize="?APKTOOL_DUMMYVAL_0x7f040b7d" android:textColor="?APKTOOL_DUMMYVAL_0x7f040b37" android:gravity="center" android:layout_gravity="end|center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13d2" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_DUMMYVAL_0x7f140191" />
+    <com.facebook.smartcapture.ui.view.WarningCircleOverlay android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14b7" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0797" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

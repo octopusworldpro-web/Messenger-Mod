@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:drawable="@drawable.3/fds_divider_horizontal" android:insetLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:insetRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

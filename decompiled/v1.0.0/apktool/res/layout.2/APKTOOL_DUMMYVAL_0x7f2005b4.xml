@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable.3/orca_neue_item_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0029"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:orca="http://schemas.android.com/apk/res-auto">
+    <com.facebook.user.tiles.UserTileView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1436" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001a" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001a" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" orca:APKTOOL_DUMMYVAL_0x7f04007a="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00be" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190039" android:gravity="start" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b142d" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190032" android:gravity="start" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b142b" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

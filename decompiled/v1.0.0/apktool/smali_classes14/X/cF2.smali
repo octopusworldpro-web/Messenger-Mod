@@ -1,0 +1,17 @@
+.class public interface abstract LX/cF2;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/4aG;
+
+
+# virtual methods
+.method public abstract D0A()Ljava/lang/String;
+.end method
+
+.method public abstract Deo()Lcom/google/common/collect/ImmutableList;
+.end method
+
+.method public abstract getId()Ljava/lang/String;
+.end method

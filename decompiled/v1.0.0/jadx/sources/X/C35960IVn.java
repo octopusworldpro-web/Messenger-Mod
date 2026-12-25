@@ -1,0 +1,22 @@
+package X;
+
+import android.os.Bundle;
+import com.facebook.messaging.model.threads.ThreadSummary;
+
+/* renamed from: X.IVn, reason: case insensitive filesystem */
+/* loaded from: classes8.dex */
+public final class C35960IVn extends IWZ {
+    public C13X A00;
+    public C13X A01;
+    public C13X A02;
+    public C13X A03;
+
+    @Override // X.InterfaceC38694Jng
+    public void EAm(Bundle bundle, J21 j21) {
+        ThreadSummary A08 = AbstractC37858JSt.A08(bundle, "threadSummary");
+        if (A08 != null) {
+            AbstractC37858JSt.A0N(A08, this.A00);
+            AbstractC37858JSt.A0M(A08, this.A02);
+        }
+    }
+}

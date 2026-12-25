@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02d6" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.browser.lite.views.BrowserLiteGestureDelegateView android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02c5" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.browser.lite.views.BrowserLiteWrapperView android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02e8" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02ba" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+            <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02be" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02bc" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f09" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10d4" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14bf" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+                    <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14be" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1097" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b1097" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1078" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b1078" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02c8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02da" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02c7" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02d1" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02d8" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2000be" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b02d7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f2a" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2000c5" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0f24" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" />
+                </FrameLayout>
+                <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1483" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </com.facebook.browser.lite.views.BrowserLiteWrapperView>
+    </com.facebook.browser.lite.views.BrowserLiteGestureDelegateView>
+    <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b07e0" android:background="@android:color/black" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b035c" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0cc0" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09a8" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ViewStub android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0946" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a27" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0064" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0947" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0335" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0064" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0db2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b114d" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13c4" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.facebook.litho.LithoView android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0929" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.litho.LithoView android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b092b" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.litho.LithoView android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b092d" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.litho.LithoView android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b092e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0928" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b092a" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b092c" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</FrameLayout>

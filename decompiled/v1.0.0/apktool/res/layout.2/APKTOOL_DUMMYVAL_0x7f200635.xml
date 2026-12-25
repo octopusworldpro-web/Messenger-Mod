@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12ac" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout_xtj_parent="com.facebook.resources.ui.FbMeasureBlockingFrameLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.widget.CustomLinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12ab" android:background="?APKTOOL_DUMMYVAL_0x7f040441" android:layout_width="fill_parent" android:layout_height="48.0dip" />
+</com.facebook.resources.ui.FbFrameLayout>

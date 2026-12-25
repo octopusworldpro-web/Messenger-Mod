@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b34" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f19006e" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbTextView android:textSize="14.0sp" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b35" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@null" android:layout_weight="1.0" />
+    <com.facebook.resources.ui.FbSwitch android:gravity="center" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:switchMinWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0027" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" />
+</LinearLayout>

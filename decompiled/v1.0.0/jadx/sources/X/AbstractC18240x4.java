@@ -1,0 +1,175 @@
+package X;
+
+import dalvik.annotation.optimization.NeverInline;
+
+/* renamed from: X.0x4, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes.dex */
+public abstract class AbstractC18240x4 {
+    public static String A00(Integer num) {
+        switch (num.intValue()) {
+            case 1:
+                return "AfterStartup";
+            case 2:
+                return "AMA";
+            case 3:
+                return "Anr";
+            case 4:
+                return "AnrAppDeath";
+            case 5:
+                return "AnrAppDeathEarly";
+            case 6:
+                return "AnrWarning";
+            case 7:
+                return "Battery";
+            case 8:
+                return "Bizapp";
+            case 9:
+                return "BlackBoxRestartTrigger";
+            case 10:
+                return "BreakpadEarlyNative";
+            case 11:
+                return "BreakpadLater";
+            case 12:
+                return "BugReport";
+            case 13:
+                return "ExtraCollection";
+            case 14:
+                return "ExtraStartupActivityManagerListener";
+            case 15:
+                return "ExtraStartupActivityThreadMessageListener";
+            case 16:
+                return "ExtraStartupBinderListener";
+            case 17:
+                return "ExtraStartupBootShutdownBroadcastReceiver";
+            case 18:
+                return "ExtraStartupBroadcastReceiver";
+            case 19:
+                return "ExtraStartupContentProvider";
+            case 20:
+                return "ExtraStartupOomPolling";
+            case 21:
+                return "ExtraStartupPauseReqRecv";
+            case 22:
+                return "ExtraStartupPauseReqStartExe";
+            case 23:
+                return "ExtraStartupThreadData";
+            case 24:
+                return "Helium";
+            case 25:
+                return "IgExtraLog";
+            case 26:
+                return "Java";
+            case 27:
+                return "Javascript";
+            case 28:
+                return "JavaAppDeath";
+            case 29:
+                return "JavaAppDeathEarly";
+            case 30:
+                return "LateStartup";
+            case 31:
+                return "LiteCustomEarlyJava";
+            case 32:
+                return "LiteCustomEarlyNative";
+            case 33:
+                return "LiteNativeJvmStream";
+            case 34:
+                return "LogcatInterceptor";
+            case 35:
+                return "Lyra";
+            case 36:
+                return "MemoryPeriodic";
+            case 37:
+                return "MemoryPressurePeriodic";
+            case 38:
+                return "MemoryRed";
+            case 39:
+                return "MemoryTrim";
+            case 40:
+                return "MessageQueueDoctor";
+            case 41:
+                return "MobileConfig";
+            case 42:
+                return "Native";
+            case 43:
+                return "NativeAppDeathEarly";
+            case 44:
+                return "NativeAsl";
+            case 45:
+                return "NativeExtraTombstone";
+            case 46:
+                return "NativeExtraUnwind";
+            case 47:
+                return "NativeExtraUnwindElf";
+            case 48:
+                return "NativeJvmStream";
+            case 49:
+                return "NativeMonitorGlobalRefs";
+            case 50:
+                return "NativeOomScore";
+            case 51:
+                return "NativeThreadPriority";
+            case 52:
+                return "OculusPresence";
+            case 53:
+                return "OrangeBox";
+            case 54:
+                return "Parcelable";
+            case 55:
+                return "ParseJavaExceptionHandersLog";
+            case 56:
+                return "ProcessMonitorAnr";
+            case 57:
+                return "ProfilingManager";
+            case 58:
+                return "ProfilingUploader";
+            case 59:
+                return "ReportSource";
+            case 60:
+                return "SoftError";
+            case 61:
+                return "SoftErrorCustom";
+            case 62:
+                return "Startup";
+            case 63:
+                return "StartupAttributionId";
+            case 64:
+                return "StartupBackground";
+            case 65:
+                return "StartupCustom";
+            case 66:
+                return "StartupForeground";
+            case 67:
+                return "StartupGlobalProperties";
+            case 68:
+                return "StartupLifecycle";
+            case 69:
+                return "StartupNavigation";
+            case 70:
+                return "StartupUserPerceptible";
+            case 71:
+                return "StaticNative";
+            case 72:
+                return "StaticNativeBreakpad";
+            case 73:
+                return "ThermalPeriodic";
+            case 74:
+                return "Test";
+            case 75:
+                return "Unexplained";
+            case 76:
+                return "UnexplainedAppDeathEarly";
+            case 77:
+                return "UserChange";
+            case 78:
+                return "ViewWrongThread";
+            default:
+                return "AbortHooks";
+        }
+    }
+
+    @NeverInline
+    public static void A01(InterfaceC197710g interfaceC197710g, Integer num, Throwable th) {
+        interfaceC197710g.F9k(A00(num), th, null);
+    }
+}

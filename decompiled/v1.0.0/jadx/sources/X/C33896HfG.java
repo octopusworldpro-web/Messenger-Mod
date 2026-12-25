@@ -1,0 +1,21 @@
+package X;
+
+/* renamed from: X.HfG, reason: case insensitive filesystem */
+/* loaded from: classes8.dex */
+public final class C33896HfG extends C65073VmG implements InterfaceC45046Mln {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C33896HfG(InterfaceC39780KCt interfaceC39780KCt) {
+        super(interfaceC39780KCt);
+        C65054Vlt.A13(interfaceC39780KCt);
+    }
+
+    @Override // X.InterfaceC45046Mln
+    public String C8U() {
+        return this.A00.Cnd(3211051);
+    }
+
+    @Override // X.InterfaceC45046Mln
+    public String Dj0() {
+        return AbstractC32166Gq1.A14(this);
+    }
+}

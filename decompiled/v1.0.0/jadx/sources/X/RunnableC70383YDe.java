@@ -1,0 +1,21 @@
+package X;
+
+/* renamed from: X.YDe, reason: case insensitive filesystem */
+/* loaded from: classes13.dex */
+public final class RunnableC70383YDe implements Runnable {
+    public static final String __redex_internal_original_name = "BloksBookmarksMenuScrollWait$timeout$1";
+    public final /* synthetic */ C68407XHz A00;
+
+    public RunnableC70383YDe(C68407XHz c68407XHz) {
+        this.A00 = c68407XHz;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        C68407XHz c68407XHz = this.A00;
+        if (c68407XHz.A05.get()) {
+            c68407XHz.A06.set(true);
+            c68407XHz.A03.run();
+        }
+    }
+}

@@ -1,0 +1,7 @@
+package X;
+
+/* loaded from: classes9.dex */
+public abstract class L9D {
+    public static int A00 = -1;
+    public static Boolean A01;
+}

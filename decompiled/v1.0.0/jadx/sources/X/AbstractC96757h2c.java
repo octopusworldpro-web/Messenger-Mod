@@ -1,0 +1,102 @@
+package X;
+
+import com.facebook.acra.NativeCrashDumpReporterUtil;
+import com.instagram.filterkit.intf.FilterIds;
+import org.webrtc.HardwareVideoEncoderFactory;
+import redex.C$StoreFenceHelper;
+
+/* renamed from: X.h2c, reason: case insensitive filesystem */
+/* loaded from: classes16.dex */
+public abstract class AbstractC96757h2c {
+    public static C98182ha8 A00;
+    public static C98182ha8 A01;
+    public static C98182ha8 A02;
+    public static C98182ha8 A03;
+    public static C98182ha8 A04;
+    public static C98182ha8 A05;
+    public static C98182ha8 A06;
+    public static C98182ha8 A07;
+    public static C98182ha8 A08;
+    public static C98182ha8 A09;
+    public static C98182ha8 A0A;
+    public static C98182ha8 A0B;
+    public static C98182ha8 A0E;
+    public static C98182ha8 A0F;
+    public static C98182ha8 A0G;
+    public static C98182ha8 A0H;
+    public static C98182ha8 A0I;
+    public static C98182ha8 A0J;
+    public static C98182ha8 A0K;
+    public static C98182ha8 A0L;
+    public static C98182ha8 A0M;
+    public static C98182ha8 A0N;
+    public static C98182ha8 A0O;
+    public static C98182ha8 A0P;
+    public static C98182ha8 A0Q;
+    public static C98182ha8 A0R;
+    public static C98182ha8 A0S;
+    public static C98182ha8 A0T;
+    public static C98182ha8 A0U;
+    public static C98182ha8 A0V;
+    public static C98182ha8 A0W;
+    public static C98182ha8 A0X;
+    public static C98182ha8 A0Y;
+    public static C98182ha8 A0Z;
+    public static C98182ha8 A0a;
+    public static C98182ha8 A0d;
+    public static C98182ha8 A0e;
+    public static C98182ha8 A0f;
+    public static C98182ha8 A0g;
+    public static C98182ha8 A0h;
+    public static C98182ha8 A0b = C98182ha8.A03(false, false);
+    public static C98182ha8 A0C = C98182ha8.A03(true, true);
+    public static C98182ha8 A0D = C98182ha8.A02("GAv4", "GAv4-SVC");
+    public static C98182ha8 A0c = C98182ha8.A01(60, 60);
+
+    static {
+        Float valueOf = Float.valueOf(0.5f);
+        C94770gPq c94770gPq = new C94770gPq();
+        c94770gPq.A00 = valueOf;
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+        A0d = new C98182ha8(c94770gPq, valueOf);
+        A0E = C98182ha8.A00(FilterIds.VIDEO_BLUR_IN, HardwareVideoEncoderFactory.QCOM_VP8_KEY_FRAME_INTERVAL_ANDROID_M_MS);
+        A0e = C98182ha8.A00(FilterIds.VIDEO_BLUR_IN, FilterIds.VIDEO_BLUR_IN);
+        A0F = C98182ha8.A00(100, 100);
+        A0G = C98182ha8.A01(1800000L, 120000L);
+        A0H = C98182ha8.A01(5000L, 5000L);
+        A0f = C98182ha8.A01(120000L, 120000L);
+        A0g = C98182ha8.A01(7200000L, 7200000L);
+        A0I = C98182ha8.A01(7200000L, 7200000L);
+        A0J = C98182ha8.A01(32400000L, 32400000L);
+        A0K = C98182ha8.A00(20, 20);
+        A0L = C98182ha8.A00(20, 20);
+        A0M = C98182ha8.A02("http://www.google-analytics.com", "http://www.google-analytics.com");
+        A0N = C98182ha8.A02("https://ssl.google-analytics.com", "https://ssl.google-analytics.com");
+        A0O = C98182ha8.A02("/collect", "/collect");
+        A0P = C98182ha8.A02("/batch", "/batch");
+        A0Q = C98182ha8.A00(FilterIds.VIDEO_BLUR_PULSE, FilterIds.VIDEO_BLUR_PULSE);
+        A0R = C98182ha8.A02("BATCH_BY_COUNT", "BATCH_BY_COUNT");
+        A0S = C98182ha8.A02("GZIP", "GZIP");
+        A0h = C98182ha8.A00(20, 20);
+        A0T = C98182ha8.A00(8192, 8192);
+        A0U = C98182ha8.A00(8192, 8192);
+        A0V = C98182ha8.A00(8192, 8192);
+        A00 = C98182ha8.A02("404,502", "404,502");
+        A01 = C98182ha8.A00(3600, 3600);
+        A0W = C98182ha8.A01(86400000L, 86400000L);
+        A02 = C98182ha8.A00(NativeCrashDumpReporterUtil.MAX_TIME_DIFF_BETWEEN_COREDUMP_AND_MINIDUMP_MS, NativeCrashDumpReporterUtil.MAX_TIME_DIFF_BETWEEN_COREDUMP_AND_MINIDUMP_MS);
+        A03 = C98182ha8.A00(61000, 61000);
+        A04 = C98182ha8.A01(86400000L, 86400000L);
+        A0X = C98182ha8.A02("", "");
+        A0Y = C98182ha8.A00(0, 0);
+        A05 = C98182ha8.A03(false, false);
+        A06 = C98182ha8.A01(10000L, 10000L);
+        A07 = C98182ha8.A01(5000L, 5000L);
+        A0Z = C98182ha8.A01(5000L, 5000L);
+        A0a = C98182ha8.A01(60000L, 60000L);
+        A08 = C98182ha8.A01(1800000L, 1800000L);
+        A09 = C98182ha8.A01(86400000L, 86400000L);
+        A0A = C98182ha8.A01(5000L, 5000L);
+        A0B = C98182ha8.A03(false, false);
+    }
+}

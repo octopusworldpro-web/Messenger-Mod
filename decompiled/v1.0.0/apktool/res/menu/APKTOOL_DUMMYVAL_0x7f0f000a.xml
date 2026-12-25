@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0078" android:title="@null" fb:APKTOOL_DUMMYVAL_0x7f040041="androidx.appcompat.widget.SearchView" fb:APKTOOL_DUMMYVAL_0x7f04023f="@null" fb:APKTOOL_DUMMYVAL_0x7f040bbe="APKTOOL_DUMMYVAL_0x7f0b0451|APKTOOL_DUMMYVAL_0x7f0b0945" />
+    <item android:id="@id/APKTOOL_DUMMYVAL_0x7f0b005c" android:title="@null" fb:APKTOOL_DUMMYVAL_0x7f04023f="@null" fb:APKTOOL_DUMMYVAL_0x7f040bbe="APKTOOL_DUMMYVAL_0x7f0b00ef" />
+</menu>

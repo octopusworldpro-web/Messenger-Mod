@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:layout_gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.payments.p2m.attachreceipt.ui.PhotoPermissionRequestView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e82" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="120.0dip" />
+    <com.facebook.payments.p2m.attachreceipt.ui.PhotoPickerEmptyView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e7e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="120.0dip" />
+    <com.facebook.widget.recyclerview.BetterRecyclerView android:gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e7f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>

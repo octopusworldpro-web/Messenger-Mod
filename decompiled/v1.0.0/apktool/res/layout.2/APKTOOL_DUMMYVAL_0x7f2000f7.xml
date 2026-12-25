@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="80.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1360" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f210375" />
+    <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1248" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f210365" />
+</LinearLayout>

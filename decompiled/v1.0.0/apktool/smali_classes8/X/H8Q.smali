@@ -1,0 +1,76 @@
+.class public final LX/H8Q;
+.super LX/VmG;
+.source ""
+
+# interfaces
+.implements LX/5M0;
+
+
+# direct methods
+.method public constructor <init>(LX/KCt;)V
+    .locals 0
+
+    invoke-static {p1}, LX/Vlt;->A13(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p1}, LX/VmG;-><init>(LX/KCt;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public BsO()J
+    .locals 2
+
+    iget-object v1, p0, LX/VmG;->A00:LX/KCt;
+
+    const v0, 0x2dba165d
+
+    invoke-interface {v1, v0}, LX/PVN;->BSe(I)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public BwT()Ljava/lang/String;
+    .locals 2
+
+    iget-object v1, p0, LX/VmG;->A00:LX/KCt;
+
+    const v0, -0x462466ce
+
+    invoke-interface {v1, v0}, LX/PVN;->Cnd(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public C4Q()Z
+    .locals 2
+
+    iget-object v1, p0, LX/VmG;->A00:LX/KCt;
+
+    const v0, -0x6ce2618d
+
+    invoke-interface {v1, v0}, LX/PVN;->BSa(I)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public C6W()Ljava/lang/String;
+    .locals 2
+
+    iget-object v1, p0, LX/VmG;->A00:LX/KCt;
+
+    const v0, -0x4101ca39
+
+    invoke-interface {v1, v0}, LX/PVN;->Cnd(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

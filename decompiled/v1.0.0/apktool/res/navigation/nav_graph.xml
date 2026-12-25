@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ccb" app:APKTOOL_DUMMYVAL_0x7f040bfb="@id/APKTOOL_DUMMYVAL_0x7f0b0788"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="first_fragment" android:name="com.facebook.messaging.stella.intents.optinflow.OptInFlowFirstFragment" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0788">
+        <action android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0789" app:APKTOOL_DUMMYVAL_0x7f0402a5="@id/APKTOOL_DUMMYVAL_0x7f0b10cf" />
+    </fragment>
+    <fragment android:label="second_fragment" android:name="com.facebook.messaging.stella.intents.optinflow.OptInFlowSecondFragment" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10cf" />
+</navigation>

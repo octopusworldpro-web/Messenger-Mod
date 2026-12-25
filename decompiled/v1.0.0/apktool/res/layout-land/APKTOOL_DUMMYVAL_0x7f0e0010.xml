@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04db" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0374" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0386" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b037f" android:background="@drawable.3/orca_circular_camera_mask" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:layout_gravity="left" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0381" android:background="@android:color/white" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+        <View android:layout_gravity="right" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0380" android:background="@android:color/white" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+        <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0379" android:background="@android:color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center|right" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0376" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b080e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.4/orca_reg_gallery_icon" android:contentDescription="@null" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12ca" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" android:src="@drawable.4/orca_reg_camera_trigger" android:contentDescription="@null" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b07a6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.4/orca_reg_flip_camera" android:contentDescription="@null" />
+    </LinearLayout>
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b00cc" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

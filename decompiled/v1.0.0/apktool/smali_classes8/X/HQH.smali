@@ -1,0 +1,30 @@
+.class public final LX/HQH;
+.super LX/VmG;
+.source ""
+
+# interfaces
+.implements LX/Jw7;
+
+
+# direct methods
+.method public constructor <init>(LX/KCt;)V
+    .locals 0
+
+    invoke-static {p1}, LX/Vlt;->A13(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p1}, LX/VmG;-><init>(LX/KCt;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public Dr6()Ljava/lang/String;
+    .locals 1
+
+    invoke-static {p0}, LX/Gq1;->A0x(LX/VmG;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

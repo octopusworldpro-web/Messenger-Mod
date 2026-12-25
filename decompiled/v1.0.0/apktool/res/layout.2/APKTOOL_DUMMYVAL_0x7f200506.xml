@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:minWidth="280.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.user.tiles.UserTileView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00af" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1432" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0046" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0046" android:layout_marginTop="18.0dip" android:layout_marginBottom="6.0dip" fb:APKTOOL_DUMMYVAL_0x7f040d18="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0046" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101c3" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0886" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginBottom="6.0dip" />
+    <com.facebook.widget.text.BetterTextView android:ellipsize="end" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b142d" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:paddingHorizontal="16.0dip" style="@style.2/APKTOOL_DUMMYVAL_0x7f21025c" />
+    <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b142c" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21025b" />
+    <ListView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e75" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:divider="@null" android:dividerHeight="0.0dip" />
+</com.facebook.widget.CustomLinearLayout>

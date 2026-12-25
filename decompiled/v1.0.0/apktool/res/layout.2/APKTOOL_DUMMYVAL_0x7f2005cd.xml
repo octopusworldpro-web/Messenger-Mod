@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="?APKTOOL_DUMMYVAL_0x7f040b86" android:layout_marginVertical="?APKTOOL_DUMMYVAL_0x7f040b87"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.smartcapture.ui.SCImageView android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09d1" android:padding="8.0dip" android:visibility="?APKTOOL_DUMMYVAL_0x7f040b82" android:layout_width="?APKTOOL_DUMMYVAL_0x7f040b85" android:layout_height="?APKTOOL_DUMMYVAL_0x7f040b85" android:layout_marginTop="4.0dip" android:layout_marginRight="?APKTOOL_DUMMYVAL_0x7f040b84" android:layout_marginBottom="8.0dip" android:layout_marginEnd="?APKTOOL_DUMMYVAL_0x7f040b84" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.smartcapture.ui.ResourcesTextView android:textSize="?APKTOOL_DUMMYVAL_0x7f040b80" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13d6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:fontFamily="?APKTOOL_DUMMYVAL_0x7f040b1a" />
+        <com.facebook.smartcapture.ui.ResourcesTextView android:textSize="?APKTOOL_DUMMYVAL_0x7f040b83" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13d5" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

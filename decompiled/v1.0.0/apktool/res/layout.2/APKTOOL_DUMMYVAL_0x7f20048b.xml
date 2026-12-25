@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fac" android:padding="@dimen/APKTOOL_DUMMYVAL_0x7f07005d" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0059" android:textColor="#80000000" android:gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/APKTOOL_DUMMYVAL_0x7f07005e" android:maxWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0132" android:text="@null" android:fontFamily="sans-serif-light" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="#80000000" android:gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/APKTOOL_DUMMYVAL_0x7f07005c" android:maxWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0132" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="#80000000" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d21" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/APKTOOL_DUMMYVAL_0x7f07005c" android:maxWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0132" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="#80000000" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d22" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0132" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d23" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

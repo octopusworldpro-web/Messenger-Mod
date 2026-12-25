@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textStyle="bold" android:textColor="@color/APKTOOL_DUMMYVAL_0x7f06000f" android:gravity="start|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b001d" android:background="?android:selectableItemBackground" android:paddingLeft="8.0dip" android:layout_width="0.0dip" android:layout_height="56.0dip" android:drawablePadding="12.0dip" android:layout_weight="1.0" android:drawableTint="@color/APKTOOL_DUMMYVAL_0x7f06000f" />
+    <TextView android:textStyle="bold" android:textColor="@color/APKTOOL_DUMMYVAL_0x7f060009" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b001e" android:background="?android:selectableItemBackground" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="56.0dip" android:layout_weight="1.0" />
+    <TextView android:textStyle="bold" android:textColor="@color/APKTOOL_DUMMYVAL_0x7f060010" android:gravity="end|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05aa" android:background="?android:selectableItemBackground" android:paddingRight="8.0dip" android:layout_width="0.0dip" android:layout_height="56.0dip" android:drawablePadding="12.0dip" android:layout_weight="1.0" android:drawableTint="@color/APKTOOL_DUMMYVAL_0x7f060010" />
+</LinearLayout>

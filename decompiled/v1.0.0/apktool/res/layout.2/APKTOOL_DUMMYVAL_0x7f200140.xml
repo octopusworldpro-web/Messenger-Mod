@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0563" android:layout_width="fill_parent" android:layout_height="fill_parent" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <com.facebook.litho.LithoView android:layout_gravity="center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0562" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.resources.ui.FbLinearLayout android:layout_gravity="bottom|center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05cd" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" app:APKTOOL_DUMMYVAL_0x7f0407ca="com.google.android.material.bottomsheet.BottomSheetBehavior">
+            <com.facebook.resources.ui.FbView android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b089f" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001a" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" android:layout_marginVertical="8.0dip" />
+            <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0699" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200142" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0698" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.facebook.resources.ui.FbLinearLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</android.widget.FrameLayout>

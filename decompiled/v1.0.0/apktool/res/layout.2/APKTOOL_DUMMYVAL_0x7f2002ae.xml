@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.messaging.livelocation.xma.LiveLocationActiveXMAView android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a56" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:facebook="http://schemas.android.com/apk/facebook">
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04cb" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ac8" android:layout_width="fill_parent" android:layout_height="fill_parent" facebook:uiScrollGestures="false" />
+        <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0296" android:background="?APKTOOL_DUMMYVAL_0x7f0403c6" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b029e" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.facebook.resources.ui.FbTextView android:textStyle="bold" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1360" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:maxLines="2" />
+                <com.facebook.resources.ui.FbTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1251" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105ea" />
+            </LinearLayout>
+            <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0395" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" app:APKTOOL_DUMMYVAL_0x7f040110="?APKTOOL_DUMMYVAL_0x7f0403af" app:APKTOOL_DUMMYVAL_0x7f040111="10.0dip" app:APKTOOL_DUMMYVAL_0x7f040112="0.0dip" app:APKTOOL_DUMMYVAL_0x7f040248="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005">
+                <com.facebook.resources.ui.FbTextView android:textStyle="bold" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1253" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:maxLines="1" />
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </com.facebook.resources.ui.FbFrameLayout>
+</com.facebook.messaging.livelocation.xma.LiveLocationActiveXMAView>

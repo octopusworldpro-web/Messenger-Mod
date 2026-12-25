@@ -1,0 +1,33 @@
+package com.facebook.smartcapture.docauth;
+
+import X.AbstractC71808Yom;
+import X.C65054Vlt;
+import X.InterfaceC102348j4H;
+import android.graphics.Rect;
+import java.nio.ByteBuffer;
+import kotlin.Unit;
+
+/* loaded from: classes15.dex */
+public final class OcrPresenceGate$onYuv420Frame$1 extends AbstractC71808Yom implements InterfaceC102348j4H {
+    public final /* synthetic */ ByteBuffer $yPlane;
+    public final /* synthetic */ int $yRowStride;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public OcrPresenceGate$onYuv420Frame$1(ByteBuffer byteBuffer, int i) {
+        super(2);
+        this.$yPlane = byteBuffer;
+        this.$yRowStride = i;
+    }
+
+    public final void invoke(Rect rect, byte[] bArr) {
+        C65054Vlt.A13(rect);
+        C65054Vlt.A14(bArr);
+        PreviewLuma.INSTANCE.copyYuv420(this.$yPlane, this.$yRowStride, rect, bArr);
+    }
+
+    @Override // X.InterfaceC102348j4H
+    public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
+        invoke((Rect) obj, (byte[]) obj2);
+        return Unit.INSTANCE;
+    }
+}

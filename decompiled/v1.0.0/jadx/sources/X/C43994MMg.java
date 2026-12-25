@@ -1,0 +1,25 @@
+package X;
+
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.messaging.model.threadkey.ThreadKey;
+
+/* renamed from: X.MMg, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public final class C43994MMg implements InterfaceC44585MeK {
+    public FbUserSession A00;
+    public C13Y A01;
+    public C13Y A02;
+    public C13Y A03;
+
+    @Override // X.InterfaceC44585MeK
+    public void Gia(ThreadKey threadKey, boolean z) {
+        InterfaceC44685Mfw interfaceC44685Mfw = (InterfaceC44685Mfw) AbstractC28461dY.A03(this.A00, 18046);
+        if (interfaceC44685Mfw != null) {
+            if (((C1Qo) AbstractC213519w.A0l(this.A02)).A09(AbstractC166098Op.A00(792), C7CZ.A01(threadKey).typeId, C92366faw.A00)) {
+                interfaceC44685Mfw.GiZ(threadKey, KDD.A0j(this.A01), z);
+                return;
+            }
+        }
+        ((C43993MMf) AbstractC213519w.A0l(this.A03)).Gia(threadKey, z);
+    }
+}

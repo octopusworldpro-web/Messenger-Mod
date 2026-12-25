@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.JoU, reason: case insensitive filesystem */
+/* loaded from: classes8.dex */
+public interface InterfaceC38740JoU extends InterfaceC87874aG {
+}

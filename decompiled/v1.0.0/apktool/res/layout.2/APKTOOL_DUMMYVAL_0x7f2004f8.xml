@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.AdvancedVerticalLinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent" fb:APKTOOL_DUMMYVAL_0x7f040beb="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00c7"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1389" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20003b" />
+    <FrameLayout android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e40" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200289" />
+            <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e44" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:textAllCaps="false" />
+        </LinearLayout>
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e3b" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e43" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ListView android:scrollbarAlwaysDrawVerticalTrack="true" android:scrollbarStyle="outsideOverlay" android:id="@android:id/list" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:divider="@null" android:layout_weight="1.0" />
+        </LinearLayout>
+        <ProgressBar android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0750" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" style="?android:progressBarStyle" />
+    </FrameLayout>
+</com.facebook.widget.AdvancedVerticalLinearLayout>

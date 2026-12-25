@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0de7" android:background="?APKTOOL_DUMMYVAL_0x7f040051" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1398" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1399" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:paddingBottom="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.resources.ui.FbTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b00df" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAlignment="viewStart" android:accessibilityHeading="true" style="?APKTOOL_DUMMYVAL_0x7f04005e" />
+    </LinearLayout>
+    <FrameLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04d4" android:layout_width="fill_parent" android:layout_height="0.0dip" android:minHeight="48.0dip" android:layout_weight="1.0">
+        <View android:layout_gravity="top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b109c" android:background="?APKTOOL_DUMMYVAL_0x7f04005f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <ScrollView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b109d" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b109e" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b42" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:paddingBottom="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f04005a" />
+                <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b060a" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:paddingBottom="0.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21049c" />
+                <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12ec" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" />
+            </LinearLayout>
+        </ScrollView>
+        <View android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b109a" android:background="@drawable.3/fbui_divider_horizontal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0556" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip" android:layout_weight="1.0">
+        <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0555" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0317" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.fbui.dialog.DialogButtonBar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0316" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040053">
+            <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0315" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040055" />
+            <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0314" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040055" />
+            <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0313" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f04005b" />
+        </com.facebook.fbui.dialog.DialogButtonBar>
+    </LinearLayout>
+</LinearLayout>

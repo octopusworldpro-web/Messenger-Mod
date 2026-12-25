@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.messaging.sharerendering.ShareMessageBubbleImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0529" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200696" />
+    <ViewStub android:layout_gravity="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0550" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200697" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00de" />
+</merge>

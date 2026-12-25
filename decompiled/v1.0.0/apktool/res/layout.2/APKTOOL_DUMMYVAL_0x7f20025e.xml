@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.navigation.navbar.legacy.LegacyNavigationBar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1373" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.payments.ui.titlebar.PaymentsTitleBarViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1376" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900a2" android:gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05bf" android:padding="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="center" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e27" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.widget.loadingindicator.LoadingIndicatorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a6f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ListView android:id="@android:id/list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:dividerHeight="0.0dip" fb:APKTOOL_DUMMYVAL_0x7f040753="APKTOOL_DUMMYVAL_0x7f0b0a18" />
+    </FrameLayout>
+</com.facebook.widget.CustomLinearLayout>

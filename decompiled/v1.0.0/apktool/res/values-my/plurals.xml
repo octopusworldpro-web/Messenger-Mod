@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">အနည်းဆုံး စာလုံးရေ %1$d လုံး ရိုက်ထည့်ပေးပါ။</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">စကားပြောခန်း %1$d ခု</item>
+    </plurals>
+</resources>

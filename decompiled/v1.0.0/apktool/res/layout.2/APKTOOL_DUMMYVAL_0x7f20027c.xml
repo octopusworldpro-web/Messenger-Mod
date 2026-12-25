@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09a5" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0015" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09a7" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101a5" />
+        <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09a6" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101a4" />
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0954" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f43" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.facebook.resources.ui.FbFrameLayout>
+        <com.facebook.fbui.widget.facepile.FacepileView android:gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b96" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" fb:APKTOOL_DUMMYVAL_0x7f04033a="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001a" fb:APKTOOL_DUMMYVAL_0x7f040728="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" fb:APKTOOL_DUMMYVAL_0x7f040afa="true" />
+        <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0706" android:visibility="gone" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101a4" />
+        <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02f1" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f21058c" />
+    </LinearLayout>
+</ScrollView>

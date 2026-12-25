@@ -1,0 +1,243 @@
+package X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.jpg, reason: case insensitive filesystem */
+/* loaded from: classes17.dex */
+public final class EnumC104665jpg {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ EnumC104665jpg[] A01;
+    public static final EnumC104665jpg A02;
+    public static final EnumC104665jpg A03;
+    public static final EnumC104665jpg A04;
+    public static final EnumC104665jpg A05;
+    public static final EnumC104665jpg A06;
+    public static final EnumC104665jpg A07;
+    public static final EnumC104665jpg A08;
+    public static final EnumC104665jpg A09;
+    public static final EnumC104665jpg A0A;
+    public static final EnumC104665jpg A0B;
+    public static final EnumC104665jpg A0C;
+    public static final EnumC104665jpg A0D;
+    public static final EnumC104665jpg A0E;
+    public static final EnumC104665jpg A0F;
+    public static final EnumC104665jpg A0G;
+    public static final EnumC104665jpg A0H;
+    public static final EnumC104665jpg A0I;
+    public static final EnumC104665jpg A0J;
+    public static final EnumC104665jpg A0K;
+    public static final EnumC104665jpg A0L;
+    public static final EnumC104665jpg A0M;
+    public static final EnumC104665jpg A0N;
+    public static final EnumC104665jpg A0O;
+    public static final EnumC104665jpg A0P;
+    public static final EnumC104665jpg A0Q;
+    public static final EnumC104665jpg A0R;
+    public static final EnumC104665jpg A0S;
+    public static final EnumC104665jpg A0T;
+    public static final EnumC104665jpg A0U;
+    public static final EnumC104665jpg A0V;
+    public static final EnumC104665jpg A0W;
+    public static final EnumC104665jpg A0X;
+    public static final EnumC104665jpg A0Y;
+    public static final EnumC104665jpg A0Z;
+    public static final EnumC104665jpg A0a;
+    public static final EnumC104665jpg A0b;
+    public static final EnumC104665jpg A0c;
+    public static final EnumC104665jpg A0d;
+    public static final EnumC104665jpg A0e;
+    public static final EnumC104665jpg A0f;
+    public static final EnumC104665jpg A0g;
+    public static final EnumC104665jpg A0h;
+    public static final EnumC104665jpg A0i;
+    public static final EnumC104665jpg A0j;
+    public static final EnumC104665jpg A0k;
+    public static final EnumC104665jpg A0l;
+    public static final EnumC104665jpg A0m;
+    public static final EnumC104665jpg A0n;
+    public static final EnumC104665jpg A0o;
+    public static final EnumC104665jpg A0p;
+    public static final EnumC104665jpg A0q;
+    public static final EnumC104665jpg A0r;
+    public static final EnumC104665jpg A0s;
+    public static final EnumC104665jpg A0t;
+    public static final EnumC104665jpg A0u;
+    public static final EnumC104665jpg A0v;
+    public static final EnumC104665jpg A0w;
+    public static final EnumC104665jpg A0x;
+    public static final EnumC104665jpg A0y;
+    public static final EnumC104665jpg A0z;
+    public static final EnumC104665jpg A10;
+    public static final EnumC104665jpg A11;
+    public static final EnumC104665jpg A12;
+    public static final EnumC104665jpg A13;
+    public static final EnumC104665jpg A14;
+    public static final EnumC104665jpg A15;
+    public static final EnumC104665jpg A16;
+    public final int value;
+
+    static {
+        EnumC104665jpg A002 = A00("AD_CLICKED", 0, 2);
+        A02 = A002;
+        EnumC104665jpg A003 = A00("LIKED", 1, 3);
+        EnumC104665jpg A004 = A00("SHARE_CLICKED", 2, 5);
+        A0p = A004;
+        EnumC104665jpg A005 = A00("PROFILE_CLICKED", 3, 6);
+        A0l = A005;
+        EnumC104665jpg A006 = A00("THREE_DOTS_CLICKED", 4, 7);
+        A0x = A006;
+        EnumC104665jpg A007 = A00("HIDE_CLICKED", 5, 8);
+        A0S = A007;
+        EnumC104665jpg A008 = A00("REPORT_CLICKED", 6, 9);
+        A0m = A008;
+        EnumC104665jpg A009 = A00("INTERESTED_CLICKED", 7, 10);
+        A0d = A009;
+        EnumC104665jpg A0010 = A00("NOT_INTERESTED_CLICKED", 8, 11);
+        A0i = A0010;
+        EnumC104665jpg A0011 = A00("APP_BACKGROUND", 9, 12);
+        A05 = A0011;
+        EnumC104665jpg A0012 = A00("NAVIGATION", 10, 13);
+        A0h = A0012;
+        EnumC104665jpg A0013 = A00("IAB_DWELL_TIME", 11, 14);
+        EnumC104665jpg A0014 = A00("IAB_THREE_DOTS_CLICKED", 12, 15);
+        A0a = A0014;
+        EnumC104665jpg A0015 = A00("IAB_DWELL_START", 13, 16);
+        A0W = A0015;
+        EnumC104665jpg A0016 = A00("IAB_DWELL_END", 14, 17);
+        A0V = A0016;
+        EnumC104665jpg A0017 = A00("IAB_BOUNCE", 15, 18);
+        A0T = A0017;
+        EnumC104665jpg A0018 = A00("IAB_CLICK_REPORT", 16, 19);
+        A0U = A0018;
+        EnumC104665jpg A0019 = A00("IAB_OPEN_IN_EXTERNAL_BROWSER", 17, 20);
+        A0Y = A0019;
+        EnumC104665jpg A0020 = A00("SAVE_CLICKED", 18, 21);
+        A0n = A0020;
+        EnumC104665jpg A0021 = A00("SEE_MORE_CLICKED", 19, 23);
+        A0o = A0021;
+        EnumC104665jpg A0022 = A00("IAB_MORE_INFO_CLICKED", 20, 24);
+        A0X = A0022;
+        EnumC104665jpg A0023 = A00("IAB_SHARE_CLICKED", 21, 25);
+        A0Z = A0023;
+        EnumC104665jpg A0024 = A00("ENTERED_FOCUSED_WORKING_RANGE", 22, 31);
+        EnumC104665jpg A0025 = A00("TIMEOUT_EXCEEDED", 23, 32);
+        EnumC104665jpg A0026 = A00("APP_QUIT", 24, 33);
+        A06 = A0026;
+        EnumC104665jpg A0027 = A00("CTA_BUTTON_CLICKED", 25, 34);
+        A0F = A0027;
+        EnumC104665jpg A0028 = A00("FLOATING_CTA_ON_PROFILE_CLICKED", 26, 35);
+        A0O = A0028;
+        EnumC104665jpg A0029 = A00("FLOATING_CTA_ON_COMMENTS_CLICKED", 27, 36);
+        A0M = A0029;
+        EnumC104665jpg A0030 = A00("FLOATING_CTA_ON_PERMALINK_CLICKED", 28, 37);
+        A0N = A0030;
+        EnumC104665jpg A0031 = A00("VIDEO_CLICKED", 29, 38);
+        A12 = A0031;
+        EnumC104665jpg A0032 = A00("HEADER_CLICKED", 30, 39);
+        A0Q = A0032;
+        EnumC104665jpg A0033 = A00("STORY_TEXT_CLICKED", 31, 40);
+        A0u = A0033;
+        EnumC104665jpg A0034 = A00("TOOLTIP_CTA_CLICKED", 32, 41);
+        A10 = A0034;
+        EnumC104665jpg A0035 = A00("ATTACHMENT_CLICKED", 33, 42);
+        A07 = A0035;
+        EnumC104665jpg A0036 = A00("CTA_ON_PERMALINK_CLICKED", 34, 43);
+        A0H = A0036;
+        EnumC104665jpg A0037 = A00("CAROUSEL_TILE_CLICKED", 35, 44);
+        A0A = A0037;
+        EnumC104665jpg A0038 = A00("INSTANT_EXPERIENCE_LINK_CLICKED", 36, 45);
+        A0c = A0038;
+        EnumC104665jpg A0039 = A00("HASHTAG_CLICKED", 37, 46);
+        A0P = A0039;
+        EnumC104665jpg A0040 = A00("TEXT_BODY_LINK_CLICKED", 38, 47);
+        A0w = A0040;
+        EnumC104665jpg A0041 = A00("UFI_CLICKED", 39, 49);
+        A11 = A0041;
+        EnumC104665jpg A0042 = A00("HEADLINE_CLICKED", 40, 50);
+        A0R = A0042;
+        EnumC104665jpg A0043 = A00("SUBTITLE_CLICKED", 41, 51);
+        A0v = A0043;
+        EnumC104665jpg A0044 = A00("DESCRIPTION_CLICKED", 42, 52);
+        A0I = A0044;
+        EnumC104665jpg A0045 = A00("INLINE_COMMENT_CLICKED", 43, 53);
+        A0b = A0045;
+        EnumC104665jpg A0046 = A00("ATTACHMENT_FOOTER_CLICKED", 44, 54);
+        A08 = A0046;
+        EnumC104665jpg A0047 = A00("ALBUM_CLICKED", 45, 55);
+        A04 = A0047;
+        EnumC104665jpg A0048 = A00("AD_EXTENSIONS_CARD_CLICKED", 46, 56);
+        A03 = A0048;
+        EnumC104665jpg A0049 = A00("SNOWFLAKE_PHOTO_CLICKED", 47, 57);
+        A0q = A0049;
+        EnumC104665jpg A0050 = A00("CAROUSEL_CARD_STORY_CLICKED", 48, 58);
+        A09 = A0050;
+        EnumC104665jpg A0051 = A00("COMMENT_LINK_CLICKED", 49, 59);
+        A0D = A0051;
+        EnumC104665jpg A0052 = A00("COLLECTION_PRODUCT_TILE_CLICKED", 50, 60);
+        A0B = A0052;
+        EnumC104665jpg A0053 = A00("THUMBNAIL_LINK_CLICKED", 51, 61);
+        A0y = A0053;
+        EnumC104665jpg A0054 = A00("SNOWFLAKE_STORY_CLICKED", 52, 62);
+        A0r = A0054;
+        EnumC104665jpg A0055 = A00("CTA_MARGIN_AREA_CLICKED", 53, 63);
+        A0G = A0055;
+        EnumC104665jpg A0056 = A00("STORY_CLICKED", 54, 64);
+        A0t = A0056;
+        EnumC104665jpg A0057 = A00("SPONSORED_STORY_CLICKED", 55, 65);
+        A0s = A0057;
+        EnumC104665jpg A0058 = A00("LIKE_CLICKED", 56, 75);
+        A0f = A0058;
+        EnumC104665jpg A0059 = A00("TITLE_CLICKED", 57, 76);
+        A0z = A0059;
+        EnumC104665jpg A0060 = A00("PHOTO_CLICKED", 58, 77);
+        A0k = A0060;
+        EnumC104665jpg A0061 = A00("FEEDBACK_SECTION_CLICKED", 59, 78);
+        A0L = A0061;
+        EnumC104665jpg A0062 = A00("PERMALINK_CLICKED", 60, 79);
+        A0j = A0062;
+        EnumC104665jpg A0063 = A00("VIDEO_IN_PLAY_CTA_BUTTON_CLICKED", 61, 80);
+        A14 = A0063;
+        EnumC104665jpg A0064 = A00("VIDEO_ENDSCREEN_CTA_CLICKED", 62, 81);
+        A13 = A0064;
+        EnumC104665jpg A0065 = A00("COMMERCE_BUY_SELL_GROUPS_STORY_ATTACHMENT", 63, 83);
+        A0E = A0065;
+        EnumC104665jpg A0066 = A00("LEAD_GEN_OFFSITE_CLICK", 64, 84);
+        A0e = A0066;
+        EnumC104665jpg A0067 = A00("COLLECTION_TILE", 65, 85);
+        A0C = A0067;
+        EnumC104665jpg A0068 = A00("LINK", 66, 86);
+        A0g = A0068;
+        EnumC104665jpg A0069 = A00("WATCH_AND_SHOP_BAU", 67, 87);
+        A16 = A0069;
+        EnumC104665jpg A0070 = A00("WATCH_AND_NAVIGATION", 68, 88);
+        A15 = A0070;
+        EnumC104665jpg A0071 = A00("DYNAMIC_LANDING_PAGE_PE", 69, 89);
+        A0K = A0071;
+        EnumC104665jpg A0072 = A00("DYNAMIC_LANDING_PAGE", 70, 90);
+        A0J = A0072;
+        EnumC104665jpg[] enumC104665jpgArr = new EnumC104665jpg[71];
+        System.arraycopy(new EnumC104665jpg[]{A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023, A0024, A0025, A0026, A0027, A0028}, 0, enumC104665jpgArr, 0, 27);
+        System.arraycopy(new EnumC104665jpg[]{A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050, A0051, A0052, A0053, A0054, A0055}, 0, enumC104665jpgArr, 27, 27);
+        System.arraycopy(new EnumC104665jpg[]{A0056, A0057, A0058, A0059, A0060, A0061, A0062, A0063, A0064, A0065, A0066, A0067, A0068, A0069, A0070, A0071, A0072}, 0, enumC104665jpgArr, 54, 17);
+        A01 = enumC104665jpgArr;
+        A00 = C3BA.A00(enumC104665jpgArr);
+    }
+
+    public EnumC104665jpg(String str, int i, int i2) {
+        this.value = i2;
+    }
+
+    public static EnumC104665jpg A00(String str, int i, int i2) {
+        return new EnumC104665jpg(str, i, i2);
+    }
+
+    public static EnumC104665jpg valueOf(String str) {
+        return (EnumC104665jpg) Enum.valueOf(EnumC104665jpg.class, str);
+    }
+
+    public static EnumC104665jpg[] values() {
+        return (EnumC104665jpg[]) A01.clone();
+    }
+}

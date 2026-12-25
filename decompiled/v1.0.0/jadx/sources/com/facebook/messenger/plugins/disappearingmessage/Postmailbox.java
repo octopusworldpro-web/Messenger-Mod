@@ -1,0 +1,25 @@
+package com.facebook.messenger.plugins.disappearingmessage;
+
+import com.facebook.messenger.mcp.sessionedcontext.MessengerSessionedMCPContext;
+import com.facebook.msys.mci.AccountSession;
+
+/* loaded from: classes8.dex */
+public abstract class Postmailbox {
+    public MessengerSessionedMCPContext mAppContext;
+    public AccountSession mPluginContext;
+
+    public Postmailbox(AccountSession accountSession, MessengerSessionedMCPContext messengerSessionedMCPContext) {
+        this.mPluginContext = accountSession;
+        this.mAppContext = messengerSessionedMCPContext;
+    }
+
+    private boolean TamDisappearingMessageExperimentConfigProviderPostmailboxImpl_TamIsDisappearingMessageOccamSupportEnabledJNI(boolean z, boolean z2) {
+        return TamDisappearingMessageExperimentConfigProviderPostmailboxImpl_TamIsDisappearingMessageOccamSupportEnabled(z, z2);
+    }
+
+    public void DisappearingMessageExperimentPluginExtensionsDestroy() {
+        this.mPluginContext = null;
+    }
+
+    public abstract boolean TamDisappearingMessageExperimentConfigProviderPostmailboxImpl_TamIsDisappearingMessageOccamSupportEnabled(boolean z, boolean z2);
+}

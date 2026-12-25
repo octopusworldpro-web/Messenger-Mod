@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.messaging.composer.edittext.ComposerEditText android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00be" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190039" android:textColorHint="@color.2/APKTOOL_DUMMYVAL_0x7f190031" android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10be" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0015" android:hint="@null" android:maxLines="1" android:layout_weight="1.0" android:inputType="text" android:imeOptions="actionDone|flagNoEnterAction" style="?APKTOOL_DUMMYVAL_0x7f040997" />
+    <com.facebook.messaging.composer.ComposerActionButton android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b048a" android:visibility="gone" android:src="@drawable.4/msgr_ic_clear" android:contentDescription="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f210598" />
+</merge>

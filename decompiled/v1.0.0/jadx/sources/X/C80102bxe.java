@@ -1,0 +1,18 @@
+package X;
+
+import kotlin.jvm.functions.Function1;
+
+/* renamed from: X.bxe, reason: case insensitive filesystem */
+/* loaded from: classes14.dex */
+public final /* synthetic */ class C80102bxe extends C92372fb2 implements Function1 {
+    public static final C80102bxe A00 = new C80102bxe();
+
+    public C80102bxe() {
+        super(1, C72441Z4l.class, "<init>", "<init>(Lcom/facebook/graphql/modelutil/GraphQLData;)V", 0);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        return new C72441Z4l(AbstractC23093Bab.A0I(obj));
+    }
+}

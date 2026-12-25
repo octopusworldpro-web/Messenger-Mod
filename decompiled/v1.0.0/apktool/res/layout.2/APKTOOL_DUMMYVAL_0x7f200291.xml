@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.text.BetterTextView android:textColor="?APKTOOL_DUMMYVAL_0x7f0404a2" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09b7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:paddingVertical="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

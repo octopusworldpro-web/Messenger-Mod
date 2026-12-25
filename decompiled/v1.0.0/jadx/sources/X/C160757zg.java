@@ -1,0 +1,61 @@
+package X;
+
+/* renamed from: X.7zg, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes4.dex */
+public final class C160757zg {
+    public int A0L;
+    public long A0S;
+    public long A0T;
+    public boolean A0U;
+    public boolean A0X;
+    public boolean A0Y;
+    public boolean A0d;
+    public boolean A0f;
+    public boolean A0h;
+    public boolean A0m;
+    public boolean A0n;
+    public boolean A0p;
+    public int A0M = 640;
+    public int A0N = 480;
+    public int A0K = 720;
+    public int A0J = 50000;
+    public int A0P = -1;
+    public int A0Q = -1;
+    public float A04 = 3.0f;
+    public float A06 = 0.5f;
+    public float A09 = 0.5f;
+    public int A0B = 3000;
+    public int A0O = 0;
+    public float A05 = 1.0f;
+    public float A07 = 1.2f;
+    public float A08 = 1.2f;
+    public boolean A0e = false;
+    public boolean A0b = false;
+    public boolean A0c = false;
+    public boolean A0a = false;
+    public boolean A0q = false;
+    public boolean A0V = false;
+    public boolean A0o = false;
+    public boolean A0s = false;
+    public boolean A0r = false;
+    public int A0D = 720;
+    public int A0E = 1000;
+    public int A0C = 3000;
+    public int A0H = -1;
+    public int A0I = -1;
+    public float A02 = 0.3f;
+    public float A00 = 2.0f;
+    public float A01 = 3.0f;
+    public float A03 = 0.5f;
+    public boolean A0l = false;
+    public int A0F = 396;
+    public int A0G = 504;
+    public int A0A = 0;
+    public boolean A0k = false;
+    public boolean A0j = false;
+    public boolean A0i = false;
+    public boolean A0W = true;
+    public long A0R = 0;
+    public boolean A0Z = false;
+    public boolean A0g = false;
+}

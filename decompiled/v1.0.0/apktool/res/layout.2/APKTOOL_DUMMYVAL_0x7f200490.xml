@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e1f" android:layout_width="fill_parent" android:layout_height="65.0dip" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" />
+</merge>

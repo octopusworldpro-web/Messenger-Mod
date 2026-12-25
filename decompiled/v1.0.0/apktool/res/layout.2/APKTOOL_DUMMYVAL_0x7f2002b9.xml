@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0549" android:layout_width="fill_parent" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f040110="?APKTOOL_DUMMYVAL_0x7f0403a1" app:APKTOOL_DUMMYVAL_0x7f040111="10.0dip" app:APKTOOL_DUMMYVAL_0x7f040112="0.0dip" app:APKTOOL_DUMMYVAL_0x7f040248="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b054e" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0073" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0073" android:scaleType="fitXY" />
+            <com.facebook.resources.ui.FbTextView android:textStyle="bold" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b054f" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:textAllCaps="true" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</merge>

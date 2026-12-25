@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">කරුණාකර අවම වශයෙන් අනුලකුණු %1$dක් ටයිප් කරන්න.</item>
+        <item quantity="one">Please type at least %1$d character.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">සංවාද %1$d ක්</item>
+        <item quantity="one">%1$d වන සංවාදය</item>
+    </plurals>
+</resources>

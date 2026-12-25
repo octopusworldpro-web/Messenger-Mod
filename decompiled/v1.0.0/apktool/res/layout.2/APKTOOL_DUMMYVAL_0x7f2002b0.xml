@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.fbui.widget.layout.ImageBlockLayout android:gravity="center" android:layout_gravity="center" android:background="@drawable.3/generic_pressed_state_background" android:layout_width="fill_parent" android:layout_height="wrap_content" fb:APKTOOL_DUMMYVAL_0x7f040d0c="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06ce" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.4/frowncloud" android:scaleType="center" fb:APKTOOL_DUMMYVAL_0x7f040813="true" />
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2002b1" />
+</com.facebook.fbui.widget.layout.ImageBlockLayout>

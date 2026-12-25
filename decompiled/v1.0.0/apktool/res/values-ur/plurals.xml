@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">براہ کرم کم از کم %1$d کیریکٹرز ٹائپ کریں۔</item>
+        <item quantity="one">Please type at least %1$d character.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">%1$d گفتگوئیں</item>
+        <item quantity="one">%1$d گفتگو</item>
+    </plurals>
+</resources>

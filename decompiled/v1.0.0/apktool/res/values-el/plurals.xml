@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">Πληκτρολογήστε τουλάχιστον %1$d χαρακτήρες.</item>
+        <item quantity="one">Πληκτρολογήστε τουλάχιστον %1$d χαρακτήρα.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">%1$d συζητήσεις</item>
+        <item quantity="one">%1$d συζήτηση</item>
+    </plurals>
+</resources>

@@ -1,0 +1,118 @@
+package X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.Ns9, reason: case insensitive filesystem */
+/* loaded from: classes10.dex */
+public final class EnumC47752Ns9 {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ EnumC47752Ns9[] A01;
+    public static final EnumC47752Ns9 A02;
+    public static final EnumC47752Ns9 A03;
+    public static final EnumC47752Ns9 A04;
+    public static final EnumC47752Ns9 A05;
+    public final String serverValue;
+
+    static {
+        EnumC47752Ns9 A002 = A00("UNSET_OR_UNRECOGNIZED_ENUM_VALUE", 0);
+        A05 = A002;
+        EnumC47752Ns9 A003 = A00("ABRA_LOGGED_OUT", 1);
+        EnumC47752Ns9 A004 = A00("AI_TEXT_STYLE_FAIL", 2);
+        EnumC47752Ns9 A005 = A00("ANIMATE_FOR_AUTHENTIC_IMAGES_NOT_SUPPORTED", 3);
+        EnumC47752Ns9 A006 = A00("ANIMATE_GATED", 4);
+        EnumC47752Ns9 A007 = A00("ANIMATE_NOT_SUPPORTED_ON_VOICE", 5);
+        EnumC47752Ns9 A008 = A00("COMPOSER_V2V_NOT_SUPPORTED", 6);
+        EnumC47752Ns9 A009 = A00("COMPOSER_V2V_RESTYLE_NOT_SUPPORTED", 7);
+        EnumC47752Ns9 A0010 = A00("CONSENT_REQUIRED", 8);
+        EnumC47752Ns9 A0011 = A00("CONTEXTUAL_REF_IMAGE_FAIL", 9);
+        EnumC47752Ns9 A0012 = A00("CRITICAL_INTEGRITY_REFUSAL", 10);
+        EnumC47752Ns9 A0013 = A00("CSAM_REFUSAL", 11);
+        EnumC47752Ns9 A0014 = A00("DROP_IN_MISSING_PARAMS", 12);
+        EnumC47752Ns9 A0015 = A00("DROP_IN_NO_REFERENCE_IMAGE", 13);
+        EnumC47752Ns9 A0016 = A00("DROP_IN_NO_SOURCE_IMAGE", 14);
+        EnumC47752Ns9 A0017 = A00("EDIT_ANIMATED_IMAGE_NOT_SUPPORTED", 15);
+        EnumC47752Ns9 A0018 = A00("EDIT_INTENT_FAILURE", 16);
+        EnumC47752Ns9 A0019 = A00("EMPTY_PROMPT", 17);
+        EnumC47752Ns9 A0020 = A00("EMPTY_RESULTS", 18);
+        EnumC47752Ns9 A0021 = A00("ENGLISH_FILTER_BLOCKED", 19);
+        EnumC47752Ns9 A0022 = A00("EU_GATED", 20);
+        EnumC47752Ns9 A0023 = A00("FEATURE_GATED", 21);
+        EnumC47752Ns9 A0024 = A00("I2V_FOR_AUTHENTIC_IMAGES_NOT_SUPPORTED", 22);
+        EnumC47752Ns9 A0025 = A00("INFO", 23);
+        EnumC47752Ns9 A0026 = A00("INPUT_INTEGRITY_REFUSAL", 24);
+        EnumC47752Ns9 A0027 = A00("INTEGRITY_VIDEOGUARD_REFUSAL", 25);
+        EnumC47752Ns9 A0028 = A00("INVALID_INTENT", 26);
+        EnumC47752Ns9 A0029 = A00("LIPSYNC_FAIL", 27);
+        EnumC47752Ns9 A0030 = A00("MEMU_ANIMATE_DISABLE", 28);
+        EnumC47752Ns9 A0031 = A00("MEMU_EDIT_DISABLE", 29);
+        EnumC47752Ns9 A0032 = A00("MEMU_EDIT_DISALLOW_NON_VIEWER_OWNED_IMAGE", 30);
+        EnumC47752Ns9 A0033 = A00("MEMU_EMPTY_PROFILE_IMAGE_HANDLE", 31);
+        EnumC47752Ns9 A0034 = A00("MEMU_NO_MULTIPLAYER_PROFILE", 32);
+        EnumC47752Ns9 A0035 = A00("MEMU_NO_PROFILE", 33);
+        A02 = A0035;
+        EnumC47752Ns9 A0036 = A00("MEMU_PROFILE_FAIL", 34);
+        EnumC47752Ns9 A0037 = A00("MEMU_REIMAGINE_DISABLED", 35);
+        EnumC47752Ns9 A0038 = A00("MOVIEGEN_FAIL", 36);
+        EnumC47752Ns9 A0039 = A00("MOVIEGEN_NO_CREDITS", 37);
+        EnumC47752Ns9 A0040 = A00("NOT_FLASH_TYPEAHEAD_CASE", 38);
+        EnumC47752Ns9 A0041 = A00("NO_IMAGE_HANDLE", 39);
+        EnumC47752Ns9 A0042 = A00("NO_PERMISSION_ON_SOURCE_MEDIA_WITH_LIKENESS", 40);
+        EnumC47752Ns9 A0043 = A00("NO_VIDEO_HANDLE", 41);
+        EnumC47752Ns9 A0044 = A00("NO_WATERMARKED_MEDIA", 42);
+        EnumC47752Ns9 A0045 = A00("OUTPUT_INTEGRITY_REFUSAL", 43);
+        EnumC47752Ns9 A0046 = A00("OUT_OF_QUOTA", 44);
+        A03 = A0046;
+        EnumC47752Ns9 A0047 = A00("PIG_GATED", 45);
+        EnumC47752Ns9 A0048 = A00("PUBLIC_FIGURE_REF_IMAGE_FAIL", 46);
+        EnumC47752Ns9 A0049 = A00("RATE_LIMIT_REFUSAL", 47);
+        A04 = A0049;
+        EnumC47752Ns9 A0050 = A00("REDTEAMING_GATED", 48);
+        EnumC47752Ns9 A0051 = A00("REELS_INTERMEDIATE_IMAGES_REFUSAL", 49);
+        EnumC47752Ns9 A0052 = A00("SOURCE_IMAGE_NOT_OWNED_BY_VIEWER", 50);
+        EnumC47752Ns9 A0053 = A00("SURFACE_BLOCKED", 51);
+        EnumC47752Ns9 A0054 = A00("THEMATIC_EDIT_GATED", 52);
+        EnumC47752Ns9 A0055 = A00("TOO_MANY_RESULTS", 53);
+        EnumC47752Ns9 A0056 = A00("TRY_AGAIN_NOT_SUPPORTED_FOR_NON_LATEST_TURN_IMAGE", 54);
+        EnumC47752Ns9 A0057 = A00("UNEXPECTED_NUM_RESULTS", 55);
+        EnumC47752Ns9 A0058 = A00("UNKNOWN", 56);
+        EnumC47752Ns9 A0059 = A00("UNSUPPORTED_I18N", 57);
+        EnumC47752Ns9 A0060 = A00("UNSUPPORTED_MODEL", 58);
+        EnumC47752Ns9 A0061 = A00("USER_BLOCKED", 59);
+        EnumC47752Ns9 A0062 = A00("USER_UPLOAD_EDIT_DISABLED_FNF", 60);
+        EnumC47752Ns9 A0063 = A00("USER_UPLOAD_EDIT_DISABLED_NON_FNF", 61);
+        EnumC47752Ns9 A0064 = A00("USER_UPLOAD_EDIT_DISALLOW_NON_VIEWER_OWNED_IMAGE", 62);
+        EnumC47752Ns9 A0065 = A00("USER_UPLOAD_IMAGINE_WITHOUT_PROMPT", 63);
+        EnumC47752Ns9 A0066 = A00("USER_UPLOAD_PROMPT_BUT_WITHOUT_UPLOAD", 64);
+        EnumC47752Ns9 A0067 = A00("USER_UPLOAD_SWAP_DISALLOW_FACE_IMAGE", 65);
+        EnumC47752Ns9 A0068 = A00("VERTEX_SAFETY_REFUSAL", 66);
+        EnumC47752Ns9[] enumC47752Ns9Arr = new EnumC47752Ns9[67];
+        System.arraycopy(new EnumC47752Ns9[]{A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023, A0024, A0025, A0026, A0027, A0028}, 0, enumC47752Ns9Arr, 0, 27);
+        System.arraycopy(new EnumC47752Ns9[]{A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050, A0051, A0052, A0053, A0054, A0055}, 0, enumC47752Ns9Arr, 27, 27);
+        System.arraycopy(new EnumC47752Ns9[]{A0056, A0057, A0058, A0059, A0060, A0061, A0062, A0063, A0064, A0065, A0066, A0067, A0068}, 0, enumC47752Ns9Arr, 54, 13);
+        A01 = enumC47752Ns9Arr;
+        A00 = C3BA.A00(enumC47752Ns9Arr);
+    }
+
+    public EnumC47752Ns9(String str, int i, String str2) {
+        this.serverValue = str2;
+    }
+
+    public static EnumC47752Ns9 A00(String str, int i) {
+        return new EnumC47752Ns9(str, i, str);
+    }
+
+    public static EnumC47752Ns9 valueOf(String str) {
+        return (EnumC47752Ns9) Enum.valueOf(EnumC47752Ns9.class, str);
+    }
+
+    public static EnumC47752Ns9[] values() {
+        return (EnumC47752Ns9[]) A01.clone();
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return this.serverValue;
+    }
+}

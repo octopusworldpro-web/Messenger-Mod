@@ -1,0 +1,256 @@
+package X;
+
+import com.facebookpay.offsite.models.message.PaymentDetailChangeTypes$Companion;
+import com.oculus.settings.SettingsSyncData;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.Bql, reason: case insensitive filesystem */
+/* loaded from: classes6.dex */
+public final class EnumC23902Bql implements C0A1 {
+    public static final /* synthetic */ EnumC23902Bql[] A00;
+    public static final EnumC23902Bql A01;
+    public static final EnumC23902Bql A02;
+    public static final EnumC23902Bql A03;
+    public static final EnumC23902Bql A04;
+    public static final EnumC23902Bql A05;
+    public static final EnumC23902Bql A06;
+    public static final EnumC23902Bql A07;
+    public static final EnumC23902Bql A08;
+    public static final EnumC23902Bql A09;
+    public static final EnumC23902Bql A0A;
+    public static final EnumC23902Bql A0B;
+    public static final EnumC23902Bql A0C;
+    public static final EnumC23902Bql A0D;
+    public static final EnumC23902Bql A0E;
+    public static final EnumC23902Bql A0F;
+    public static final EnumC23902Bql A0G;
+    public static final EnumC23902Bql A0H;
+    public static final EnumC23902Bql A0I;
+    public static final EnumC23902Bql A0J;
+    public static final EnumC23902Bql A0K;
+    public static final EnumC23902Bql A0L;
+    public static final EnumC23902Bql A0M;
+    public static final EnumC23902Bql A0N;
+    public static final EnumC23902Bql A0O;
+    public static final EnumC23902Bql A0P;
+    public static final EnumC23902Bql A0Q;
+    public static final EnumC23902Bql A0R;
+    public static final EnumC23902Bql A0S;
+    public static final EnumC23902Bql A0T;
+    public static final EnumC23902Bql A0U;
+    public static final EnumC23902Bql A0V;
+    public static final EnumC23902Bql A0W;
+    public static final EnumC23902Bql A0X;
+    public static final EnumC23902Bql A0Y;
+    public static final EnumC23902Bql A0Z;
+    public static final EnumC23902Bql A0a;
+    public final long mValue;
+
+    static {
+        EnumC23902Bql A002 = A00("CYMK_ADD", 0, -1L);
+        EnumC23902Bql A003 = A00("CYMK_VIEW_PROFILE", 1, 0L);
+        EnumC23902Bql A004 = A00("CYMK_WAVE", 2, 1L);
+        EnumC23902Bql A005 = A00("INBOXLEFT", 3, 2L);
+        EnumC23902Bql A006 = A00("INBOXLEFT_CALL", 4, 3L);
+        EnumC23902Bql A007 = A00("INBOXLEFT_CAMERA", 5, 4L);
+        EnumC23902Bql A008 = A00("INBOXLEFT_RTC", 6, 5L);
+        EnumC23902Bql A009 = A00("INBOXRIGHT", 7, 6L);
+        EnumC23902Bql A0010 = A00("INBOXRIGHT_DELETE", 8, 7L);
+        EnumC23902Bql A0011 = A00("INBOXRIGHT_MORE", 9, 8L);
+        EnumC23902Bql A0012 = A00("INBOXRIGHT_MUTE", 10, 9L);
+        EnumC23902Bql A0013 = A00("INBOXRIGHT_UNMUTE", 11, 10L);
+        EnumC23902Bql A0014 = A00("INSTANT_GAME_PLAY_GAME", 12, 11L);
+        EnumC23902Bql A0015 = A00("MESSAGE_REQUEST_ACCEPT", 13, 12L);
+        EnumC23902Bql A0016 = A00("MESSAGE_REQUEST_DECLINE", 14, 13L);
+        EnumC23902Bql A0017 = A00("MESSENGER_ADS_CTA", 15, 14L);
+        EnumC23902Bql A0018 = A00("RTC_CANONICAL_CALL_AGAIN", 16, 15L);
+        EnumC23902Bql A0019 = A00("RTC_CANONICAL_CALL_BACK", 17, 16L);
+        EnumC23902Bql A0020 = A00("RTC_GROUP_CALL_JOIN_CALL", 18, 17L);
+        EnumC23902Bql A0021 = A00("RTC_GROUP_JOIN_VIDEO_CHAT", 19, 18L);
+        EnumC23902Bql A0022 = A00("RTC_SCHEDULED_CALL", 20, 19L);
+        EnumC23902Bql A0023 = A00("SEE_ALL", 21, 20L);
+        EnumC23902Bql A0024 = A00("REACTION", 22, 21L);
+        EnumC23902Bql A0025 = A00("REACTION_PLUS", 23, 22L);
+        A0F = A0025;
+        EnumC23902Bql A0026 = A00("MENTION", 24, 23L);
+        A09 = A0026;
+        EnumC23902Bql A0027 = A00("REPLY_MESSAGE", 25, 24L);
+        A0G = A0027;
+        EnumC23902Bql A0028 = A00("REPLY_BUTTON", 26, 25L);
+        EnumC23902Bql A0029 = A00(PaymentDetailChangeTypes$Companion.PHONE_NUMBER, 27, 26L);
+        A0D = A0029;
+        EnumC23902Bql A0030 = A00("ATTACHMENT_VIDEO", 28, 27L);
+        A04 = A0030;
+        EnumC23902Bql A0031 = A00("ATTACHMENT_IMAGE", 29, 28L);
+        A03 = A0031;
+        EnumC23902Bql A0032 = A00("ATTACHMENT_GIF", 30, 29L);
+        A02 = A0032;
+        EnumC23902Bql A0033 = A00("VOICE_CLIP", 31, 30L);
+        EnumC23902Bql A0034 = A00("TOMBSTONE_VIEW", 32, 31L);
+        A0I = A0034;
+        EnumC23902Bql A0035 = A00("MESSAGE_BUBBLE", 33, 32L);
+        A0B = A0035;
+        EnumC23902Bql A0036 = A00("ATTACHMENT_AUDIO", 34, 33L);
+        A01 = A0036;
+        EnumC23902Bql A0037 = A00("ATTACHMENT_KEYFRAME", 35, 34L);
+        EnumC23902Bql A0038 = A00("XMA_WEB_URL", 36, 35L);
+        A0Z = A0038;
+        EnumC23902Bql A0039 = A00("XMA_RTC_MISSED_VIDEO", 37, 36L);
+        A0V = A0039;
+        EnumC23902Bql A0040 = A00("XMA_RTC_MISSED_AUDIO", 38, 37L);
+        A0U = A0040;
+        EnumC23902Bql A0041 = A00("XMA_LIVE_LOCATION", 39, 38L);
+        A0P = A0041;
+        EnumC23902Bql A0042 = A00("XMA_LOCATION_SHARING", 40, 39L);
+        A0Q = A0042;
+        EnumC23902Bql A0043 = A00("FORWARD_ICON", 41, 40L);
+        A07 = A0043;
+        EnumC23902Bql A0044 = A00("XMA_OPEN_NATIVE", 42, 41L);
+        EnumC23902Bql A0045 = A00("STICKER", 43, 42L);
+        A0H = A0045;
+        EnumC23902Bql A0046 = A00("ADDRESS", 44, 43L);
+        EnumC23902Bql A0047 = A00("FORWARD_BUTTON", 45, 44L);
+        EnumC23902Bql A0048 = A00("REMOVE_BUTTON", 46, 45L);
+        EnumC23902Bql A0049 = A00("REMOVE_FOR_YOUSELF", 47, 46L);
+        EnumC23902Bql A0050 = A00("REMOVE_FOR_EVERYONE", 48, 47L);
+        EnumC23902Bql A0051 = A00("MORE_BUTTON", 49, 48L);
+        EnumC23902Bql A0052 = A00("COPY_BUTTON", 50, 49L);
+        EnumC23902Bql A0053 = A00("CALL_PHONE_NUMBER", 51, 50L);
+        A05 = A0053;
+        EnumC23902Bql A0054 = A00("COPY_PHONE_NUMBER", 52, 51L);
+        A06 = A0054;
+        EnumC23902Bql A0055 = A00("MESSAGE_PROFILE_ICON", 53, 52L);
+        EnumC23902Bql A0056 = A00("VIEW_FACEBOOK_PROFILE", 54, 53L);
+        EnumC23902Bql A0057 = A00("VIEW_IG_PROFILE", 55, 54L);
+        EnumC23902Bql A0058 = A00("GOT_TO_CHAT", 56, 55L);
+        EnumC23902Bql A0059 = A00("XMA_RTC_VIDEO_ENDED", 57, 56L);
+        EnumC23902Bql A0060 = A00("XMA_RTX_AUDIO_ENDED", 58, 57L);
+        EnumC23902Bql A0061 = A00("SAVE_BUTTON", 59, 58L);
+        EnumC23902Bql A0062 = A00("CONFIRM_REMOVE", 60, 59L);
+        EnumC23902Bql A0063 = A00("CANCEL_REMOVE", 61, 60L);
+        EnumC23902Bql A0064 = A00("XMA_SHOPS_PDP", 62, 61L);
+        EnumC23902Bql A0065 = A00("INBOXRIGHT_ARCHIVE", 63, 62L);
+        EnumC23902Bql A0066 = A00("REACTION_ICON", 64, 63L);
+        EnumC23902Bql A0067 = A00("XMA_CONTACT_SHARE", 65, 64L);
+        EnumC23902Bql A0068 = A00("XMA_CUSTOMER_INFORMATION_TEMPLATE", 66, 65L);
+        EnumC23902Bql A0069 = A00("XMA_RTC_MISSED_GROUP_VIDEO", 67, 66L);
+        EnumC23902Bql A0070 = A00("XMA_RTC_MISSED_GROUP_AUDIO", 68, 67L);
+        EnumC23902Bql A0071 = A00("XMA_RTC_NEW_AUDIO_DEFAULT", 69, 68L);
+        A0W = A0071;
+        EnumC23902Bql A0072 = A00("XMA_APPOINTMENT_REQUESTED", 70, 69L);
+        EnumC23902Bql A0073 = A00("XMA_APPOINTMENT_CONFIRMED", 71, 70L);
+        EnumC23902Bql A0074 = A00("MESSENGER_THREAD", 72, 71L);
+        EnumC23902Bql A0075 = A00("INBOXRIGHT_FAVORITE", 73, 72L);
+        EnumC23902Bql A0076 = A00("INBOXRIGHT_UNFAVORITE", 74, 73L);
+        EnumC23902Bql A0077 = A00("INBOXRIGHT_UNBUMP", 75, 74L);
+        EnumC23902Bql A0078 = A00("LONGPRESSINBOX_UNBUMP", 76, 75L);
+        EnumC23902Bql A0079 = A00("LONGPRESSINBOX_MUTE", 77, 76L);
+        EnumC23902Bql A0080 = A00("LONGPRESSINBOX_FAVORITE", 78, 77L);
+        EnumC23902Bql A0081 = A00("LONGPRESSINBOX_UNFAVORITE", 79, 78L);
+        EnumC23902Bql A0082 = A00("DISMISS_MAX_FAVORITE", 80, 79L);
+        EnumC23902Bql A0083 = A00("XMA_POLL_PREVIEW", 81, 80L);
+        EnumC23902Bql A0084 = A00("XMA_FB_VIDEO_MEDIA_VIEWER", 82, 81L);
+        EnumC23902Bql A0085 = A00("XMA_MONTAGE_SHARE", 83, 82L);
+        EnumC23902Bql A0086 = A00("XMA_YOUTUBE_PREVIEW", 84, 83L);
+        A0a = A0086;
+        EnumC23902Bql A0087 = A00("XMA_AUDIO_PLAYER", 85, 84L);
+        A0L = A0087;
+        EnumC23902Bql A0088 = A00("NOTE_FRIEND", 86, 85L);
+        EnumC23902Bql A0089 = A00("NOTE_SELF", 87, 86L);
+        EnumC23902Bql A0090 = A00("TRAY_NOTE_TOP_TAP", 88, 87L);
+        EnumC23902Bql A0091 = A00("TRAY_NOTE_BOTTOM_TAP", 89, 88L);
+        EnumC23902Bql A0092 = A00("REACTION_QUICK_ADD", 90, 89L);
+        EnumC23902Bql A0093 = A00("REACTION_INSTANT_ADD", 91, 90L);
+        EnumC23902Bql A0094 = A00("REACTION_INSTANT_REMOVE", 92, 91L);
+        EnumC23902Bql A0095 = A00("ACTIVE_NOW_BACK_BUTTON", 93, 92L);
+        EnumC23902Bql A0096 = A00("WHATSAPP_MESSAGE_PHONE_NUMBER", 94, 93L);
+        A0J = A0096;
+        EnumC23902Bql A0097 = A00("WHATSAPP_CALL_PHONE_NUMBER", 95, 94L);
+        EnumC23902Bql A0098 = A00("PHONE_NUMBER_CONTEXT_MENU", 96, 95L);
+        A0E = A0098;
+        EnumC23902Bql A0099 = A00("XMA_THREADS_UPSELL_NUX", 97, 96L);
+        A0Y = A0099;
+        EnumC23902Bql A00100 = A00("XMA_THREADS_SHARE", 98, 97L);
+        A0X = A00100;
+        EnumC23902Bql A00101 = A00("STORY_SELF", 99, 98L);
+        EnumC23902Bql A00102 = A00("STORY_FRIEND", 100, 99L);
+        EnumC23902Bql A00103 = A00("CREATE_STORY", 101, 100L);
+        EnumC23902Bql A00104 = A00("RESULT_CLICK", 102, 101L);
+        EnumC23902Bql A00105 = A00("GENAI_SUBSCRIPTION_XMA_ROW", 103, 102L);
+        EnumC23902Bql A00106 = A00("GENAI_SUBSCRIPTION_XMA_SEE_ALL", 104, 103L);
+        EnumC23902Bql A00107 = A00("GENAI_REMINDER_XMA_ROW", SettingsSyncData.CAPTURE_MODE_FIELD_NUMBER, 104L);
+        EnumC23902Bql A00108 = A00("GENAI_REMINDER_XMA_SEE_ALL", SettingsSyncData.QUICK_ACTIONS_FIELD_NUMBER, 105L);
+        EnumC23902Bql A00109 = A00("ADD_FRIEND", SettingsSyncData.LIVE_AI_VOICE_ONLY_FIELD_NUMBER, 106L);
+        EnumC23902Bql A00110 = A00("CANCEL_FRIEND_REQUEST", 108, 107L);
+        EnumC23902Bql A00111 = A00("CONFIRM_INCOMING_FRIEND_REQUEST", SettingsSyncData.RESOLUTION_AND_FRAMERATE_FIELD_NUMBER, 108L);
+        EnumC23902Bql A00112 = A00("MESSAGE", SettingsSyncData.ACTION_BUTTON_ASSISTANT_CUSTOM_PROMPT_FIELD_NUMBER, 109L);
+        EnumC23902Bql A00113 = A00("FOLLOW", 111, 110L);
+        EnumC23902Bql A00114 = A00("FOLLOWING", 112, 111L);
+        EnumC23902Bql A00115 = A00("JOIN", SettingsSyncData.HEARING_BOOST_NUX_COMPLETED_FIELD_NUMBER, 112L);
+        EnumC23902Bql A00116 = A00("REQUEST", 114, 113L);
+        EnumC23902Bql A00117 = A00("VISIT", SettingsSyncData.PALM_AUTH_ENABLED_FIELD_NUMBER, 114L);
+        EnumC23902Bql A00118 = A00("POKE", SettingsSyncData.IS_C50_WITH_IN_APP_META_AI_ENABLED_FIELD_NUMBER, 115L);
+        EnumC23902Bql A00119 = A00("POKED", SettingsSyncData.EMG_INSTANT_ACTION_FIELD_NUMBER, 116L);
+        EnumC23902Bql A00120 = A00("META_AI_CITATION", SettingsSyncData.CAPTURE_AUTO_REVIEW_FIELD_NUMBER, 117L);
+        A0C = A00120;
+        EnumC23902Bql A00121 = A00("XMA_RTC_ONGOING_AUDIO", SettingsSyncData.MUTE_ANNOUNCEMENTS_MODE_FIELD_NUMBER, 118L);
+        EnumC23902Bql A00122 = A00("LONGPRESSINBOX", 120, 119L);
+        EnumC23902Bql A00123 = A00("WORD_EFFECTS_SPAN_CLICK", SettingsSyncData.CAPTURE_MODE_SELECTION_LONG_PRESS_FIELD_NUMBER, 120L);
+        A0K = A00123;
+        EnumC23902Bql A00124 = A00("MENTIONS_SPAN_CLICK", SettingsSyncData.AUDIO_PLAYBACK_DURING_CAPTURE_ENABLED_FIELD_NUMBER, 121L);
+        A0A = A00124;
+        EnumC23902Bql A00125 = A00("LINK_SPAN_CLICK", SettingsSyncData.ACTION_BUTTON_ASSISTANT_CUSTOM_PROMPT_LONG_PRESS_FIELD_NUMBER, 122L);
+        A08 = A00125;
+        EnumC23902Bql A00126 = A00("XMA_MENTION_RESHARE_CLICK", SettingsSyncData.HAND_TRACKING_ENABLED_FIELD_NUMBER, 123L);
+        A0R = A00126;
+        EnumC23902Bql A00127 = A00("XMA_MUSIC_STICKER_CLICK", 125, 124L);
+        A0S = A00127;
+        EnumC23902Bql A00128 = A00("XMA_HORIZON_WORLDS", SettingsSyncData.MPS_TRANSFER_UNPROCESSED_IMAGE_ASSETS_FIELD_NUMBER, 125L);
+        EnumC23902Bql A00129 = A00("LOCATION_CONTEXT_MENU", 127, 126L);
+        EnumC23902Bql A00130 = A00("XMA_RTC_ONGOING_VIDEO", 128, 127L);
+        EnumC23902Bql A00131 = A00("CALL_ON_MESSENGER_PHONE_NUMBER_CONTEXT_MENU", SettingsSyncData.QVA_ENABLED_FIELD_NUMBER, 128L);
+        EnumC23902Bql A00132 = A00("XMA_DAILY_GAME_CHALLENGE_PLAY", SettingsSyncData.SG_USER_COMMS_SETUP_STATUS_FIELD_NUMBER, 129L);
+        EnumC23902Bql A00133 = A00("XMA_DAILY_GAME_CHALLENGE_SEE_LEADERBOARD", SettingsSyncData.ASSISTANT_AI_PHONE_CALL_ENABLED_FIELD_NUMBER, 130L);
+        EnumC23902Bql A00134 = A00("XMA_DAILY_GAME_CHALLENGE_JOIN", SettingsSyncData.CONTINUOUS_AI_CAMERA_ENABLED_FIELD_NUMBER, 131L);
+        EnumC23902Bql A00135 = A00("XMA_DAILY_GAME_CHALLENGE_JOIN_AND_PLAY", SettingsSyncData.ENABLE_CALENDAR_EVENT_ALERT_FIELD_NUMBER, 132L);
+        EnumC23902Bql A00136 = A00("XMA_WATCH_PARTY_SET_UP_NEXT_GAME", SettingsSyncData.ENABLE_CALLING_WITH_META_AI_FIELD_NUMBER, 133L);
+        EnumC23902Bql A00137 = A00("XMA_GAME_PREDICTION_OPEN_PICKER", SettingsSyncData.CONTINUOUS_AI_CAMERA_FPS_FIELD_NUMBER, 134L);
+        A0M = A00137;
+        EnumC23902Bql A00138 = A00("XMA_GAME_PREDICTION_OPEN_RESULTS", SettingsSyncData.AUTOCAPTURE_MOTION_EXP_ENABLED_FIELD_NUMBER, 135L);
+        A0N = A00138;
+        EnumC23902Bql A00139 = A00("XMA_GAME_PREDICTION_VIEW_ALL", SettingsSyncData.HAND_TRACKING_POINT_AT_CUSTOM_PROMPT_FIELD_NUMBER, 136L);
+        A0O = A00139;
+        EnumC23902Bql A00140 = A00("XMA_PHONE_NUMBER", SettingsSyncData.QVA_WELLNESS_SYNC_ENABLED_FIELD_NUMBER, 137L);
+        A0T = A00140;
+        EnumC23902Bql[] enumC23902BqlArr = new EnumC23902Bql[SettingsSyncData.QR_PAYMENTS_INDIA_TOGGLE_ENABLED_FIELD_NUMBER];
+        System.arraycopy(new EnumC23902Bql[]{A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023, A0024, A0025, A0026, A0027, A0028}, 0, enumC23902BqlArr, 0, 27);
+        System.arraycopy(new EnumC23902Bql[]{A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050, A0051, A0052, A0053, A0054, A0055}, 0, enumC23902BqlArr, 27, 27);
+        System.arraycopy(new EnumC23902Bql[]{A0056, A0057, A0058, A0059, A0060, A0061, A0062, A0063, A0064, A0065, A0066, A0067, A0068, A0069, A0070, A0071, A0072, A0073, A0074, A0075, A0076, A0077, A0078, A0079, A0080, A0081, A0082}, 0, enumC23902BqlArr, 54, 27);
+        System.arraycopy(new EnumC23902Bql[]{A0083, A0084, A0085, A0086, A0087, A0088, A0089, A0090, A0091, A0092, A0093, A0094, A0095, A0096, A0097, A0098, A0099, A00100, A00101, A00102, A00103, A00104, A00105, A00106, A00107, A00108, A00109}, 0, enumC23902BqlArr, 81, 27);
+        System.arraycopy(new EnumC23902Bql[]{A00110, A00111, A00112, A00113, A00114, A00115, A00116, A00117, A00118, A00119, A00120, A00121, A00122, A00123, A00124, A00125, A00126, A00127, A00128, A00129, A00130, A00131, A00132, A00133, A00134, A00135, A00136}, 0, enumC23902BqlArr, 108, 27);
+        System.arraycopy(new EnumC23902Bql[]{A00137, A00138, A00139, A00140}, 0, enumC23902BqlArr, SettingsSyncData.CONTINUOUS_AI_CAMERA_FPS_FIELD_NUMBER, 4);
+        A00 = enumC23902BqlArr;
+    }
+
+    public EnumC23902Bql(String str, int i, long j) {
+        this.mValue = j;
+    }
+
+    public static EnumC23902Bql A00(String str, int i, long j) {
+        return new EnumC23902Bql(str, i, j);
+    }
+
+    public static EnumC23902Bql valueOf(String str) {
+        return (EnumC23902Bql) Enum.valueOf(EnumC23902Bql.class, str);
+    }
+
+    public static EnumC23902Bql[] values() {
+        return (EnumC23902Bql[]) A00.clone();
+    }
+
+    @Override // X.C0A1
+    public /* bridge */ /* synthetic */ Object getValue() {
+        return Long.valueOf(this.mValue);
+    }
+}

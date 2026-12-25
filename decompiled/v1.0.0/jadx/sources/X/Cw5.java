@@ -1,0 +1,232 @@
+package X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* loaded from: classes6.dex */
+public final class Cw5 implements Dq3 {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ Cw5[] A01;
+    public static final Cw5 A02;
+    public static final Cw5 A03;
+    public static final Cw5 A04;
+    public static final Cw5 A05;
+    public static final Cw5 A06;
+    public static final Cw5 A07;
+    public static final Cw5 A08;
+    public static final Cw5 A09;
+    public static final Cw5 A0A;
+    public static final Cw5 A0B;
+    public static final Cw5 A0C;
+    public static final Cw5 A0D;
+    public static final Cw5 A0E;
+    public static final Cw5 A0F;
+    public static final Cw5 A0G;
+    public static final Cw5 A0H;
+    public static final Cw5 A0I;
+    public static final Cw5 A0J;
+    public static final Cw5 A0K;
+    public static final Cw5 A0L;
+    public static final Cw5 A0M;
+    public static final Cw5 A0N;
+    public static final Cw5 A0O;
+    public static final Cw5 A0P;
+    public static final Cw5 A0Q;
+    public static final Cw5 A0R;
+    public static final Cw5 A0S;
+    public static final Cw5 A0T;
+    public static final Cw5 A0U;
+    public static final Cw5 A0V;
+    public static final Cw5 A0W;
+    public static final Cw5 A0X;
+    public static final Cw5 A0Y;
+    public static final Cw5 A0Z;
+    public static final Cw5 A0a;
+    public static final Cw5 A0b;
+    public static final Cw5 A0c;
+    public static final Cw5 A0d;
+    public static final Cw5 A0e;
+    public static final Cw5 A0f;
+    public static final Cw5 A0g;
+    public static final Cw5 A0h;
+    public static final Cw5 A0i;
+    public static final Cw5 A0j;
+    public static final Cw5 A0k;
+    public static final Cw5 A0l;
+    public static final Cw5 A0m;
+    public static final Cw5 A0n;
+    public static final Cw5 A0o;
+    public static final Cw5 A0p;
+    public static final Cw5 A0q;
+    public static final Cw5 A0r;
+    public static final Cw5 A0s;
+    public static final Cw5 A0t;
+    public static final Cw5 A0u;
+    public static final Cw5 A0v;
+    public static final Cw5 A0w;
+    public static final Cw5 A0x;
+    public static final Cw5 A0y;
+    public static final Cw5 A0z;
+    public static final Cw5 A10;
+
+    static {
+        Cw5 A002 = A00("MSGR_AC_FAMILY_CENTER", 0);
+        A09 = A002;
+        Cw5 A003 = A00("MESSENGER_AI_RING_INTERSTITIAL_ALPHA", 1);
+        A02 = A003;
+        Cw5 A004 = A00("MSGR_AC_BLOCK", 2);
+        A03 = A004;
+        Cw5 A005 = A00("MSGR_AC_BULK_DELETE_INTERSTITIAL", 3);
+        A04 = A005;
+        Cw5 A006 = A00("MSGR_AC_COMPLETE_ALT", 4);
+        A05 = A006;
+        Cw5 A007 = A00("MSGR_AC_COMPLETE_INTERSTITIAL", 5);
+        A06 = A007;
+        Cw5 A008 = A00("MSGR_AC_DOCUMENT_INTERSTITIAL", 6);
+        A07 = A008;
+        Cw5 A009 = A00("MSGR_AC_DOWNLOAD_INTERSTITIAL", 7);
+        A08 = A009;
+        Cw5 A0010 = A00("MSGR_AC_FRIENDS_TAB", 8);
+        A0A = A0010;
+        Cw5 A0011 = A00("MSGR_AC_HIGHLIGHTS_TAB_INTERSTITIAL", 9);
+        Cw5 A0012 = A00("MSGR_AC_HOURGLASS_LV1_INTERSTITIAL", 10);
+        A0B = A0012;
+        Cw5 A0013 = A00("MSGR_AC_HOURGLASS_LV3_INTERSTITIAL", 11);
+        A0C = A0013;
+        Cw5 A0014 = A00("MSGR_AC_LINKS_INTERSTITIAL", 12);
+        A0D = A0014;
+        Cw5 A0015 = A00("MSGR_AC_META_SUPPORT", 13);
+        Cw5 A0016 = A00("MSGR_AC_NOTIFICATION_INTERSTITIAL", 14);
+        A0E = A0016;
+        Cw5 A0017 = A00("MSGR_AC_PASSCODE_INTERSTITIAL", 15);
+        A0F = A0017;
+        Cw5 A0018 = A00("MSGR_AC_PASSCODE_V02", 16);
+        A0G = A0018;
+        Cw5 A0019 = A00("MSGR_AC_ROLL_CALL_INTERSTITIAL", 17);
+        A0H = A0019;
+        Cw5 A0020 = A00("MSGR_AC_SEARCH_BUBBLES_INTERSTITIAL", 18);
+        Cw5 A0021 = A00("MSGR_AC_SETTINGS_INTERSTITIAL", 19);
+        Cw5 A0022 = A00("MSGR_AC_SLIDER_INTERSTITIAL", 20);
+        A0I = A0022;
+        Cw5 A0023 = A00("MSGR_AC_SYNC_INTERSTITIAL", 21);
+        A0J = A0023;
+        Cw5 A0024 = A00("MSGR_AC_SYNC_JSON", 22);
+        A0K = A0024;
+        Cw5 A0025 = A00("MSGR_AD_ANNOUNCEMENT_INTERSTITIAL", 23);
+        Cw5 A0026 = A00("MSGR_BR_ADMIN_ASSIST_INTERSTITIAL", 24);
+        Cw5 A0027 = A00("MSGR_BR_E2EE_INTERSTITIAL", 25);
+        A0L = A0027;
+        Cw5 A0028 = A00("MSGR_CM_BROADCAST_CHANNEL_INTERSTITIAL", 26);
+        A0M = A0028;
+        Cw5 A0029 = A00("MSGR_CM_CHANNELS_INTERSTITIAL", 27);
+        A0N = A0029;
+        Cw5 A0030 = A00("MSGR_CM_CHAT_HOST_INTERSTITIAL", 28);
+        A0O = A0030;
+        Cw5 A0031 = A00("MSGR_COM_AI_PHONE_TRANSCRIPT", 29);
+        A0P = A0031;
+        Cw5 A0032 = A00("MSGR_COM_ANNOUNCEMENT_INTERSTITIAL", 30);
+        A0Q = A0032;
+        Cw5 A0033 = A00("MSGR_COM_BUSINESS_CALLING_INTERSTITIAL", 31);
+        Cw5 A0034 = A00("MSGR_COM_CAMCORDER", 32);
+        A0R = A0034;
+        Cw5 A0035 = A00("MSGR_COM_CHAT_HEADS_INTERSTITIAL", 33);
+        A0S = A0035;
+        Cw5 A0036 = A00("MSGR_COM_CONTACTS_INTERSTITIAL", 34);
+        A0T = A0036;
+        Cw5 A0037 = A00("MSGR_COM_DISAPPEARING_MSGS", 35);
+        Cw5 A0038 = A00("MSGR_COM_ENCRYPTED_CHAT_DOUBLE_INTERSTITIAL", 36);
+        A0U = A0038;
+        Cw5 A0039 = A00("MSGR_COM_ENCRYPTED_CHAT_INTERSTITIAL", 37);
+        A0V = A0039;
+        Cw5 A0040 = A00("MSGR_COM_HD_INTERSTITIAL", 38);
+        A0W = A0040;
+        Cw5 A0041 = A00("MSGR_COM_MESSAGE_ADD_INTERSTITIAL", 39);
+        A0X = A0041;
+        Cw5 A0042 = A00("MSGR_COM_MESSAGE_BUBBLES_INTERSTITIAL", 40);
+        Cw5 A0043 = A00("MSGR_COM_MESSAGE_DOCUMENT_INTERSTITIAL", 41);
+        A0Y = A0043;
+        Cw5 A0044 = A00("MSGR_COM_MESSAGE_EYE", 42);
+        A0Z = A0044;
+        Cw5 A0045 = A00("MSGR_COM_MESSAGE_THREAD_INTERSTITIAL", 43);
+        A0a = A0045;
+        Cw5 A0046 = A00("MSGR_COM_MSGR_AI_INTERSTITIAL", 44);
+        A0b = A0046;
+        Cw5 A0047 = A00("MSGR_COM_MSGR_AI_STICKER_INTERSTITIAL", 45);
+        A0c = A0047;
+        Cw5 A0048 = A00("MSGR_COM_NOTES_INTERSTITIAL", 46);
+        A0d = A0048;
+        Cw5 A0049 = A00("MSGR_COM_ON_DEVICE_NUDITY", 47);
+        A0e = A0049;
+        Cw5 A0050 = A00("MSGR_COM_OVERLAPPING_CHAT_INTERSTITIAL", 48);
+        A0f = A0050;
+        Cw5 A0051 = A00("MSGR_COM_PHONE", 49);
+        A0g = A0051;
+        Cw5 A0052 = A00("MSGR_COM_PHONE_BUBBLES_INTERSTITIAL", 50);
+        Cw5 A0053 = A00("MSGR_COM_PROMPTS_BG", 51);
+        A0h = A0053;
+        Cw5 A0054 = A00("MSGR_COM_SAFETY_CARD", 52);
+        A0i = A0054;
+        Cw5 A0055 = A00("MSGR_COM_SIDECHATS_INTERSTITIAL", 53);
+        A0j = A0055;
+        Cw5 A0056 = A00("MSGR_COM_THIRD_PARTY_APP_INTERSTITIAL", 54);
+        A0k = A0056;
+        Cw5 A0057 = A00("MSGR_COM_THIRD_PARTY_CHAT_INTERSTITIAL", 55);
+        Cw5 A0058 = A00("MSGR_COM_VIDEO_BUBBLE_INTERSTITIAL", 56);
+        Cw5 A0059 = A00("MSGR_COM_VIEW_ONCE_INTERSTITIAL", 57);
+        A0l = A0059;
+        Cw5 A0060 = A00("MSGR_COM_WORD_EFFECTS_INTERSTITIAL", 58);
+        A0m = A0060;
+        Cw5 A0061 = A00("MSGR_COM_WRITE_WITH_META_AI", 59);
+        A0n = A0061;
+        Cw5 A0062 = A00("MSGR_ES_ERROR_GENERAL_INTERSTITIAL", 60);
+        A0o = A0062;
+        Cw5 A0063 = A00("MSGR_ES_ERROR_LV_ONE_INTERSTITIAL", 61);
+        A0p = A0063;
+        Cw5 A0064 = A00("MSGR_ES_ERROR_MESSAGE_BUBBLE_INTERSTITIAL", 62);
+        A0q = A0064;
+        Cw5 A0065 = A00("MSGR_ES_ERROR_PHONE_NS_INTERSTITIAL", 63);
+        A0r = A0065;
+        Cw5 A0066 = A00("MSGR_ES_FORWARDING_LIMITS", 64);
+        A0s = A0066;
+        Cw5 A0067 = A00("MSGR_EXP_MESSAGE_HEART", 65);
+        A0t = A0067;
+        Cw5 A0068 = A00("MSGR_EXP_PHONE_FUN_INTERSTITIAL", 66);
+        A0u = A0068;
+        Cw5 A0069 = A00("MSGR_IMG_CAMERA_INTERSTITIAL", 67);
+        A0v = A0069;
+        Cw5 A0070 = A00("MSGR_NS_ACTIVE_STATUS", 68);
+        A0w = A0070;
+        Cw5 A0071 = A00("MSGR_NS_MOBILE_INBOX_INTERSTITIAL", 69);
+        A0x = A0071;
+        Cw5 A0072 = A00("MSGR_NS_NEW_INSTALL_EXPERIENCE", 70);
+        Cw5 A0073 = A00("MSGR_NS_PINNED_MESSAGES_INTERSTITIAL", 71);
+        A0y = A0073;
+        Cw5 A0074 = A00("MSGR_NS_QUICK_SNAP", 72);
+        A0z = A0074;
+        Cw5 A0075 = A00("MSGR_NS_TASKS", 73);
+        A10 = A0075;
+        Cw5 A0076 = A00("UXR_ONLY_ROBOT_ICON", 74);
+        Cw5[] cw5Arr = new Cw5[75];
+        System.arraycopy(new Cw5[]{A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023, A0024, A0025, A0026, A0027, A0028}, 0, cw5Arr, 0, 27);
+        System.arraycopy(new Cw5[]{A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050, A0051, A0052, A0053, A0054, A0055}, 0, cw5Arr, 27, 27);
+        System.arraycopy(new Cw5[]{A0056, A0057, A0058, A0059, A0060, A0061, A0062, A0063, A0064, A0065, A0066, A0067, A0068, A0069, A0070, A0071, A0072, A0073, A0074, A0075, A0076}, 0, cw5Arr, 54, 21);
+        A01 = cw5Arr;
+        A00 = C3BA.A00(cw5Arr);
+    }
+
+    public Cw5(String str, int i) {
+    }
+
+    public static Cw5 A00(String str, int i) {
+        return new Cw5(str, i);
+    }
+
+    public static Cw5 valueOf(String str) {
+        return (Cw5) Enum.valueOf(Cw5.class, str);
+    }
+
+    public static Cw5[] values() {
+        return (Cw5[]) A01.clone();
+    }
+}

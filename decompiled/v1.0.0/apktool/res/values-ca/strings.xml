@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f140004">Ciutat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140005">Adreça</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140008">Vols emplenar-ho automàticament amb la targeta del teu compte publicitari?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140012">Verificat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140013">Contacte</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140014">Pàgina de Facebook</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140016">Com arribar-hi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f14001a">Envia un missatge</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f14001d">Més opcions</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140021">Més informació</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140024">Torna</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140026">Tanca</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140027">"Copia l'enllaç"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140028">Reenvia</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f14002a">Més informació</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140032">Actualitza</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140061">Tancar el navegador</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140071">Permet</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140072">Bloqueja</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1400b2">Correu electrònic</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1400ba">Actualitza</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1400be">"Copia l'enllaç"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1400bf">Enllaç copiat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1400c0">"Instal·la l'aplicació"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1400c3">"Obre a l'aplicació"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1400c6">Més opcions</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1400fb">La teva història</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140132">Tanca</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140135">Toca per afegir la targeta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f14015c">Codi postal</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1401b8">Més informació</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1401c1">Xats</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1401e4">Torna enrere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140207">Telèfon</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f140276">Esborra la consulta</string>
+</resources>

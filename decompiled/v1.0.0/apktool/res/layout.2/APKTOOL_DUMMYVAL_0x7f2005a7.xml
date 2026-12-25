@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1062" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.messaging.rtc.incall.impl.multiparticipant.MultiParticipantView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0caf" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.messaging.rtc.incall.impl.instruction.FullscreenInstructionView android:textSize="18.0sp" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:gravity="center" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0800" android:paddingLeft="32.0dip" android:paddingTop="32.0dip" android:paddingRight="32.0dip" android:paddingBottom="35.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="@color.2/APKTOOL_DUMMYVAL_0x7f190004" android:shadowDy="2.0" android:shadowRadius="12.0" />
+</com.facebook.resources.ui.FbFrameLayout>

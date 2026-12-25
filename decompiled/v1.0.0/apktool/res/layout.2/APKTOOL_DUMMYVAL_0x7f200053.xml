@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0095" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002c" android:contentDescription="@null" app:APKTOOL_DUMMYVAL_0x7f04004a="APKTOOL_DUMMYVAL_0x7f0b03b8" />
+    <com.facebook.video.player.RichVideoPlayer android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0098" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f19012c" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002c" />
+    <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0097" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002b" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002b" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:maxLines="1" android:fontFamily="sans-serif-medium" />
+</merge>

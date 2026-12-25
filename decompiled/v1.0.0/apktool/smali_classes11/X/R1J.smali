@@ -1,0 +1,17 @@
+.class public abstract synthetic LX/R1J;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final $redex_init_class:LX/R1J;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 0
+
+    invoke-static {}, LX/Poe;->values()[LX/Poe;
+
+    return-void
+.end method

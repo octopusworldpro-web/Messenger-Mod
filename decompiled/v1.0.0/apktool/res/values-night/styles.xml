@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUMMYVAL_0x7f150002" parent="@style.2/APKTOOL_DUMMYVAL_0x7f210423">
+        <item name="android:selectableItemBackground">@drawable.3/msgr_ripple_light_keyboard_focus</item>
+        <item name="android:fastScrollThumbDrawable">@drawable.3/msgr_material_contact_fast_scroll_thumb</item>
+        <item name="android:fastScrollPreviewBackgroundRight">@drawable.3/msgr_material_contact_fast_scroll_overlay</item>
+        <item name="android:fastScrollTrackDrawable">@android:color/transparent</item>
+        <item name="android:fastScrollOverlayPosition">aboveThumb</item>
+        <item name="android:fastScrollTextColor">#ffffffff</item>
+        <item name="android:statusBarColor">@color.2/APKTOOL_DUMMYVAL_0x7f1901fa</item>
+        <item name="android:colorEdgeEffect">@color.2/APKTOOL_DUMMYVAL_0x7f1901fa</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f040204">@color.2/APKTOOL_DUMMYVAL_0x7f19006f</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f040973">@style.2/APKTOOL_DUMMYVAL_0x7f210216</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f040b66">@drawable.3/msgr_ripple_light_borderless</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f040b67">@drawable.3/msgr_ripple_dark</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f040b68">@drawable.3/msgr_ripple_dark_borderless</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f150006" parent="@style.2/APKTOOL_DUMMYVAL_0x7f2103eb" />
+    <style name="APKTOOL_DUMMYVAL_0x7f150007" parent="@style.2/APKTOOL_DUMMYVAL_0x7f2103f4" />
+    <style name="APKTOOL_DUMMYVAL_0x7f150008" parent="@style.2/APKTOOL_DUMMYVAL_0x7f210424" />
+</resources>

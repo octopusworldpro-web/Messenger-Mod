@@ -1,0 +1,28 @@
+package com.facebook.messaging.presence.plugins.core.threadpresence.loader;
+
+import X.AbstractC213819z;
+import X.Bg4;
+import X.C13Y;
+import X.C24138BvC;
+import X.C57762wR;
+import android.content.Context;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.messaging.model.threadkey.ThreadKey;
+
+/* loaded from: classes6.dex */
+public final class ThreadPresenceDataLoad {
+    public final FbUserSession A00;
+    public final C13Y A01;
+    public final ThreadKey A02;
+    public final C24138BvC A03;
+    public final Context A04;
+
+    public ThreadPresenceDataLoad(Context context, FbUserSession fbUserSession, ThreadKey threadKey, Bg4 bg4) {
+        AbstractC213819z.A1G(context, threadKey, bg4, fbUserSession);
+        this.A04 = context;
+        this.A02 = threadKey;
+        this.A00 = fbUserSession;
+        this.A01 = C57762wR.A00(82082);
+        this.A03 = new C24138BvC(this, bg4);
+    }
+}

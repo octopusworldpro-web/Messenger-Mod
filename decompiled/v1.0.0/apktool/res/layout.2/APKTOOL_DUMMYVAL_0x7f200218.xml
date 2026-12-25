@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.fresco.vito.view.ImageViewWithAspectRatio android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04de" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0aa8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04d9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b134d" android:background="@drawable.2/select_outline" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04df" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" />
+    <com.facebook.video.player.RichVideoPlayer android:id="@id/APKTOOL_DUMMYVAL_0x7f0b100e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04e1" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200122" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04dd" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200120" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</merge>

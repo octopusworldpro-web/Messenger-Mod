@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09d5" android:padding="8.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:tint="@color.2/APKTOOL_DUMMYVAL_0x7f190302" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13e0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_toRightOf="@id/APKTOOL_DUMMYVAL_0x7f0b09d5" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/APKTOOL_DUMMYVAL_0x7f0b09d5" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13df" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_toRightOf="@id/APKTOOL_DUMMYVAL_0x7f0b09d5" android:layout_below="@id/APKTOOL_DUMMYVAL_0x7f0b13e0" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/APKTOOL_DUMMYVAL_0x7f0b09d5" />
+</RelativeLayout>

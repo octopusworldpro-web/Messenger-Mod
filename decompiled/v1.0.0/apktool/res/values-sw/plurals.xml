@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">Tafadhali charaza angalau vibambo %1$d.</item>
+        <item quantity="one">Please type at least %1$d character.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">Mazungumzo %1$d</item>
+    </plurals>
+</resources>

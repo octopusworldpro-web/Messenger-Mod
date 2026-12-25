@@ -1,0 +1,163 @@
+package X;
+
+import android.graphics.drawable.GradientDrawable;
+import android.text.Layout;
+import android.text.TextUtils;
+import androidx.lifecycle.Lifecycle;
+import androidx.lifecycle.ProcessLifecycleOwner;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.mig.scheme.interfaces.MigColorScheme;
+import com.facebook.mig.scheme.schemes.DarkColorScheme;
+import com.google.common.collect.ImmutableList;
+import java.util.ArrayList;
+import redex.C$StoreFenceHelper;
+
+/* renamed from: X.NPw, reason: case insensitive filesystem */
+/* loaded from: classes10.dex */
+public final class C46507NPw extends AbstractC24801Rh {
+    public FbUserSession A00;
+    public C48562OEt A01;
+    public C48782OPi A02;
+    public OQZ A03;
+    public C48286O3k A04;
+    public MigColorScheme A05;
+
+    @Override // X.AbstractC24801Rh
+    public C1HM render(C2KW c2kw) {
+        C65054Vlt.A17(c2kw, 0);
+        MigColorScheme migColorScheme = this.A05;
+        boolean z = migColorScheme instanceof DarkColorScheme;
+        C48286O3k c48286O3k = this.A04;
+        C48654OJo c48654OJo = c48286O3k.A01;
+        Integer num = c48654OJo.A00;
+        int intValue = num != null ? num.intValue() : 56;
+        Integer num2 = c48654OJo.A01;
+        int intValue2 = num2 != null ? num2.intValue() : C2ZY.A05.A00() * 2;
+        int BOk = migColorScheme.BOk();
+        long A0G = C2LC.A0G();
+        C25631Wc c25631Wc = c2kw.A0E.A0E;
+        float A02 = C1Z2.A02(c25631Wc, A0G);
+        long A0E = C2LC.A0E();
+        float A022 = C1Z2.A02(c25631Wc, A0E);
+        float A023 = C1Z2.A02(c25631Wc, C2LC.A0f(2));
+        Integer num3 = c48654OJo.A02;
+        int intValue3 = num3 != null ? num3.intValue() : C2ZY.A03.A00();
+        long A024 = AbstractC23093Bab.A02(intValue3);
+        int A025 = C1Z2.A02(c25631Wc, A024);
+        long A0N = C2LC.A0N();
+        int A026 = C1Z2.A02(c25631Wc, A0N);
+        long A0F = C2LC.A0F();
+        int A027 = C1Z2.A02(c25631Wc, A0F);
+        c2kw.A0B(-1556580653, 0);
+        try {
+            C66040W6w c66040W6w = (C66040W6w) C2KY.A00(c2kw, new YY2(A02, A022, A023, BOk, A025, A026, A027), new Object[]{Integer.valueOf(BOk), Float.valueOf(A02), Float.valueOf(A022), Float.valueOf(A023), Integer.valueOf(A025), Integer.valueOf(A026), Integer.valueOf(A027)});
+            c2kw.A08();
+            C32581mA c32581mA = OCE.A00;
+            int i = z ? 218103807 : 419430400;
+            int A028 = C1Z2.A02(c25631Wc, C2LC.A0f(1));
+            c2kw.A0B(-1556580652, 0);
+            GradientDrawable A029 = AbstractC23099Bah.A02(c2kw, new PLA(A028, i, 6), new Object[]{Integer.valueOf(i), Integer.valueOf(A028)});
+            float A0210 = C1Z2.A02(c25631Wc, C2LC.A03());
+            int A0211 = C1Z2.A02(c25631Wc, C2LC.A01());
+            c2kw.A0B(-1556580651, 0);
+            CharSequence charSequence = (CharSequence) C2KY.A00(c2kw, new C44298MZg(this, A0210, A0211, 4), new Object[]{c48286O3k.A08, Float.valueOf(A0210), Integer.valueOf(A0211)});
+            c2kw.A08();
+            C2LQ c2lq = C2LQ.A04;
+            C23J c23j = C1Yw.A02;
+            long A0212 = AbstractC23093Bab.A02(intValue2);
+            C1Yw A0z = AbstractC43162Ke.A0z(c23j, C5N9.A0Z(A0212), C5N9.A0Z(A0N), C5N9.A0Z(A024), C5N9.A0Z(A0F));
+            C02460Cn A00 = C02460Cn.A00(c48286O3k, this.A01);
+            OQZ oqz = this.A03;
+            C50788PNg c50788PNg = new C50788PNg(this, 15);
+            C65054Vlt.A0v(oqz);
+            C1Yw A01 = AbstractC172748h7.A01(A0z, new C49655Ons(oqz.A01, c50788PNg, oqz.A00.A00), new Object[]{A00});
+            ArrayList A11 = AnonymousClass001.A11();
+            C1Yw A07 = AbstractC46112Zk.A07(c23j);
+            C1Z2 A0k = AbstractC23097Baf.A0k(((intValue2 + intValue) - 10) - intValue3);
+            long A09 = AbstractC166118Or.A09();
+            A11.add(new C43342Ky(C23K.A02(c66040W6w, AbstractC46112Zk.A0O(A07, A0k, C5N9.A0Z(A09), C5N9.A0Z(A09), C5N9.A0Z(A09))), null, null, null, null, null, null, null, AnonymousClass001.A11(), false));
+            C2LP c2lp = C2LP.A06;
+            Float A0i = AbstractC166108Oq.A0i();
+            C1Yw A0J = AbstractC43162Ke.A0J(AbstractC46112Zk.A0Q(c23j, null, A0i, A0i, null), AbstractC23097Baf.A0k(intValue - 10));
+            String str = c48286O3k.A07;
+            C1Yw A0v = AbstractC43162Ke.A0v(A0J, C5N9.A0Z(A0E), C5N9.A0Z(A0G), C5N9.A0Z(AbstractC23093Bab.A02(str == null ? 12 : 2)));
+            ArrayList A112 = AnonymousClass001.A11();
+            C1Yw A0Q = AbstractC46112Zk.A0Q(c23j, C5N9.A0Z(A09), A0i, A0i, null);
+            long A0f = C2LC.A0f(6);
+            C1Yw A072 = C2LX.A07(C23K.A0f(AbstractC23096Bae.A0J(A0Q, A0f), true), c48286O3k.A05);
+            ArrayList A113 = AnonymousClass001.A11();
+            C23I c23i = C23I.A0C;
+            EnumC43312Kv enumC43312Kv = EnumC43312Kv.A0B;
+            EnumC50812j2 enumC50812j2 = EnumC50812j2.A03;
+            C1Yw A03 = C2LX.A03(AbstractC43162Ke.A0C(c23j, C2LC.A0H()));
+            TextUtils.TruncateAt truncateAt = TextUtils.TruncateAt.END;
+            Layout.Alignment alignment = Layout.Alignment.ALIGN_NORMAL;
+            A113.add(new C50822j3(alignment, truncateAt, C1VG.A03, (C3E7) null, A03, (C2a0) null, enumC50812j2, (InterfaceC108139kzS) enumC43312Kv, c23i, migColorScheme, (InterfaceC90694fm) null, charSequence, (CharSequence) null, (CharSequence) null, 1.0f, Float.MAX_VALUE, 2, -1, 0, true, false, false, false, false, false, false));
+            ImmutableList immutableList = c48286O3k.A02;
+            C23I c23i2 = C23I.A04;
+            C65054Vlt.A17(immutableList, 1);
+            NR6 nr6 = new NR6();
+            nr6.A04 = migColorScheme;
+            nr6.A06 = immutableList;
+            nr6.A01 = 16;
+            nr6.A03 = c23i2;
+            nr6.A00 = 1;
+            nr6.A07 = false;
+            nr6.A05 = 16;
+            nr6.A02 = alignment;
+            C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+            A113.add(nr6);
+            A112.add(new C43342Ky(A072, null, null, null, null, null, null, null, A113, false));
+            C1Yw A0Q2 = AbstractC46112Zk.A0Q(c23j, null, null, Float.valueOf(0.0f), null);
+            ArrayList A114 = AnonymousClass001.A11();
+            String str2 = c48286O3k.A06;
+            C50767PMl c50767PMl = new C50767PMl(this, 14);
+            C65054Vlt.A17(str2, 1);
+            C46419NMm c46419NMm = new C46419NMm();
+            c46419NMm.A00 = migColorScheme;
+            c46419NMm.A01 = str2;
+            c46419NMm.A02 = c50767PMl;
+            C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+            A114.add(c46419NMm);
+            if (str != null) {
+                A114.add(new C90454fJ(EnumC34541qG.A0m, EnumC90404fE.A04, new C43582Lz(null, null, new C50788PNg(this, 16)), null, C23K.A0Q(c23j, null, null, C5N9.A0Z(A0f), C5N9.A0Z(A09), null, C5N9.A0Z(A0E), null), EnumC43222Km.A0K, null, null, EnumC43222Km.A0J, null, migColorScheme, str, C0PC.A0C, true));
+            }
+            A112.add(new C2LR(A0Q2, null, null, null, null, c2lq, null, null, null, A114, false));
+            A11.add(new C2LR(A0v, null, null, null, null, c2lq, c2lp, null, null, A112, false));
+            C2LP c2lp2 = C2LP.A02;
+            C1Yw A012 = C2LX.A01(AbstractC46112Zk.A0M(AbstractC46112Zk.A07(c23j), C5N9.A0Z(A0212), C5N9.A0Z(A0N), C5N9.A0Z(A0F)));
+            ArrayList A115 = AnonymousClass001.A11();
+            C1Yw A0E2 = AbstractC43162Ke.A0E(c23j, AbstractC23093Bab.A02(intValue));
+            ArrayList A116 = AnonymousClass001.A11();
+            FbUserSession fbUserSession = this.A00;
+            OJM ojm = c48286O3k.A00;
+            String str3 = ojm.A00;
+            String str4 = ojm.A01;
+            String str5 = c48286O3k.A0A;
+            C48782OPi c48782OPi = this.A02;
+            Lifecycle lifecycle = ProcessLifecycleOwner.newInstance.getLifecycle();
+            C65054Vlt.A17(fbUserSession, 0);
+            C65054Vlt.A0x(str5);
+            C65054Vlt.A10(lifecycle);
+            C65054Vlt.A11(c48782OPi);
+            NR4 nr4 = new NR4();
+            nr4.A02 = fbUserSession;
+            nr4.A04 = migColorScheme;
+            nr4.A05 = str3;
+            nr4.A07 = str4;
+            nr4.A06 = str5;
+            nr4.A00 = intValue;
+            nr4.A01 = lifecycle;
+            nr4.A03 = c48782OPi;
+            C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+            A116.add(nr4);
+            A116.add(new C43342Ky(C23K.A02(A029, AbstractC45137MnG.A0A(c23j, A09)), null, null, null, null, null, null, null, AnonymousClass001.A11(), false));
+            A115.add(new C43342Ky(A0E2, null, null, null, null, null, null, null, A116, false));
+            A11.add(new C43342Ky(A012, null, null, null, null, c2lp2, null, null, A115, false));
+            return new C2LR(A01, null, null, null, null, c2lq, null, null, null, A11, false);
+        } catch (Throwable th) {
+            c2kw.A08();
+            throw th;
+        }
+    }
+}

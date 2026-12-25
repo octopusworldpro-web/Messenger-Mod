@@ -1,0 +1,103 @@
+package X;
+
+import com.google.android.gms.common.Feature;
+import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
+
+/* renamed from: X.aRP, reason: case insensitive filesystem */
+/* loaded from: classes14.dex */
+public abstract class AbstractC75438aRP {
+    public static final Feature A00;
+    public static final Feature A01;
+    public static final Feature A02;
+    public static final Feature A03;
+    public static final Feature A04;
+    public static final Feature A05;
+    public static final Feature A06;
+    public static final Feature A07;
+    public static final Feature A08;
+    public static final Feature A09;
+    public static final Feature A0A;
+    public static final Feature A0B;
+    public static final Feature A0C;
+    public static final Feature A0D;
+    public static final Feature A0E;
+    public static final Feature A0F;
+    public static final Feature A0G;
+    public static final Feature A0H;
+    public static final Feature A0I;
+    public static final Feature A0J;
+    public static final Feature A0K;
+    public static final Feature A0L;
+    public static final Feature A0M;
+    public static final Feature A0N;
+    public static final Feature A0O;
+    public static final Feature A0P;
+    public static final Feature A0Q;
+    public static final Feature A0R;
+    public static final Feature A0S;
+    public static final Feature[] A0T;
+
+    static {
+        Feature A072 = AbstractSafeParcelable.A07("cancel_target_direct_transfer", 1L);
+        A03 = A072;
+        Feature A073 = AbstractSafeParcelable.A07("delete_credential", 1L);
+        A04 = A073;
+        Feature A074 = AbstractSafeParcelable.A07("delete_device_public_key", 1L);
+        A05 = A074;
+        Feature A075 = AbstractSafeParcelable.A07("get_or_generate_device_public_key", 1L);
+        A06 = A075;
+        Feature A076 = AbstractSafeParcelable.A07("get_passkeys", 1L);
+        A07 = A076;
+        Feature A077 = AbstractSafeParcelable.A07("update_passkey", 1L);
+        A08 = A077;
+        Feature A078 = AbstractSafeParcelable.A07("is_user_verifying_platform_authenticator_available_for_credential", 1L);
+        A09 = A078;
+        Feature A079 = AbstractSafeParcelable.A07("is_user_verifying_platform_authenticator_available", 1L);
+        A0A = A079;
+        Feature A0710 = AbstractSafeParcelable.A07("privileged_api_list_credentials", 2L);
+        A0B = A0710;
+        Feature A0711 = AbstractSafeParcelable.A07("start_target_direct_transfer", 1L);
+        A0C = A0711;
+        Feature A0712 = AbstractSafeParcelable.A07("first_party_api_get_link_info", 1L);
+        A0D = A0712;
+        Feature A0713 = AbstractSafeParcelable.A07("zero_party_api_register", 3L);
+        A0E = A0713;
+        Feature A0714 = AbstractSafeParcelable.A07("zero_party_api_sign", 3L);
+        A0F = A0714;
+        Feature A0715 = AbstractSafeParcelable.A07("zero_party_api_list_discoverable_credentials", 2L);
+        A0G = A0715;
+        Feature A0716 = AbstractSafeParcelable.A07("zero_party_api_authenticate_passkey", 3L);
+        A0H = A0716;
+        Feature A0717 = AbstractSafeParcelable.A07("zero_party_api_register_passkey", 1L);
+        A0I = A0717;
+        Feature A0718 = AbstractSafeParcelable.A07("zero_party_api_register_passkey_with_sync_account", 1L);
+        A0J = A0718;
+        Feature A0719 = AbstractSafeParcelable.A07("zero_party_api_get_hybrid_client_registration_pending_intent", 1L);
+        A0K = A0719;
+        Feature A0720 = AbstractSafeParcelable.A07("zero_party_api_get_hybrid_client_sign_pending_intent", 1L);
+        A0L = A0720;
+        Feature A0721 = AbstractSafeParcelable.A07("get_browser_hybrid_client_sign_pending_intent", 1L);
+        A0M = A0721;
+        Feature A0722 = AbstractSafeParcelable.A07("get_browser_hybrid_client_registration_pending_intent", 1L);
+        A0N = A0722;
+        Feature A0723 = AbstractSafeParcelable.A07("privileged_authenticate_passkey", 2L);
+        A0O = A0723;
+        Feature A0724 = AbstractSafeParcelable.A07("privileged_register_passkey_with_sync_account", 1L);
+        A0P = A0724;
+        Feature A0725 = AbstractSafeParcelable.A07("zero_party_api_get_privileged_hybrid_client_registration_pending_intent", 1L);
+        A0Q = A0725;
+        Feature A0726 = AbstractSafeParcelable.A07("zero_party_api_get_privileged_hybrid_client_sign_pending_intent", 1L);
+        A0R = A0726;
+        Feature A0727 = AbstractSafeParcelable.A07("zero_party_api_get_fido_security_key_only_sign_pending_intent", 1L);
+        A0S = A0727;
+        Feature A0728 = AbstractSafeParcelable.A07("zero_party_api_get_fido_security_key_only_registration_pending_intent", 1L);
+        A00 = A0728;
+        Feature A0729 = AbstractSafeParcelable.A07("zero_party_api_get_privileged_fido_security_key_only_sign_pending_intent", 1L);
+        A01 = A0729;
+        Feature A0730 = AbstractSafeParcelable.A07("zero_party_api_get_privileged_fido_security_key_only_registration_pending_intent", 1L);
+        A02 = A0730;
+        Feature[] featureArr = new Feature[29];
+        System.arraycopy(new Feature[]{A0729, A0730}, AbstractC23096Bae.A1b(new Feature[]{A072, A073, A074, A075, A076, A077, A078, A079, A0710, A0711, A0712, A0713, A0714, A0715, A0716, A0717, A0718, A0719, A0720, A0721, A0722, A0723, A0724, A0725, A0726, A0727, A0728}, featureArr) ? 1 : 0, featureArr, 27, 2);
+        A0T = featureArr;
+    }
+}

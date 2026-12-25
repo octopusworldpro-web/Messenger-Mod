@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105c2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:layout_gravity="start|center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b096b" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2002d5" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001a" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001a" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105c5" />
+    <LinearLayout android:gravity="start|center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1360" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105c6" />
+        <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05c4" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105c4" />
+    </LinearLayout>
+</LinearLayout>

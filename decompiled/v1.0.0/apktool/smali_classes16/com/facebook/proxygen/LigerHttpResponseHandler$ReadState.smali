@@ -1,0 +1,135 @@
+.class public final enum Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+.super Ljava/lang/Enum;
+.source ""
+
+
+# static fields
+.field public static final synthetic $VALUES:[Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+.field public static final enum BODY_ARRIVED:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+.field public static final enum ERROR:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+.field public static final enum HEADERS_ARRIVED:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+.field public static final enum NO_RESPONSE:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+.field public static final enum RESPONSE_COMPLETED:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 7
+
+    const-string v1, "NO_RESPONSE"
+
+    const/4 v0, 0x0
+
+    new-instance v6, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    invoke-direct {v6, v1, v0}, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;-><init>(Ljava/lang/String;I)V
+
+    sput-object v6, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;->NO_RESPONSE:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    const-string v1, "HEADERS_ARRIVED"
+
+    const/4 v0, 0x1
+
+    new-instance v5, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    invoke-direct {v5, v1, v0}, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;-><init>(Ljava/lang/String;I)V
+
+    sput-object v5, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;->HEADERS_ARRIVED:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    const-string v1, "BODY_ARRIVED"
+
+    const/4 v0, 0x2
+
+    new-instance v4, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    invoke-direct {v4, v1, v0}, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;-><init>(Ljava/lang/String;I)V
+
+    sput-object v4, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;->BODY_ARRIVED:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    const-string v1, "RESPONSE_COMPLETED"
+
+    const/4 v0, 0x3
+
+    new-instance v3, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    invoke-direct {v3, v1, v0}, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;-><init>(Ljava/lang/String;I)V
+
+    sput-object v3, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;->RESPONSE_COMPLETED:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    const-string v2, "ERROR"
+
+    const/4 v1, 0x4
+
+    new-instance v0, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    invoke-direct {v0, v2, v1}, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;->ERROR:Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    filled-new-array {v6, v5, v4, v3, v0}, [Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;->$VALUES:[Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000,
+            0x1000
+        }
+        names = {
+            null,
+            null
+        }
+    .end annotation
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8000
+        }
+        names = {
+            null
+        }
+    .end annotation
+
+    const-class v0, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    return-object v0
+.end method
+
+.method public static values()[Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+    .locals 1
+
+    sget-object v0, Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;->$VALUES:[Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    invoke-virtual {v0}, [Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lcom/facebook/proxygen/LigerHttpResponseHandler$ReadState;
+
+    return-object v0
+.end method

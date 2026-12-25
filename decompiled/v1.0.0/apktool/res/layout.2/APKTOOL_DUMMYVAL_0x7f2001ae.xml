@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.user.tiles.UserTileView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06f3" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" fb:APKTOOL_DUMMYVAL_0x7f04007a="true" fb:APKTOOL_DUMMYVAL_0x7f040d18="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_weight="1.0" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005">
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0030" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06f2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190039" android:fontFamily="sans-serif" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06f0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190032" android:fontFamily="sans-serif" />
+    </LinearLayout>
+</merge>

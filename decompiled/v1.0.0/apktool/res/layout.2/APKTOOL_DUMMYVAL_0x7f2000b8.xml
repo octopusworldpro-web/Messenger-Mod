@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0030" android:textStyle="bold" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f19012c" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b00a1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:textAlignment="center" />
+    <View android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190056" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002e" />
+    <WebView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b00a2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

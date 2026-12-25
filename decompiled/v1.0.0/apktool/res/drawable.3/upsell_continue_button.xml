@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:variablePadding="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="true" android:state_pressed="true">
+        <shape>
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190101" />
+            <corners android:radius="2.0dip" />
+            <padding android:left="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:top="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:right="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:bottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" />
+        </shape>
+    </item>
+    <item android:state_enabled="true">
+        <shape>
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190141" />
+            <corners android:radius="2.0dip" />
+            <padding android:left="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:top="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:right="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:bottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" />
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape>
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f1900e0" />
+            <corners android:radius="2.0dip" />
+            <padding android:left="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:top="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:right="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:bottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" />
+        </shape>
+    </item>
+</selector>

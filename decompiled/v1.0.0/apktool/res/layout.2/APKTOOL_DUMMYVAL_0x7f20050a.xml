@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.widget.text.BetterTextView android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1360" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105ec" />
+        <com.facebook.widget.text.BetterTextView android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05c4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f2103df" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1076" android:background="?android:selectableItemBackground" android:clipChildren="false" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014">
+            <com.facebook.resources.ui.FbRadioButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1074" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.facebook.widget.text.BetterTextView android:gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" android:text="@null" android:singleLine="false" style="@style.2/APKTOOL_DUMMYVAL_0x7f2103e0" />
+                <com.facebook.widget.text.BetterTextView android:gravity="start" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1075" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="false" style="@style.2/APKTOOL_DUMMYVAL_0x7f21025f" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05fd" android:background="?android:selectableItemBackground" android:clipChildren="false" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009">
+            <com.facebook.resources.ui.FbRadioButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05fb" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.facebook.widget.text.BetterTextView android:gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" android:text="@null" android:singleLine="false" style="@style.2/APKTOOL_DUMMYVAL_0x7f2103e0" />
+                <com.facebook.widget.text.BetterTextView android:gravity="start" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05fc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:singleLine="false" style="@style.2/APKTOOL_DUMMYVAL_0x7f21025f" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.facebook.widget.text.BetterButton android:enabled="false" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04f0" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0015" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f21058e" />
+    </LinearLayout>
+</ScrollView>

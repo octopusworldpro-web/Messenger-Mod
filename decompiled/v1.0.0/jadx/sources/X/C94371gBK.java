@@ -1,0 +1,143 @@
+package X;
+
+import java.util.List;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function1;
+import redex.C$StoreFenceHelper;
+
+/* renamed from: X.gBK, reason: case insensitive filesystem */
+/* loaded from: classes16.dex */
+public final class C94371gBK extends C3G7 {
+    public final int A00;
+    public final InterfaceC51766PlI A01;
+    public final C109783lRl A02;
+    public final Float A03;
+    public final Integer A04;
+    public final Integer A05;
+    public final Integer A06;
+    public final String A07;
+    public final List A08;
+    public final java.util.Map A09;
+    public final java.util.Map A0A;
+    public final Function0 A0B;
+    public final Function0 A0C;
+    public final InterfaceC102348j4H A0D;
+    public final boolean A0E;
+    public final boolean A0F;
+    public final int A0G;
+    public final int A0H;
+    public final int A0I;
+    public final int A0J;
+    public final int A0K;
+    public final C1Yw A0L;
+    public final Integer A0M;
+    public final Function0 A0N;
+    public final Function1 A0O;
+    public final boolean A0P;
+    public final boolean A0Q;
+    public final boolean A0R;
+    public final boolean A0S;
+    public final boolean A0T;
+    public final boolean A0U;
+
+    public C94371gBK(C1Yw c1Yw, InterfaceC51766PlI interfaceC51766PlI, C109783lRl c109783lRl, Float f, Integer num, Integer num2, Integer num3, Integer num4, String str, List list, java.util.Map map, java.util.Map map2, Function0 function0, Function0 function02, Function0 function03, Function1 function1, InterfaceC102348j4H interfaceC102348j4H, int i, int i2, int i3, int i4, int i5, int i6, boolean z, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, boolean z7, boolean z8) {
+        C65054Vlt.A14(list);
+        C65054Vlt.A17(map2, 17);
+        C65054Vlt.A17(function03, 34);
+        this.A01 = interfaceC51766PlI;
+        this.A08 = list;
+        this.A0E = z;
+        this.A0J = i;
+        this.A0K = i2;
+        this.A0L = c1Yw;
+        this.A04 = num;
+        this.A03 = f;
+        this.A0F = z2;
+        this.A06 = num2;
+        this.A05 = num3;
+        this.A0M = num4;
+        this.A0D = interfaceC102348j4H;
+        this.A0C = function0;
+        this.A0B = function02;
+        this.A02 = c109783lRl;
+        this.A0A = map;
+        this.A09 = map2;
+        this.A0Q = z3;
+        this.A0U = z4;
+        this.A0R = z5;
+        this.A0S = z6;
+        this.A0G = i3;
+        this.A0I = i4;
+        this.A00 = i5;
+        this.A0H = i6;
+        this.A0P = z7;
+        this.A0O = function1;
+        this.A07 = str;
+        this.A0T = z8;
+        this.A0N = function03;
+    }
+
+    @Override // X.C3G7
+    public C43502Lq A0B(C43422Lh c43422Lh) {
+        C65054Vlt.A17(c43422Lh, 0);
+        boolean z = this.A0E;
+        int i = this.A0J;
+        int i2 = this.A0K;
+        boolean z2 = this.A0F;
+        Integer num = this.A06;
+        Integer num2 = this.A05;
+        int intValue = num2 != null ? num2.intValue() : i2;
+        Integer num3 = this.A0M;
+        int intValue2 = num3 != null ? num3.intValue() : i;
+        java.util.Map map = this.A0A;
+        java.util.Map map2 = this.A09;
+        boolean z3 = this.A0Q;
+        boolean z4 = this.A0U;
+        boolean z5 = this.A0R;
+        boolean z6 = this.A0S;
+        int i3 = this.A0G;
+        int i4 = this.A0I;
+        int i5 = this.A00;
+        int i6 = this.A0H;
+        boolean z7 = this.A0P;
+        Function1 function1 = this.A0O;
+        String str = this.A07;
+        boolean z8 = this.A0T;
+        Function0 function0 = this.A0N;
+        C65054Vlt.A11(map2);
+        C65054Vlt.A17(function0, 13);
+        C96239gsy c96239gsy = new C96239gsy();
+        c96239gsy.A0O = z;
+        c96239gsy.A0A = i;
+        c96239gsy.A0B = i2;
+        c96239gsy.A0P = z2;
+        c96239gsy.A0F = num;
+        c96239gsy.A0D = intValue;
+        c96239gsy.A0E = intValue2;
+        c96239gsy.A0I = map;
+        c96239gsy.A0H = map2;
+        c96239gsy.A0M = z3;
+        c96239gsy.A0T = z4;
+        c96239gsy.A0Q = z5;
+        c96239gsy.A0R = z6;
+        c96239gsy.A0J = function0;
+        c96239gsy.A0N = true;
+        c96239gsy.A01 = -1.0f;
+        c96239gsy.A00 = -1.0f;
+        c96239gsy.A02 = -1.0f;
+        c96239gsy.A08 = Integer.MIN_VALUE;
+        c96239gsy.A09 = Integer.MIN_VALUE;
+        c96239gsy.A0C = -1;
+        c96239gsy.A03 = -1.0f;
+        c96239gsy.A04 = i3;
+        c96239gsy.A06 = i4;
+        c96239gsy.A07 = i5;
+        c96239gsy.A05 = i6;
+        c96239gsy.A0L = z7;
+        c96239gsy.A0K = function1;
+        c96239gsy.A0G = str;
+        c96239gsy.A0S = z8;
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+        return new C43502Lq(this.A0L, new C63302Uxi(), new C1TF(new C1TC(C1TB.A00, C99218hz0.A00, null, 3, false), new C57298SQa(c43422Lh, this, c96239gsy), c43422Lh.A0D()));
+    }
+}

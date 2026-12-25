@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190336" />
+    <corners android:radius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0061" />
+    <stroke android:width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002e" android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190068" />
+    <size android:height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" />
+</shape>

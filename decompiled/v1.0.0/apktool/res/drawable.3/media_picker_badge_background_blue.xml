@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <layer-list>
+        <item android:id="@id/APKTOOL_DUMMYVAL_0x7f0b031b" android:left="9.0dip" android:top="9.0dip" android:right="9.0dip" android:bottom="9.0dip">
+            <shape android:shape="oval">
+                <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190238" />
+            </shape>
+        </item>
+    </layer-list>
+</inset>

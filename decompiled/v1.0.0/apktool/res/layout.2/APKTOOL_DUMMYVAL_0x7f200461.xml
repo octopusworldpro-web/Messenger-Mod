@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b032a" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2000d2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f6f" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20055e" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.resources.ui.FbFrameLayout android:clickable="true" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b048d" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.facebook.messaging.composer.OneLineComposerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0481" android:background="@drawable.3/orca_composer_background_neue" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0407f2="APKTOOL_DUMMYVAL_0x7f0b0de6" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0289" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200452" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ec1" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200499" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </com.facebook.resources.ui.FbFrameLayout>
+</com.facebook.widget.CustomLinearLayout>

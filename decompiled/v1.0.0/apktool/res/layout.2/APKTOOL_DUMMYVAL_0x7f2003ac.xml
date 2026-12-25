@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.user.tiles.UserTileView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1432" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" app:APKTOOL_DUMMYVAL_0x7f04007a="true" app:APKTOOL_DUMMYVAL_0x7f040d18="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" />
+    <com.facebook.messaging.montage.viewer.animation.MontageViewerReactionsComposerEmojiView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1428" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+package X;
+
+/* loaded from: classes8.dex */
+public interface K50 extends InterfaceC87874aG {
+    String DGd();
+}

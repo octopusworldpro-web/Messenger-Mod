@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.widget.CustomLinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005">
+        <com.facebook.widget.CustomLinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0954" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.facebook.fbui.widget.facepile.FacepileView android:gravity="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0704" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" fb:APKTOOL_DUMMYVAL_0x7f04034c="@color.2/APKTOOL_DUMMYVAL_0x7f1900a7" fb:APKTOOL_DUMMYVAL_0x7f040728="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" fb:APKTOOL_DUMMYVAL_0x7f040a0c="@color.2/APKTOOL_DUMMYVAL_0x7f190033" fb:APKTOOL_DUMMYVAL_0x7f040a0e="@style.2/APKTOOL_DUMMYVAL_0x7f210242" fb:APKTOOL_DUMMYVAL_0x7f040a0f="@color.2/APKTOOL_DUMMYVAL_0x7f190032" fb:APKTOOL_DUMMYVAL_0x7f040afa="true" fb:APKTOOL_DUMMYVAL_0x7f040bc4="true" />
+        <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1314" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.facebook.widget.CustomLinearLayout>
+</merge>

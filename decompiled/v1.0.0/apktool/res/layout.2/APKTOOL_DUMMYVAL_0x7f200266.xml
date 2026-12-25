@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.fresco.vito.view.ImageViewWithAspectRatio android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0964" android:background="@drawable.3/attachment_thumbnail_shadow" android:layout_width="wrap_content" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0080" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginEnd="10.0dip" />
+    <ImageView android:layout_gravity="center|right|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0963" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.4/uw_remove_icon" android:contentDescription="@null" />
+    <com.facebook.widget.FbImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0962" android:background="@drawable.3/bug_reporter_play_circle_background" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fbui_play_circle" />
+</merge>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbFrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0086">
+        <LinearLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0557" style="@style.2/APKTOOL_DUMMYVAL_0x7f210002">
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05e5" style="@style.2/APKTOOL_DUMMYVAL_0x7f21000c" />
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05da" style="@style.2/APKTOOL_DUMMYVAL_0x7f210004" />
+            <com.facebook.fbui.dialog.DialogButtonBar android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21000d">
+                <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05e3" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040055" />
+                <com.facebook.resources.ui.FbButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05e2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040055" />
+            </com.facebook.fbui.dialog.DialogButtonBar>
+        </LinearLayout>
+        <ProgressBar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a74" style="@style.2/APKTOOL_DUMMYVAL_0x7f21000b" />
+    </com.facebook.resources.ui.FbFrameLayout>
+</ScrollView>

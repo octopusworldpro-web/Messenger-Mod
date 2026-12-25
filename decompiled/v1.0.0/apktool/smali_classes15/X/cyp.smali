@@ -1,0 +1,15 @@
+.class public final LX/cyp;
+.super LX/cIv;
+.source ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, LX/cIv;-><init>(LX/AXz;)V
+
+    return-void
+.end method
