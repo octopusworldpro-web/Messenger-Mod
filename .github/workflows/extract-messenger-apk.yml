@@ -1,6 +1,17 @@
 name: Extract Messenger APK and commit decompiled sources
 
 on:
+  # Run automatically when this workflow is updated on main, so the first extraction
+  # starts without a manual dispatch.
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/extract-messenger-apk.yml"
+  # Automatically extract future APK releases once they are published with assets.
+  release:
+    types:
+      - published
   workflow_dispatch:
     inputs:
       release_tag:
