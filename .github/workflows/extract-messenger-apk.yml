@@ -198,15 +198,32 @@ jobs:
             git push origin HEAD:main
           fi
 
+      - name: Package extraction output into compact archives
+        if: always()
+        run: |
+          set -euo pipefail
+          mkdir -p bundle
+          if [ -s input/messenger.apk ]; then
+            tar -czf "bundle/messenger-apk-original-${RELEASE_TAG:-unknown}.tar.gz" -C input messenger.apk
+          fi
+          if [ -d extracted/messenger ]; then
+            tar -czf "bundle/messenger-apktool-${RELEASE_TAG:-unknown}.tar.gz" -C extracted messenger
+          fi
+          if [ -d jadx-source/messenger ]; then
+            tar -czf "bundle/messenger-jadx-${RELEASE_TAG:-unknown}.tar.gz" -C jadx-source messenger
+          fi
+          if [ -d reports ] && [ -n "$(find reports -type f -print -quit)" ]; then
+            tar -czf "bundle/messenger-reports-${RELEASE_TAG:-unknown}.tar.gz" -C reports .
+          fi
+          echo "Archive files prepared:"
+          ls -lh bundle/
+
       - name: Upload complete extraction bundle
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: messenger-apk-full-extraction-${{ inputs.release_tag }}
           path: |
-            input/
-            reports/
-            jadx-source/
-            extracted/
+            bundle/*.tar.gz
           if-no-files-found: warn
           retention-days: 30
