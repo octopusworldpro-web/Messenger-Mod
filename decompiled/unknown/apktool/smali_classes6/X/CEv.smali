@@ -1,0 +1,199 @@
+.class public final LX/CEv;
+.super LX/1Rh;
+.source ""
+
+
+# instance fields
+.field public A00:Lcom/facebook/auth/usersession/FbUserSession;
+
+.field public A01:LX/DbC;
+
+.field public A02:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+.field public A03:Lkotlin/jvm/functions/Function0;
+
+
+# virtual methods
+.method public render(LX/2KW;)LX/1HM;
+    .locals 30
+
+    const/4 v3, 0x0
+
+    move-object/from16 v7, p1
+
+    invoke-static {v7, v3}, LX/Bab;->A0M(Ljava/lang/Object;I)LX/23J;
+
+    move-result-object v20
+
+    invoke-static {}, LX/001;->A11()Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    move-object/from16 v4, p0
+
+    iget-object v8, v4, LX/CEv;->A00:Lcom/facebook/auth/usersession/FbUserSession;
+
+    iget-object v5, v4, LX/CEv;->A02:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+    iget-object v1, v4, LX/CEv;->A01:LX/DbC;
+
+    sget-object v14, LX/0PC;->A01:Ljava/lang/Integer;
+
+    const/4 v10, 0x0
+
+    new-instance v0, LX/COU;
+
+    move-object v12, v10
+
+    move-object v9, v0
+
+    move-object v11, v1
+
+    move-object v13, v5
+
+    move v15, v3
+
+    invoke-direct/range {v9 .. v15}, LX/COU;-><init>(LX/1Yw;LX/DbC;LX/DbD;Lcom/facebook/mig/scheme/interfaces/MigColorScheme;Ljava/lang/Integer;Z)V
+
+    invoke-virtual {v2, v0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    iget-object v6, v4, LX/CEv;->A02:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+    invoke-interface {v6}, Lcom/facebook/mig/scheme/interfaces/MigColorScheme;->DbD()I
+
+    move-result v0
+
+    new-instance v5, LX/6hV;
+
+    invoke-direct {v5, v0}, LX/6hV;-><init>(I)V
+
+    invoke-static {}, LX/2LC;->A0V()J
+
+    move-result-wide v0
+
+    invoke-static {v7, v0, v1}, LX/OYf;->A03(LX/PTC;J)I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    invoke-virtual {v5, v0}, LX/6hV;->GT4(F)V
+
+    sget-object v15, LX/2LP;->A02:LX/2LP;
+
+    invoke-static/range {v20 .. v20}, LX/2Zk;->A03(LX/1Yw;)LX/1Yw;
+
+    move-result-object v5
+
+    invoke-static {}, LX/2LC;->A0A()J
+
+    move-result-wide v0
+
+    invoke-static {v5, v0, v1}, LX/Bad;->A0T(LX/1Yw;J)LX/1Yw;
+
+    move-result-object v5
+
+    sget-object v0, LX/2ZY;->A04:LX/2ZY;
+
+    invoke-static {v0}, LX/1Z2;->A06(LX/2ZY;)LX/1Z2;
+
+    move-result-object v1
+
+    invoke-static {v0}, LX/1Z2;->A06(LX/2ZY;)LX/1Z2;
+
+    move-result-object v0
+
+    invoke-static {v5, v1, v0}, LX/2Ke;->A0d(LX/1Yw;LX/1Z2;LX/1Z2;)LX/1Yw;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/2Zk;->A07(LX/1Yw;)LX/1Yw;
+
+    move-result-object v9
+
+    invoke-static {}, LX/001;->A11()Ljava/util/ArrayList;
+
+    move-result-object v5
+
+    iget-object v0, v7, LX/2KW;->A0E:LX/1Wa;
+
+    invoke-static {v0}, LX/4fK;->A08(LX/1Wa;)LX/4fL;
+
+    move-result-object v7
+
+    invoke-virtual {v7, v8}, LX/4fL;->A2A(Lcom/facebook/auth/usersession/FbUserSession;)V
+
+    sget-object v0, LX/1qG;->A0o:LX/1qG;
+
+    invoke-virtual {v7, v0}, LX/4fL;->A2B(LX/1qG;)V
+
+    invoke-virtual {v7}, LX/4fL;->A29()V
+
+    sget-object v0, LX/1pM;->A0D:LX/1pM;
+
+    invoke-virtual {v7, v0}, LX/4fL;->A2F(LX/kzS;)V
+
+    const v0, 0x7f14261a
+
+    invoke-virtual {v7, v0}, LX/3G4;->A11(I)V
+
+    invoke-virtual {v7, v6}, LX/4fL;->A2G(Lcom/facebook/mig/scheme/interfaces/MigColorScheme;)V
+
+    const/16 v0, 0x5a
+
+    new-instance v1, LX/VRD;
+
+    invoke-direct {v1, v4, v0}, LX/VRD;-><init>(Ljava/lang/Object;I)V
+
+    new-instance v0, LX/2Lz;
+
+    invoke-direct {v0, v10, v10, v1}, LX/2Lz;-><init>(LX/1Wa;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V
+
+    invoke-virtual {v7, v0}, LX/4fL;->A2D(LX/3E7;)V
+
+    invoke-static {v7, v5}, LX/Bac;->A1V(LX/4fL;Ljava/util/AbstractCollection;)V
+
+    new-instance v8, LX/2LR;
+
+    move-object v11, v10
+
+    move-object v13, v10
+
+    move-object v14, v10
+
+    move-object/from16 v16, v10
+
+    move-object/from16 v17, v10
+
+    move-object/from16 v18, v5
+
+    move/from16 v19, v3
+
+    invoke-direct/range {v8 .. v19}, LX/2LR;-><init>(LX/1Yw;LX/1Z2;LX/1Z2;LX/1Z2;LX/2LQ;LX/2LQ;LX/2LP;LX/4w8;Ljava/lang/String;Ljava/util/List;Z)V
+
+    invoke-virtual {v2, v8}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    new-instance v19, LX/2Ky;
+
+    move-object/from16 v21, v10
+
+    move-object/from16 v22, v10
+
+    move-object/from16 v23, v10
+
+    move-object/from16 v24, v10
+
+    move-object/from16 v25, v10
+
+    move-object/from16 v26, v10
+
+    move-object/from16 v27, v10
+
+    move-object/from16 v28, v2
+
+    move/from16 v29, v3
+
+    invoke-direct/range {v19 .. v29}, LX/2Ky;-><init>(LX/1Yw;LX/1Z2;LX/1Z2;LX/2LQ;LX/2LQ;LX/2LP;LX/4w8;Ljava/lang/String;Ljava/util/List;Z)V
+
+    return-object v19
+.end method

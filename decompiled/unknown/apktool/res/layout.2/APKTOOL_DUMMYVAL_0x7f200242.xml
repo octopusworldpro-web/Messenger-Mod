@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:uib="http://schemas.android.com/apk/res-auto">
+    <ProgressBar android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b088d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    <com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b088e" android:background="@drawable.3/guided_action_background" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b088c" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" uib:APKTOOL_DUMMYVAL_0x7f0406e5="?APKTOOL_DUMMYVAL_0x7f040473" />
+        <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0890" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_toRightOf="@id/APKTOOL_DUMMYVAL_0x7f0b088c" android:layout_alignParentTop="true" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/APKTOOL_DUMMYVAL_0x7f0b088c" style="@style.2/APKTOOL_DUMMYVAL_0x7f210377" />
+        <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b088f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_toRightOf="@id/APKTOOL_DUMMYVAL_0x7f0b088c" android:layout_below="@id/APKTOOL_DUMMYVAL_0x7f0b0890" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/APKTOOL_DUMMYVAL_0x7f0b088c" style="@style.2/APKTOOL_DUMMYVAL_0x7f210378" />
+    </com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>
+</merge>

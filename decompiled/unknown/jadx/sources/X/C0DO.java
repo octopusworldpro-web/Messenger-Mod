@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.0DO, reason: invalid class name */
+/* loaded from: classes.dex */
+public abstract class C0DO {
+    public static final C0DP A00 = new C0DP();
+}

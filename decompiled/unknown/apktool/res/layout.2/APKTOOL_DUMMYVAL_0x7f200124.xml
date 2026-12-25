@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04e2" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0029"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.widget.recyclerview.BetterRecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ff7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.widget.listview.EmptyListViewItem android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06a9" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.resources.ui.FbLinearLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b055b" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

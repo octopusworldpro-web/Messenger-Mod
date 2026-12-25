@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:layout_gravity="top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b138c" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200308" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" />
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200306" />
+    <com.facebook.resources.ui.FbFrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ViewStub android:layout_gravity="bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1494" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2002e9" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b1493" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0015" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <com.facebook.widget.OverlayLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b01ee" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fcb" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b26" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200307" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" />
+                <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b43" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </com.facebook.resources.ui.FbFrameLayout>
+            <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0559" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20013f" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </com.facebook.resources.ui.FbFrameLayout>
+</LinearLayout>

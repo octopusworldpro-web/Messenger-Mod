@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <HorizontalScrollView android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TableLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b11ed" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        </HorizontalScrollView>
+    </ScrollView>
+    <com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b11eb" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.facebook.resources.ui.FbButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Refresh Stats" android:onClick="refreshStats" />
+        <com.facebook.resources.ui.FbButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reset Stats" android:layout_alignParentRight="true" android:onClick="resetStats" />
+    </com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>
+</LinearLayout>

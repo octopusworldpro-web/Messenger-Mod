@@ -1,0 +1,97 @@
+package X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.3Wj, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes2.dex */
+public final class EnumC66013Wj {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ EnumC66013Wj[] A01;
+    public static final EnumC66013Wj A02;
+    public static final EnumC66013Wj A03;
+    public static final EnumC66013Wj A04;
+    public static final EnumC66013Wj A05;
+    public static final EnumC66013Wj A06;
+    public static final EnumC66013Wj A07;
+    public static final EnumC66013Wj A08;
+    public static final EnumC66013Wj A09;
+    public static final EnumC66013Wj A0A;
+    public static final EnumC66013Wj A0B;
+    public static final EnumC66013Wj A0C;
+    public static final EnumC66013Wj A0D;
+    public static final EnumC66013Wj A0E;
+    public static final EnumC66013Wj A0F;
+    public static final EnumC66013Wj A0G;
+    public final String serverValue;
+
+    static {
+        EnumC66013Wj enumC66013Wj = new EnumC66013Wj("UNSET_OR_UNRECOGNIZED_ENUM_VALUE", 0, "UNSET_OR_UNRECOGNIZED_ENUM_VALUE");
+        A0G = enumC66013Wj;
+        EnumC66013Wj enumC66013Wj2 = new EnumC66013Wj("AP_PLUS_MESSAGING_REACHABLE_TEXT_ONLY_AND_BANNER", 1, "AP_PLUS_MESSAGING_REACHABLE_TEXT_ONLY_AND_BANNER");
+        EnumC66013Wj enumC66013Wj3 = new EnumC66013Wj("AP_PLUS_MESSAGING_TO_USER_UNREACHABLE_CONTACT_SAFETY", 2, "AP_PLUS_MESSAGING_TO_USER_UNREACHABLE_CONTACT_SAFETY");
+        EnumC66013Wj enumC66013Wj4 = new EnumC66013Wj("AP_PLUS_MESSAGING_UNREACHABLE_ABUSE_POLICY_VIOLATION", 3, "AP_PLUS_MESSAGING_UNREACHABLE_ABUSE_POLICY_VIOLATION");
+        EnumC66013Wj enumC66013Wj5 = new EnumC66013Wj("AP_PLUS_MESSAGING_UNREACHABLE_BLOCK_COMPOSER", 4, "AP_PLUS_MESSAGING_UNREACHABLE_BLOCK_COMPOSER");
+        EnumC66013Wj enumC66013Wj6 = new EnumC66013Wj("AP_PLUS_MESSAGING_UNREACHABLE_CONTACT_SAFETY", 5, "AP_PLUS_MESSAGING_UNREACHABLE_CONTACT_SAFETY");
+        EnumC66013Wj enumC66013Wj7 = new EnumC66013Wj("AP_PLUS_MESSAGING_UNREACHABLE_REQUEST_LIMIT_REACHED", 6, "AP_PLUS_MESSAGING_UNREACHABLE_REQUEST_LIMIT_REACHED");
+        EnumC66013Wj enumC66013Wj8 = new EnumC66013Wj("AP_PLUS_MESSAGING_UNREACHABLE_USER", 7, "AP_PLUS_MESSAGING_UNREACHABLE_USER");
+        EnumC66013Wj enumC66013Wj9 = new EnumC66013Wj("REACHABLE", 8, "REACHABLE");
+        A02 = enumC66013Wj9;
+        EnumC66013Wj enumC66013Wj10 = new EnumC66013Wj("REACHABLE_INVITE_BANNER", 9, "REACHABLE_INVITE_BANNER");
+        A03 = enumC66013Wj10;
+        EnumC66013Wj enumC66013Wj11 = new EnumC66013Wj("REACHABLE_INVITE_MODEL_TEXT_ONLY", 10, "REACHABLE_INVITE_MODEL_TEXT_ONLY");
+        A04 = enumC66013Wj11;
+        EnumC66013Wj enumC66013Wj12 = new EnumC66013Wj("REACHABLE_INVITE_MODEL_TEXT_ONLY_AND_BANNER", 11, "REACHABLE_INVITE_MODEL_TEXT_ONLY_AND_BANNER");
+        A05 = enumC66013Wj12;
+        EnumC66013Wj enumC66013Wj13 = new EnumC66013Wj("UNREACHABLE_ADULT_TYPE", 12, "UNREACHABLE_ADULT_TYPE");
+        A06 = enumC66013Wj13;
+        EnumC66013Wj enumC66013Wj14 = new EnumC66013Wj("UNREACHABLE_FROM_R_RATED_ACCOUNT_INTERACTION", 13, "UNREACHABLE_FROM_R_RATED_ACCOUNT_INTERACTION");
+        EnumC66013Wj enumC66013Wj15 = new EnumC66013Wj("UNREACHABLE_INTEROP_THIRD_PARTY_APP_NOT_SUPPORTED", 14, "UNREACHABLE_INTEROP_THIRD_PARTY_APP_NOT_SUPPORTED");
+        A07 = enumC66013Wj15;
+        EnumC66013Wj enumC66013Wj16 = new EnumC66013Wj("UNREACHABLE_INTEROP_THIRD_PARTY_USER", 15, "UNREACHABLE_INTEROP_THIRD_PARTY_USER");
+        A08 = enumC66013Wj16;
+        EnumC66013Wj enumC66013Wj17 = new EnumC66013Wj("UNREACHABLE_INTEROP_USER_OPT_OUT", 16, "UNREACHABLE_INTEROP_USER_OPT_OUT");
+        A09 = enumC66013Wj17;
+        EnumC66013Wj enumC66013Wj18 = new EnumC66013Wj("UNREACHABLE_INTEROP_USER_REMOVED_THIRD_PARTY_APP", 17, "UNREACHABLE_INTEROP_USER_REMOVED_THIRD_PARTY_APP");
+        A0A = enumC66013Wj18;
+        EnumC66013Wj enumC66013Wj19 = new EnumC66013Wj("UNREACHABLE_INVITE_BLOCK", 18, "UNREACHABLE_INVITE_BLOCK");
+        A0B = enumC66013Wj19;
+        EnumC66013Wj enumC66013Wj20 = new EnumC66013Wj("UNREACHABLE_INVITE_MODEL_BLOCK_COMPOSER", 19, "UNREACHABLE_INVITE_MODEL_BLOCK_COMPOSER");
+        A0C = enumC66013Wj20;
+        EnumC66013Wj enumC66013Wj21 = new EnumC66013Wj("UNREACHABLE_MR_LIMIT_BLOCK", 20, "UNREACHABLE_MR_LIMIT_BLOCK");
+        A0D = enumC66013Wj21;
+        EnumC66013Wj enumC66013Wj22 = new EnumC66013Wj("UNREACHABLE_MR_LIMIT_BLOCK_WITH_APPEAL", 21, "UNREACHABLE_MR_LIMIT_BLOCK_WITH_APPEAL");
+        EnumC66013Wj enumC66013Wj23 = new EnumC66013Wj("UNREACHABLE_NULL_INTEROP_USER", 22, "UNREACHABLE_NULL_INTEROP_USER");
+        EnumC66013Wj enumC66013Wj24 = new EnumC66013Wj("UNREACHABLE_RS_UPSELL_ELIGIBLE", 23, "UNREACHABLE_RS_UPSELL_ELIGIBLE");
+        A0E = enumC66013Wj24;
+        EnumC66013Wj enumC66013Wj25 = new EnumC66013Wj("UNREACHABLE_R_ACCOUNT_PREDICTED_TEEN_INTERACTION", 24, "UNREACHABLE_R_ACCOUNT_PREDICTED_TEEN_INTERACTION");
+        EnumC66013Wj enumC66013Wj26 = new EnumC66013Wj("UNREACHABLE_R_ACCOUNT_TEEN_INTERACTION", 25, "UNREACHABLE_R_ACCOUNT_TEEN_INTERACTION");
+        EnumC66013Wj enumC66013Wj27 = new EnumC66013Wj("UNREACHABLE_R_RATED_ACCOUNT_INTERACTION", 26, "UNREACHABLE_R_RATED_ACCOUNT_INTERACTION");
+        EnumC66013Wj enumC66013Wj28 = new EnumC66013Wj("UNREACHABLE_TO_R_RATED_ACCOUNT_INTERACTION", 27, "UNREACHABLE_TO_R_RATED_ACCOUNT_INTERACTION");
+        EnumC66013Wj enumC66013Wj29 = new EnumC66013Wj("UNREACHABLE_USER_TYPE", 28, "UNREACHABLE_USER_TYPE");
+        A0F = enumC66013Wj29;
+        EnumC66013Wj[] enumC66013WjArr = new EnumC66013Wj[29];
+        System.arraycopy(new EnumC66013Wj[]{enumC66013Wj, enumC66013Wj2, enumC66013Wj3, enumC66013Wj4, enumC66013Wj5, enumC66013Wj6, enumC66013Wj7, enumC66013Wj8, enumC66013Wj9, enumC66013Wj10, enumC66013Wj11, enumC66013Wj12, enumC66013Wj13, enumC66013Wj14, enumC66013Wj15, enumC66013Wj16, enumC66013Wj17, enumC66013Wj18, enumC66013Wj19, enumC66013Wj20, enumC66013Wj21, enumC66013Wj22, enumC66013Wj23, enumC66013Wj24, enumC66013Wj25, enumC66013Wj26, enumC66013Wj27}, 0, enumC66013WjArr, 0, 27);
+        System.arraycopy(new EnumC66013Wj[]{enumC66013Wj28, enumC66013Wj29}, 0, enumC66013WjArr, 27, 2);
+        A01 = enumC66013WjArr;
+        A00 = C3BA.A00(enumC66013WjArr);
+    }
+
+    public EnumC66013Wj(String str, int i, String str2) {
+        this.serverValue = str2;
+    }
+
+    public static EnumC66013Wj valueOf(String str) {
+        return (EnumC66013Wj) Enum.valueOf(EnumC66013Wj.class, str);
+    }
+
+    public static EnumC66013Wj[] values() {
+        return (EnumC66013Wj[]) A01.clone();
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return this.serverValue;
+    }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:background="@color.2/APKTOOL_DUMMYVAL_0x7f19012c" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e96" android:layout_width="fill_parent" android:layout_height="fill_parent" app:APKTOOL_DUMMYVAL_0x7f04004a="APKTOOL_DUMMYVAL_0x7f0b078f" />
+    <com.facebook.messaging.widget.toolbar.ThemeCompatToolbar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b07fd" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f19004b" android:layout_width="fill_parent" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f040d39="@style.2/APKTOOL_DUMMYVAL_0x7f210179" />
+</com.facebook.resources.ui.FbFrameLayout>

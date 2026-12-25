@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0896" android:height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:drawable="@drawable.2/messenger_icons_phone_end_32" />
+</layer-list>

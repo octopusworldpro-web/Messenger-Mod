@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04a8" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:src="@drawable/no_connection_connect_icon" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0059" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900da" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06d2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@null" />
+        <com.facebook.fbui.widget.text.ImageWithTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0073" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900d9" android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:drawablePadding="6.0dip" app:APKTOOL_DUMMYVAL_0x7f0402cc="@drawable/no_connection_retry_icon" />
+    </LinearLayout>
+</ScrollView>

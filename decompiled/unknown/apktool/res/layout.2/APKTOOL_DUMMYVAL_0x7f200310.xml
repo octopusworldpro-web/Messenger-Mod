@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b55" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" />
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b56" android:clickable="true" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b57" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.messaging.reactions.FastMessageReactionsPanelView android:layout_gravity="center" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b070e" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.0" android:translationY="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.DigitEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0448" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102ec" />
+    <com.facebook.resources.ui.DigitEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0449" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102ec" />
+    <com.facebook.resources.ui.DigitEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b044a" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102ec" />
+    <com.facebook.resources.ui.DigitEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b044b" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102ec" />
+    <com.facebook.resources.ui.DigitEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b044c" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102ec" />
+    <com.facebook.resources.ui.DigitEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b044d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102ec" />
+    <com.facebook.resources.ui.DigitEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b044e" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102ec" />
+    <com.facebook.resources.ui.DigitEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b044f" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f2102ec" />
+</LinearLayout>

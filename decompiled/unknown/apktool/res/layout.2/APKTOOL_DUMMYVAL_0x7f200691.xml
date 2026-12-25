@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1107" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1103" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005c8" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000a" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000a" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1104" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005c9" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" />
+    <com.facebook.litho.LithoView android:layout_gravity="bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0683" android:visibility="gone" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" />
+    <ViewStub android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09ab" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005c6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:alpha="0.0" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1475" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2004d5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05a7" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200155" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003d" />
+</com.facebook.resources.ui.FbFrameLayout>

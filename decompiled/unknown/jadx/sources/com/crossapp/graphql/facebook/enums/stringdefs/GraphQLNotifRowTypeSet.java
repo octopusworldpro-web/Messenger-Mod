@@ -1,0 +1,13 @@
+package com.crossapp.graphql.facebook.enums.stringdefs;
+
+import X.AbstractC45140MnK;
+import java.util.Set;
+
+/* loaded from: classes3.dex */
+public final class GraphQLNotifRowTypeSet {
+    public static final Set A00 = AbstractC45140MnK.A05("AD", "AYMT_PAGES_IG_NOTIFICATION", "BLOKS", "BUCKET_HEADER", "CACHED", "CATEGORY", "CUSTOMIZED_WIDGET", "DATING_WIDGET", "DEBUG_INVALIDATION", "EMPTY_STATE_WIDGET", "EVENTS_YML_WIDGET", "EXPLORE_WIDGET", "FOLDER", "HORIZON_INBOX", "IG_NOTIFICATION", "JEWEL_TRAY", "MARKETPLACE_WIDGET", "MEDIA_WIDGET_ROW", "MESSSAGES", "NOTIFICATION", "NT_VIEW", "PUSH", "PYMK", "REELS_WIDGET", "SEARCH_WIDGET", "SEE_PREVIOUS_BUTTON", "TIMELINE", "WATCH_WIDGET_CONTENT", "WIDGET", "WIDGET_FEED_CONTENT", "WIDGET_HEADER", "WORK_MORE_NULL_STATE", "WORK_PRIORITY_NULL_STATE", "XFAM_NOTIFICATION");
+
+    public static final Set getSet() {
+        return A00;
+    }
+}

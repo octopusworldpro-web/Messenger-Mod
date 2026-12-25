@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <com.facebook.resources.ui.FbFrameLayout android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05ab" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:importantForAccessibility="yes" android:layout_marginEnd="8.0dip">
+            <com.facebook.resources.ui.FbTextView android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f19012a" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05ae" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@null" android:drawablePadding="2.0dip" android:textAllCaps="false" />
+        </com.facebook.resources.ui.FbFrameLayout>
+        <com.facebook.resources.ui.FbFrameLayout android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b010b" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dip">
+            <com.facebook.resources.ui.FbTextView android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f19012a" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b010e" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@null" android:drawablePadding="2.0dip" android:textAllCaps="false" />
+        </com.facebook.resources.ui.FbFrameLayout>
+    </LinearLayout>
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0029"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b092f" android:duplicateParentState="true" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.widget.text.BetterTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0611" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" style="?APKTOOL_DUMMYVAL_0x7f0400e3" />
+        <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b09c1" android:visibility="gone" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f0400df" />
+    </LinearLayout>
+</com.facebook.widget.CustomLinearLayout>

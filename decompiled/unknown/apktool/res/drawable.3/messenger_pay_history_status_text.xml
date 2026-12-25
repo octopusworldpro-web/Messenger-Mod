@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <item android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190341" fb:APKTOOL_DUMMYVAL_0x7f040c0d="false" fb:APKTOOL_DUMMYVAL_0x7f040c0e="true" fb:APKTOOL_DUMMYVAL_0x7f040c0f="false" />
+    <item android:color="@color.2/APKTOOL_DUMMYVAL_0x7f19002e" fb:APKTOOL_DUMMYVAL_0x7f040c0d="false" fb:APKTOOL_DUMMYVAL_0x7f040c0e="false" fb:APKTOOL_DUMMYVAL_0x7f040c0f="true" />
+    <item android:color="@color.2/APKTOOL_DUMMYVAL_0x7f19002e" fb:APKTOOL_DUMMYVAL_0x7f040c0d="true" fb:APKTOOL_DUMMYVAL_0x7f040c0e="false" fb:APKTOOL_DUMMYVAL_0x7f040c0f="false" />
+    <item android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190341" />
+</selector>

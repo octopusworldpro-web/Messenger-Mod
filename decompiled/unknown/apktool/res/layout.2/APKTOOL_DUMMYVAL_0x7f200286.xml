@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1229" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="140.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.messaging.photos.editing.widget.LayerEditText android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:textColorHint="@color.2/APKTOOL_DUMMYVAL_0x7f1901b4" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c0e" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:hint="@null" android:shadowColor="@color.2/APKTOOL_DUMMYVAL_0x7f19002f" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="3.0" android:inputType="textCapSentences|textMultiLine" android:imeOptions="actionNext" />
+    <com.facebook.widget.PillFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d7c" android:layout_width="240.0dip" android:layout_height="72.0dip">
+        <com.facebook.widget.CustomLinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.facebook.messaging.photos.editing.widget.LayerEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c0c" android:layout_width="0.0dip" android:layout_height="fill_parent" android:hint="@null" android:layout_weight="1.0" android:imeOptions="actionNext" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101a1" />
+            <View android:background="#ffb9cad2" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+            <com.facebook.messaging.photos.editing.widget.LayerEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c0d" android:layout_width="0.0dip" android:layout_height="fill_parent" android:hint="@null" android:layout_weight="1.0" android:imeOptions="actionDone" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101a1" />
+        </com.facebook.widget.CustomLinearLayout>
+    </com.facebook.widget.PillFrameLayout>
+</com.facebook.widget.CustomLinearLayout>

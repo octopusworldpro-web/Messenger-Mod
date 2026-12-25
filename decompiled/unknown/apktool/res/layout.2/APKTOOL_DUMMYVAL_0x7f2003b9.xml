@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:layout_gravity="center_vertical" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.resources.ui.FbView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b134c" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.messaging.montage.widget.tile.MontageTileView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1351" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.resources.ui.FbLinearLayout android:gravity="bottom|center" android:layout_gravity="bottom|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0053">
+            <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06f7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.2/fb_ic_eye_filled_16" android:scaleType="center" android:paddingEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" app:APKTOOL_DUMMYVAL_0x7f0406e5="@color.2/APKTOOL_DUMMYVAL_0x7f190068" />
+            <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b149c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="@color.2/APKTOOL_DUMMYVAL_0x7f19012f" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="8.0" app:APKTOOL_DUMMYVAL_0x7f040363="APKTOOL_DUMMYVAL_0x7f0b102e" app:APKTOOL_DUMMYVAL_0x7f040364="APKTOOL_DUMMYVAL_0x7f0b0b2f" />
+        </com.facebook.resources.ui.FbLinearLayout>
+    </com.facebook.resources.ui.FbFrameLayout>
+</com.facebook.resources.ui.FbFrameLayout>

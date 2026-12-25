@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUMMYVAL_0x7f150009" parent="@style.2/APKTOOL_DUMMYVAL_0x7f210432">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowSplashScreenBackground">@android:color/black</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f04075a">@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0037</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f04075b">48.0dip</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f04075c">16.0dip</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f04075d">16.0dip</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f04075e">12.0dip</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f040c15">0.0dip</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f15000a" parent="@style.2/APKTOOL_DUMMYVAL_0x7f2102d5">
+        <item name="android:windowSplashScreenBackground">@color/APKTOOL_DUMMYVAL_0x7f060013</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable.3/msgr_splash_screen_logo_animated</item>
+        <item name="android:windowSplashScreenAnimationDuration">1</item>
+        <item name="android:windowSplashScreenBrandingImage">@drawable.3/msgr_splash_screen_branding_logo_padded</item>
+    </style>
+</resources>

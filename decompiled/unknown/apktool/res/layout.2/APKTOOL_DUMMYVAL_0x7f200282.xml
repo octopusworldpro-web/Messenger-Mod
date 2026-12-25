@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190004" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b01d1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true" />
+    <com.facebook.widget.RoundedCornersFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1042" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d1c" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </com.facebook.widget.RoundedCornersFrameLayout>
+</com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>

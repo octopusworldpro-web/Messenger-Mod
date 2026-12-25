@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.widget.FbImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fe1" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0027" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0027" android:src="@drawable.3/reset_button_background" android:importantForAccessibility="no" />
+    <com.facebook.widget.FbImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fe2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.4/msgr_ic_effects_home_btn" android:alpha="0.0" android:importantForAccessibility="no" />
+</merge>

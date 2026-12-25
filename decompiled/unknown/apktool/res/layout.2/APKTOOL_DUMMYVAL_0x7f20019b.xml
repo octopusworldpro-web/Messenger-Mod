@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.facebook.resources.ui.FbButton android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00be" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f19012a" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b00ca" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@null" android:drawablePadding="10.0dip" android:textAllCaps="false" />
+        <Space android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+</merge>

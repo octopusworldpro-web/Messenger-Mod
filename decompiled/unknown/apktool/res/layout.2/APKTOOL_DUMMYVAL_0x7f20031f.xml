@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b8a" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20054f" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0f5e" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b89" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b8e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b8b" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b8d" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.facebook.widget.CustomViewPager android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b8f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.facebook.widget.CustomLinearLayout>
+    </com.facebook.resources.ui.FbFrameLayout>
+</com.facebook.widget.CustomLinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true">
+        <com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b146a" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.facebook.resources.ui.FbView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1477" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <com.facebook.widget.FbImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1002" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="24.0dip" android:layout_centerVertical="true" android:layout_marginEnd="24.0dip" android:layout_toStartOf="@id/APKTOOL_DUMMYVAL_0x7f0b03c0" />
+                <com.facebook.widget.FbImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03c0" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+                <com.facebook.widget.FbImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b116d" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="24.0dip" android:layout_centerVertical="true" android:layout_marginStart="24.0dip" android:layout_toEndOf="@id/APKTOOL_DUMMYVAL_0x7f0b03c0" />
+            </com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>
+            <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <com.facebook.resources.ui.FbView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10e6" android:layout_width="fill_parent" android:layout_height="100.0dip" />
+            </com.facebook.resources.ui.FbLinearLayout>
+            <com.facebook.resources.ui.FbLinearLayout android:gravity="center" android:orientation="horizontal" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_alignParentBottom="true">
+                <com.facebook.widget.FbImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ed4" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0685" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <SeekBar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10e3" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxHeight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:progressDrawable="@drawable.3/orca_white_seek_bar" android:minHeight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:thumb="@drawable.3/seek_bar_scrubber" android:thumbOffset="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_weight="1.0" />
+                <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fc0" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <com.facebook.widget.FbImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0cb5" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </com.facebook.resources.ui.FbLinearLayout>
+        </com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>
+    </com.facebook.resources.ui.FbFrameLayout>
+</merge>

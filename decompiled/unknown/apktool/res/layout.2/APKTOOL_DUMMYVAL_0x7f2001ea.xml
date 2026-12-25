@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.PillFrameLayout android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b074c" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0023" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0029" android:elevation="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2001e7" />
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2001e8" />
+</com.facebook.widget.PillFrameLayout>

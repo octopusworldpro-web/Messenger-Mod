@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.browser.lite.chrome.widgets.menu.lite.LEMenuItemTopItemView android:layout_gravity="center_vertical" android:orientation="horizontal" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e4"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0854" android:src="@drawable.2/fb_ic_arrow_right_outline_24" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e3" />
+    <ImageButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02de" android:src="@drawable.2/fb_ic_refresh_right_outline_24" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e3" />
+    <ImageButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02e6" android:src="@drawable.2/fb_ic_share_outline_24" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e3" />
+    <ImageButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02e5" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e3" />
+</com.facebook.browser.lite.chrome.widgets.menu.lite.LEMenuItemTopItemView>

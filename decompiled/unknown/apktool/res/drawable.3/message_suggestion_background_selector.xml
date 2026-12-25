@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="#66999999"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <stroke android:width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002e" android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190068" />
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190068" />
+            <corners android:radius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000a" />
+        </shape>
+    </item>
+    <item android:id="@android:id/mask">
+        <shape>
+            <stroke android:width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002e" android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190238" />
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190068" />
+            <corners android:radius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000a" />
+        </shape>
+    </item>
+</ripple>

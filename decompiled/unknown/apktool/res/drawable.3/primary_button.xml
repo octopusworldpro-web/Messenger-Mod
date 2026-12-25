@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00d2" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00d2" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190204" />
+    <corners android:radius="15.0dip" />
+</shape>

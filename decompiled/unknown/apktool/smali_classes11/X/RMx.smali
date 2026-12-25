@@ -1,0 +1,35 @@
+.class public final LX/RMx;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:Ljava/lang/Integer;
+
+.field public static final synthetic A01:LX/RMx;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/RMx;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/RMx;->A01:LX/RMx;
+
+    sget-object v0, LX/0PC;->A00:Ljava/lang/Integer;
+
+    sput-object v0, LX/RMx;->A00:Ljava/lang/Integer;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

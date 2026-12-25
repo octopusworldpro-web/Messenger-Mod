@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.5Ld, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes3.dex */
+public interface InterfaceC105495Ld extends InterfaceC87874aG {
+    InterfaceC105485Lc BvR();
+}

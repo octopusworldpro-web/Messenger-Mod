@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.user.tiles.UserTileView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1432" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a005b" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a005b" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" fb:APKTOOL_DUMMYVAL_0x7f04007a="true" fb:APKTOOL_DUMMYVAL_0x7f040d18="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a005b" />
+    <com.facebook.resources.ui.FbTextView android:textSize="16.0sp" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b42" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f24" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" />
+        <com.facebook.fbui.widget.glyph.GlyphButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b040e" android:background="?APKTOOL_DUMMYVAL_0x7f040b66" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:visibility="gone" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:src="@drawable.4/msgr_ic_close" android:contentDescription="@null" fb:APKTOOL_DUMMYVAL_0x7f0406e5="#ffcccccc" />
+    </FrameLayout>
+</merge>

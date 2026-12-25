@@ -1,0 +1,30 @@
+package com.facebook.messaging.notify.plugins.suppression.newmessage.oldnotification;
+
+import X.C13Y;
+import X.C27291bU;
+import X.C57742wP;
+import X.C65054Vlt;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.messaging.notify.type.MessagingNotification;
+
+/* loaded from: classes5.dex */
+public final class NewMessageNotificationOldMessageSuppressionHandlerImpl {
+    public final FbUserSession A00;
+    public final C13Y A01;
+    public final C13Y A02;
+    public final C13Y A03;
+    public final MessagingNotification A04;
+    public final C27291bU A05;
+
+    public NewMessageNotificationOldMessageSuppressionHandlerImpl(FbUserSession fbUserSession, MessagingNotification messagingNotification, C27291bU c27291bU) {
+        C65054Vlt.A17(fbUserSession, 0);
+        C65054Vlt.A17(messagingNotification, 1);
+        C65054Vlt.A17(c27291bU, 2);
+        this.A00 = fbUserSession;
+        this.A04 = messagingNotification;
+        this.A05 = c27291bU;
+        this.A02 = new C57742wP(33085);
+        this.A03 = new C57742wP(16942);
+        this.A01 = new C57742wP(114753);
+    }
+}

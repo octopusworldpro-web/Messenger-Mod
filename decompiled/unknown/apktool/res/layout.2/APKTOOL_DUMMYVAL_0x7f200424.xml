@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.FbSwipeRefreshLayout android:enabled="false" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d0b" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.widget.text.BetterTextView android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d16" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@null" />
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d15" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d19" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d1b" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ProgressBar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d18" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</com.facebook.widget.FbSwipeRefreshLayout>

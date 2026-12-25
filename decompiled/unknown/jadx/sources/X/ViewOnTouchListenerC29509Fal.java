@@ -1,0 +1,31 @@
+package X;
+
+import android.view.MotionEvent;
+import android.view.View;
+
+/* renamed from: X.Fal, reason: case insensitive filesystem */
+/* loaded from: classes7.dex */
+public final class ViewOnTouchListenerC29509Fal implements View.OnTouchListener {
+    public Runnable A00;
+    public float A01;
+    public float A02;
+
+    @Override // android.view.View.OnTouchListener
+    public boolean onTouch(View view, MotionEvent motionEvent) {
+        boolean A1V = AbstractC213719y.A1V(view, motionEvent);
+        if (view.getScrollY() <= 10) {
+            int action = motionEvent.getAction();
+            if (action == 0) {
+                this.A01 = motionEvent.getX();
+                this.A02 = motionEvent.getY();
+                return A1V;
+            }
+            if (action == 2 && motionEvent.getY() - this.A02 >= 10.0f) {
+                if (((float) Math.abs(motionEvent.getX() - this.A01)) * 2.0f < ((float) Math.abs(motionEvent.getY() - this.A02))) {
+                    this.A00.run();
+                }
+            }
+        }
+        return A1V;
+    }
+}

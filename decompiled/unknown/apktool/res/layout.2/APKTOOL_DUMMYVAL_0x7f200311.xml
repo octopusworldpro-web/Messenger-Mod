@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.fbui.widget.text.ImageWithTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001d" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190244" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b58" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" app:APKTOOL_DUMMYVAL_0x7f0402d0="APKTOOL_DUMMYVAL_0x7f0b11d4" app:APKTOOL_DUMMYVAL_0x7f040363="APKTOOL_DUMMYVAL_0x7f0b102e" app:APKTOOL_DUMMYVAL_0x7f040364="APKTOOL_DUMMYVAL_0x7f0b0b2f" />
+    <com.facebook.widget.FbImageView android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b54" android:background="@drawable.3/message_reactions_reactions_view_background" android:clickable="true" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_height="fill_parent" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:scaleType="center" android:cropToPadding="false" android:contentDescription="@null" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" />
+</merge>

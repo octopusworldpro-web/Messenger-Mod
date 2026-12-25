@@ -1,0 +1,133 @@
+package X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.Ns8, reason: case insensitive filesystem */
+/* loaded from: classes10.dex */
+public final class EnumC47751Ns8 {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ EnumC47751Ns8[] A01;
+    public static final EnumC47751Ns8 A02;
+    public final String serverValue;
+
+    static {
+        EnumC47751Ns8 A002 = A00("UNSET_OR_UNRECOGNIZED_ENUM_VALUE", 0);
+        A02 = A002;
+        EnumC47751Ns8 A003 = A00("AI_LOOKUP", 1);
+        EnumC47751Ns8 A004 = A00("AI_STICKERS", 2);
+        EnumC47751Ns8 A005 = A00("AI_TASK_SUMMARY", 3);
+        EnumC47751Ns8 A006 = A00("ANALYZE_MESSAGES", 4);
+        EnumC47751Ns8 A007 = A00("CATCH_UP", 5);
+        EnumC47751Ns8 A008 = A00("CHAT_THEME", 6);
+        EnumC47751Ns8 A009 = A00("CONTEXTUAL_SCHEDULED_SEND", 7);
+        EnumC47751Ns8 A0010 = A00("DELEGATE_TASKS", 8);
+        EnumC47751Ns8 A0011 = A00("DYNAMIC_AI_THEMES", 9);
+        EnumC47751Ns8 A0012 = A00("EDIT_USER_IMAGE", 10);
+        EnumC47751Ns8 A0013 = A00("ENTITY_CARDS", 11);
+        EnumC47751Ns8 A0014 = A00("ENTITY_SUGGESTED_PROMPTS", 12);
+        EnumC47751Ns8 A0015 = A00("EVENT_SCHEDULED_SEND", 13);
+        EnumC47751Ns8 A0016 = A00("FIND_A_TIME", 14);
+        EnumC47751Ns8 A0017 = A00("FIND_IMPORTANT_INFO", 15);
+        EnumC47751Ns8 A0018 = A00("GET_INFO", 16);
+        EnumC47751Ns8 A0019 = A00("GREETING_CARD", 17);
+        EnumC47751Ns8 A0020 = A00("GROUP_CHAT_RESTARTER", 18);
+        EnumC47751Ns8 A0021 = A00("IMAGINE", 19);
+        EnumC47751Ns8 A0022 = A00("IMAGINE_THIS", 20);
+        EnumC47751Ns8 A0023 = A00("INTENT_DETECTOR", 21);
+        EnumC47751Ns8 A0024 = A00("JUST_FOR_US", 22);
+        EnumC47751Ns8 A0025 = A00("LENSES_LISTS_CREATION", 23);
+        EnumC47751Ns8 A0026 = A00("LENSES_TODO_UPDATES", 24);
+        EnumC47751Ns8 A0027 = A00("MAGIC_ANSWER", 25);
+        EnumC47751Ns8 A0028 = A00("MAGIC_LISTS", 26);
+        EnumC47751Ns8 A0029 = A00("MAGIC_MEME", 27);
+        EnumC47751Ns8 A0030 = A00("MAGIC_PROMPT", 28);
+        EnumC47751Ns8 A0031 = A00("MESSAGE_REPLY", 29);
+        EnumC47751Ns8 A0032 = A00("META_AI", 30);
+        EnumC47751Ns8 A0033 = A00("META_AI_GIFS", 31);
+        EnumC47751Ns8 A0034 = A00("META_AI_POLL", 32);
+        EnumC47751Ns8 A0035 = A00("META_AI_TITLE", 33);
+        EnumC47751Ns8 A0036 = A00("MIRROR_AND_REFLECT_IMAGE", 34);
+        EnumC47751Ns8 A0037 = A00("MIRROR_AND_REFLECT_MESSAGE", 35);
+        EnumC47751Ns8 A0038 = A00("MOOD_HOROSCOPE", 36);
+        EnumC47751Ns8 A0039 = A00("PERSONALITIES", 37);
+        EnumC47751Ns8 A0040 = A00("PICK_A_PLACE", 38);
+        EnumC47751Ns8 A0041 = A00("POETRY", 39);
+        EnumC47751Ns8 A0042 = A00("POLAR_BEAR", 40);
+        EnumC47751Ns8 A0043 = A00("PREDEFINED_PROMPTS_FOR_ENTITY", 41);
+        EnumC47751Ns8 A0044 = A00("PROBLEM_SOLVER", 42);
+        EnumC47751Ns8 A0045 = A00("REMINDER", 43);
+        EnumC47751Ns8 A0046 = A00("SHARE_A_JOKE", 44);
+        EnumC47751Ns8 A0047 = A00("SHORT_REPLIES", 45);
+        EnumC47751Ns8 A0048 = A00("SIDECHAT_SUGGESTED_PROMPTS", 46);
+        EnumC47751Ns8 A0049 = A00("STICKER", 47);
+        EnumC47751Ns8 A0050 = A00("SUGGESTED_ACTIONS", 48);
+        EnumC47751Ns8 A0051 = A00("SUGGESTED_MESSAGES_SCHEDULED_SEND", 49);
+        EnumC47751Ns8 A0052 = A00("SUGGESTED_PROMPTS_FOR_CHAT", 50);
+        EnumC47751Ns8 A0053 = A00("SUGGESTED_PROMPTS_FOR_ENTITY", 51);
+        EnumC47751Ns8 A0054 = A00("SUGGESTED_REPLIES", 52);
+        EnumC47751Ns8 A0055 = A00("SUGGESTED_REPLIES_FOR_CHAT", 53);
+        EnumC47751Ns8 A0056 = A00("SUGGESTED_SEARCH", 54);
+        EnumC47751Ns8 A0057 = A00("SUMMARIES", 55);
+        EnumC47751Ns8 A0058 = A00("SUMMARIZE", 56);
+        EnumC47751Ns8 A0059 = A00("TASKS", 57);
+        EnumC47751Ns8 A0060 = A00("THREAD_TOPICS_INFERENCE", 58);
+        EnumC47751Ns8 A0061 = A00("TRENDING_TOPICS", 59);
+        EnumC47751Ns8 A0062 = A00("USER_AVOIDED_TOPICS", 60);
+        EnumC47751Ns8 A0063 = A00("USER_BACKGROUND", 61);
+        EnumC47751Ns8 A0064 = A00("USER_BIO", 62);
+        EnumC47751Ns8 A0065 = A00("USER_COMMUNICATION_STYLE", 63);
+        EnumC47751Ns8 A0066 = A00("USER_EXAMPLE_DIALOGUES", 64);
+        EnumC47751Ns8 A0067 = A00("USER_FACTS_LIST", 65);
+        EnumC47751Ns8 A0068 = A00("USER_FAVORITES", 66);
+        EnumC47751Ns8 A0069 = A00("USER_GOALS", 67);
+        EnumC47751Ns8 A0070 = A00("USER_ICEBREAKER_PROMPTS", 68);
+        EnumC47751Ns8 A0071 = A00("USER_IDENTITY", 69);
+        EnumC47751Ns8 A0072 = A00("USER_INTERESTS", 70);
+        EnumC47751Ns8 A0073 = A00("USER_INTERVIEW_QUESTIONS", 71);
+        EnumC47751Ns8 A0074 = A00("USER_JOBS_TO_BE_DONE", 72);
+        EnumC47751Ns8 A0075 = A00("USER_KNOWLEDGE", 73);
+        EnumC47751Ns8 A0076 = A00("USER_MAJOR_LIFE_EVENTS", 74);
+        EnumC47751Ns8 A0077 = A00("USER_MEMORY_DYNAMIC", 75);
+        EnumC47751Ns8 A0078 = A00("USER_MEMORY_STATIC", 76);
+        EnumC47751Ns8 A0079 = A00("USER_PERSONA", 77);
+        EnumC47751Ns8 A0080 = A00("USER_PERSONALITY_TRAITS", 78);
+        EnumC47751Ns8 A0081 = A00("USER_PROFILE_UPDATE", 79);
+        EnumC47751Ns8 A0082 = A00("USER_RELATIONSHIPS", 80);
+        EnumC47751Ns8 A0083 = A00("USER_SOCIAL_GRAPH", 81);
+        EnumC47751Ns8 A0084 = A00("USER_STYLE_TRANSFER", 82);
+        EnumC47751Ns8 A0085 = A00("USER_TEXT_SPEAKING_STYLE", 83);
+        EnumC47751Ns8 A0086 = A00("USER_VIDEO_EMBODIMENT", 84);
+        EnumC47751Ns8 A0087 = A00("USER_WELCOME_MESSAGE", 85);
+        EnumC47751Ns8 A0088 = A00("USER_WELCOME_MESSAGES", 86);
+        EnumC47751Ns8[] enumC47751Ns8Arr = new EnumC47751Ns8[87];
+        System.arraycopy(new EnumC47751Ns8[]{A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023, A0024, A0025, A0026, A0027, A0028}, 0, enumC47751Ns8Arr, 0, 27);
+        System.arraycopy(new EnumC47751Ns8[]{A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050, A0051, A0052, A0053, A0054, A0055}, 0, enumC47751Ns8Arr, 27, 27);
+        System.arraycopy(new EnumC47751Ns8[]{A0056, A0057, A0058, A0059, A0060, A0061, A0062, A0063, A0064, A0065, A0066, A0067, A0068, A0069, A0070, A0071, A0072, A0073, A0074, A0075, A0076, A0077, A0078, A0079, A0080, A0081, A0082}, 0, enumC47751Ns8Arr, 54, 27);
+        System.arraycopy(new EnumC47751Ns8[]{A0083, A0084, A0085, A0086, A0087, A0088}, 0, enumC47751Ns8Arr, 81, 6);
+        A01 = enumC47751Ns8Arr;
+        A00 = C3BA.A00(enumC47751Ns8Arr);
+    }
+
+    public EnumC47751Ns8(String str, int i, String str2) {
+        this.serverValue = str2;
+    }
+
+    public static EnumC47751Ns8 A00(String str, int i) {
+        return new EnumC47751Ns8(str, i, str);
+    }
+
+    public static EnumC47751Ns8 valueOf(String str) {
+        return (EnumC47751Ns8) Enum.valueOf(EnumC47751Ns8.class, str);
+    }
+
+    public static EnumC47751Ns8[] values() {
+        return (EnumC47751Ns8[]) A01.clone();
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return this.serverValue;
+    }
+}

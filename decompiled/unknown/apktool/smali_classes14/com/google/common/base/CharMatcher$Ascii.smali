@@ -1,0 +1,58 @@
+.class public final Lcom/google/common/base/CharMatcher$Ascii;
+.super Lcom/google/common/base/CharMatcher$NamedFastMatcher;
+.source ""
+
+
+# static fields
+.field public static final INSTANCE:Lcom/google/common/base/CharMatcher;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/google/common/base/CharMatcher$Ascii;
+
+    invoke-direct {v0}, Lcom/google/common/base/CharMatcher$Ascii;-><init>()V
+
+    sput-object v0, Lcom/google/common/base/CharMatcher$Ascii;->INSTANCE:Lcom/google/common/base/CharMatcher;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const-string v0, "CharMatcher.ascii()"
+
+    invoke-direct {p0, v0}, Lcom/google/common/base/CharMatcher$NamedFastMatcher;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public matches(C)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "c"
+        }
+    .end annotation
+
+    const/16 v0, 0x7f
+
+    if-gt p1, v0, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method

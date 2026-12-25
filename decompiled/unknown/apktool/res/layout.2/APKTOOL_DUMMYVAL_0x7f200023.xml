@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AlertDialogLayout android:gravity="start|center|top" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0de7" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/APKTOOL_DUMMYVAL_0x7f0e0001" />
+    <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04d4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip">
+        <ImageView android:layout_gravity="top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b109c" android:background="#1f000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" app:APKTOOL_DUMMYVAL_0x7f04009b="?android:colorForeground" />
+        <androidx.core.widget.NestedScrollView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b109d" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <android.widget.Space android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12ed" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000a" />
+                <TextView android:id="@android:id/message" android:paddingLeft="?APKTOOL_DUMMYVAL_0x7f0402ab" android:paddingRight="?APKTOOL_DUMMYVAL_0x7f0402ab" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21032f" />
+                <android.widget.Space android:id="@id/APKTOOL_DUMMYVAL_0x7f0b12ec" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000a" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <ImageView android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b109a" android:background="#1f000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" app:APKTOOL_DUMMYVAL_0x7f04009b="?android:colorForeground" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0556" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip">
+        <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0555" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/APKTOOL_DUMMYVAL_0x7f0e0000" />
+</androidx.appcompat.widget.AlertDialogLayout>

@@ -1,0 +1,34 @@
+.class public final LX/4V8;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 3
+
+    new-instance v2, LX/4WN;
+
+    invoke-direct {v2, p0, p1}, LX/4WN;-><init>(LX/4V8;Ljava/lang/Runnable;)V
+
+    const-string v1, "SimpleTigonCallbacks"
+
+    new-instance v0, Ljava/lang/Thread;
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    return-object v0
+.end method

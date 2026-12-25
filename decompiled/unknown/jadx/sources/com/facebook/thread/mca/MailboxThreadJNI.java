@@ -1,0 +1,29 @@
+package com.facebook.thread.mca;
+
+import com.facebook.soloader.SoLoader;
+import java.util.List;
+
+/* loaded from: classes8.dex */
+public class MailboxThreadJNI {
+    static {
+        SoLoader.loadLibrary("mailboxthreadjni");
+    }
+
+    public static final native Object dispatchCqlOIJO(int i, int i2, long j, Object obj);
+
+    public static final native Object dispatchCqlOIJOZZ(int i, int i2, long j, Object obj, boolean z, boolean z2);
+
+    public static final native Object dispatchCqlOJO(int i, long j, Object obj);
+
+    public static final native Object dispatchCqlOO(int i, Object obj);
+
+    public static final native Object dispatchDasmOJJO(int i, long j, long j2, Object obj);
+
+    public static final native Object dispatchDasmOJO(int i, long j, Object obj);
+
+    public static final native void dispatchVIIIIIJJOOOOOOOOOOOOZZZZZZZZZZZZZZZZZZZZZ(int i, int i2, int i3, int i4, int i5, int i6, long j, long j2, Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, Object obj7, Object obj8, Object obj9, Object obj10, Object obj11, Object obj12, boolean z, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, boolean z7, boolean z8, boolean z9, boolean z10, boolean z11, boolean z12, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, boolean z18, boolean z19, boolean z20, boolean z21);
+
+    public static final native void dispatchVIJJOOOZ(int i, int i2, long j, long j2, Object obj, Object obj2, Object obj3, boolean z);
+
+    public static final native List getHeaderFields();
+}

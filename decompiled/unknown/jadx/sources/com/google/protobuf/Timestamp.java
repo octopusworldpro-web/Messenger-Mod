@@ -1,0 +1,31 @@
+package com.google.protobuf;
+
+import X.AbstractC72023Ysp;
+import X.C73198Zgp;
+import X.InterfaceC27354Dr0;
+import X.InterfaceC27355Dr1;
+import java.nio.ByteBuffer;
+
+/* loaded from: classes14.dex */
+public final class Timestamp extends AbstractC72023Ysp implements InterfaceC27354Dr0 {
+    public static final Timestamp DEFAULT_INSTANCE;
+    public static final int NANOS_FIELD_NUMBER = 2;
+    public static volatile InterfaceC27355Dr1 PARSER = null;
+    public static final int SECONDS_FIELD_NUMBER = 1;
+    public int nanos_;
+    public long seconds_;
+
+    static {
+        Timestamp timestamp = new Timestamp();
+        DEFAULT_INSTANCE = timestamp;
+        AbstractC72023Ysp.A0B(timestamp, Timestamp.class);
+    }
+
+    public static C73198Zgp newBuilder() {
+        return (C73198Zgp) DEFAULT_INSTANCE.A0F();
+    }
+
+    public static Timestamp parseFrom(ByteBuffer data) {
+        return (Timestamp) AbstractC72023Ysp.A05(DEFAULT_INSTANCE, data);
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190188" />
+            <size android:height="40.0dip" android:width="40.0dip" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="30.0dip" android:width="30.0dip">
+        <bitmap android:gravity="fill" android:src="@drawable.2/messenger_icons_spreadsheet_32" android:tint="#ffffffff" />
+    </item>
+</layer-list>

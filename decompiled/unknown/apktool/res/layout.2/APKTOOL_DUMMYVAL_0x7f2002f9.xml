@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b1f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:elevation="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" fb:APKTOOL_DUMMYVAL_0x7f0409e2="@null" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b1e" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105d8" />
+            <LinearLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b02" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105d7">
+                <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b05" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2002ed" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" />
+                <LinearLayout style="@style.2/APKTOOL_DUMMYVAL_0x7f2105da">
+                    <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b03" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105dc" />
+                    <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b01" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105dd" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0afd" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105d8" />
+            <LinearLayout style="@style.2/APKTOOL_DUMMYVAL_0x7f2105d7">
+                <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b00" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105d9" />
+                <LinearLayout style="@style.2/APKTOOL_DUMMYVAL_0x7f2105da">
+                    <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0aff" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105dc" />
+                    <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0afe" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105dd" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

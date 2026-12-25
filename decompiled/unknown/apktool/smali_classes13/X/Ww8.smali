@@ -1,0 +1,19 @@
+.class public final LX/Ww8;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:F
+
+.field public A01:F
+
+.field public A02:F
+
+.field public A03:I
+
+.field public A04:I
+
+.field public A05:Landroid/graphics/Bitmap;
+
+.field public A06:Ljava/util/Random;

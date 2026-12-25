@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.facebook.resources.ui.FbTextView android:textSize="0.0sp" android:textColor="?APKTOOL_DUMMYVAL_0x7f0404a2" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0573" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0574" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+            <com.facebook.resources.ui.FbTextView android:textSize="0.0sp" android:textColor="?APKTOOL_DUMMYVAL_0x7f0404a2" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14c0" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14c1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+            <com.facebook.resources.ui.FbTextView android:textSize="0.0sp" android:textColor="?APKTOOL_DUMMYVAL_0x7f0404a2" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c28" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c29" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+        </com.facebook.resources.ui.FbLinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.facebook.resources.ui.FbLinearLayout>

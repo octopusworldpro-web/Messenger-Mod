@@ -1,0 +1,70 @@
+.class public final LX/bEF;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/c3G;
+
+
+# instance fields
+.field public A00:LX/c9p;
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-eq p0, p1, :cond_1
+
+    instance-of v0, p1, LX/bEF;
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, LX/bEF;
+
+    iget-object v1, p0, LX/bEF;->A00:LX/c9p;
+
+    iget-object v0, p1, LX/bEF;->A00:LX/c9p;
+
+    invoke-static {v1, v0}, LX/Vlt;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    :cond_0
+    return v2
+
+    :cond_1
+    return v3
+.end method
+
+.method public hashCode()I
+    .locals 1
+
+    iget-object v0, p0, LX/bEF;->A00:LX/c9p;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    iget-object v1, p0, LX/bEF;->A00:LX/c9p;
+
+    const-string v0, "Literal(value="
+
+    invoke-static {v0, v1}, LX/19z;->A0Z(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

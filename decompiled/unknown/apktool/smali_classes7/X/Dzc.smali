@@ -1,0 +1,93 @@
+.class public final LX/Dzc;
+.super LX/ho7;
+.source ""
+
+
+# instance fields
+.field public A00:F
+
+.field public A01:Lkotlin/jvm/functions/Function1;
+
+
+# virtual methods
+.method public bridge synthetic A01()LX/hps;
+    .locals 2
+
+    iget v1, p0, LX/Dzc;->A00:F
+
+    new-instance v0, LX/DzJ;
+
+    invoke-direct {v0}, LX/hps;-><init>()V
+
+    iput v1, v0, LX/DzJ;->A00:F
+
+    return-object v0
+.end method
+
+.method public bridge synthetic A02(LX/hps;)V
+    .locals 1
+
+    check-cast p1, LX/DzJ;
+
+    iget v0, p0, LX/Dzc;->A00:F
+
+    iput v0, p1, LX/DzJ;->A00:F
+
+    return-void
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-eq p0, p1, :cond_0
+
+    instance-of v0, p1, LX/Dzc;
+
+    if-eqz v0, :cond_1
+
+    check-cast p1, LX/Dzc;
+
+    :goto_0
+    const/4 v2, 0x0
+
+    if-eqz p1, :cond_2
+
+    iget v1, p0, LX/Dzc;->A00:F
+
+    iget v0, p1, LX/Dzc;->A00:F
+
+    cmpg-float v0, v1, v0
+
+    if-nez v0, :cond_2
+
+    :cond_0
+    return v3
+
+    :cond_1
+    const/4 p1, 0x0
+
+    goto :goto_0
+
+    :cond_2
+    return v2
+.end method
+
+.method public hashCode()I
+    .locals 2
+
+    iget v0, p0, LX/Dzc;->A00:F
+
+    invoke-static {v0}, LX/Dvy;->A00(F)I
+
+    move-result v1
+
+    invoke-static {}, LX/2mD;->A00()I
+
+    move-result v0
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method

@@ -1,0 +1,27 @@
+package X;
+
+/* renamed from: X.bYS, reason: case insensitive filesystem */
+/* loaded from: classes14.dex */
+public final class C78685bYS implements InterfaceC81145cGh {
+    public static final C78685bYS A00 = new C78685bYS();
+    public static final C97371hF4 A01;
+    public static final C97371hF4 A02;
+    public static final C97371hF4 A03;
+    public static final C97371hF4 A04;
+    public static final C97371hF4 A05;
+
+    static {
+        C97270hCx A0b = AbstractC71804Yoh.A0b();
+        EnumC73405Zqb enumC73405Zqb = EnumC73405Zqb.DEFAULT;
+        A01 = C78117bP7.A00(enumC73405Zqb, A0b);
+        A02 = C78117bP7.A02(enumC73405Zqb, "errorCode");
+        A03 = C78117bP7.A03(enumC73405Zqb, "totalInitializationMs");
+        A04 = C78117bP7.A04(enumC73405Zqb, "loggingInitializationMs");
+        A05 = C78117bP7.A05(enumC73405Zqb, "otherErrors");
+    }
+
+    @Override // X.InterfaceC80604c6m
+    public final /* bridge */ /* synthetic */ void AsM(Object obj, Object obj2) {
+        throw null;
+    }
+}

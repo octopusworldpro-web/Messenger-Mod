@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.iorg.common.upsell.IorgTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190102" android:gravity="center|right" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b140a" android:background="@drawable.3/upsell_bottom_button_bg" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_marginRight="8.0dip" android:minWidth="64.0dip" android:textAllCaps="true" android:layout_marginEnd="8.0dip" />
+    <ProgressBar android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1409" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dip" android:indeterminate="true" style="@android:style/Widget.ProgressBar.Inverse" />
+</merge>

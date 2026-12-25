@@ -1,0 +1,16 @@
+package X;
+
+import android.app.Application;
+import android.content.Context;
+
+/* renamed from: X.KtQ, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public final class C41460KtQ extends AbstractC42936Lo2 {
+    public final Context A00;
+
+    public C41460KtQ() {
+        Application A00 = AbstractC06760Xh.A00();
+        this.A00 = A00;
+        A02(A00);
+    }
+}

@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.2GQ, reason: invalid class name */
+/* loaded from: classes2.dex */
+public final class C2GQ {
+    public final Object A00 = new Object();
+}

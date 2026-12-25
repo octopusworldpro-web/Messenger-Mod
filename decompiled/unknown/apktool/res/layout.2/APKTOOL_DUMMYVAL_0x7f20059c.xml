@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.payments.ui.PaymentsFormHeaderView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b08ca" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a3a" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.facebook.resources.ui.FbEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b078b" android:singleLine="true" style="@style.2/APKTOOL_DUMMYVAL_0x7f210244" />
+            <com.facebook.resources.ui.FbEditText android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a1a" android:singleLine="true" style="@style.2/APKTOOL_DUMMYVAL_0x7f210244" />
+        </LinearLayout>
+        <DatePicker android:id="@id/APKTOOL_DUMMYVAL_0x7f0b020e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:calendarViewShown="false" style="@android:style/Widget.DatePicker" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,17 @@
+package X;
+
+/* renamed from: X.8GT, reason: invalid class name */
+/* loaded from: classes4.dex */
+public interface C8GT {
+    public static final C6U0[] A00;
+    public static final C6U1[] A01;
+
+    static {
+        C6U0[] c6u0Arr = new C6U0[60];
+        System.arraycopy(new C6U0[]{new C6U0("_id", "INTEGER", null, null, null, null, null, null, null, null, false, true, true, false, false), C4NB.A0H("user_key", "TEXT"), C4NB.A0H("first_name", "TEXT"), C4NB.A0H("last_name", "TEXT"), C4NB.A0H("username", "TEXT"), C4NB.A0H("name", "TEXT"), C4NB.A0H("is_messenger_user", "INTEGER"), C4NB.A0H("profile_pic_square", "TEXT"), C4NB.A0H("profile_type", "TEXT"), C4NB.A0H("allow_admin_create_appointment", "INTEGER"), C4NB.A0H("is_commerce", "INTEGER"), C4NB.A0H("commerce_page_type", "TEXT"), C4NB.A0H("is_partial", "INTEGER"), C4NB.A0H("user_rank", "REAL"), C4NB.A0H("is_blocked_by_viewer", "INTEGER"), C4NB.A0H("is_message_blocked_by_viewer", "INTEGER"), C4NB.A0H("can_viewer_message", "INTEGER"), C4NB.A0H("commerce_page_settings", "TEXT"), C4NB.A0H("is_friend", "INTEGER"), C4NB.A0H("last_fetch_time", "INTEGER"), C4NB.A0H("montage_thread_fbid", "TEXT"), C4NB.A0H("can_see_viewer_montage_thread", "INTEGER"), C4NB.A0H("is_broadcast_recipient_holdout", "INTEGER"), C4NB.A0H("is_messenger_bot", "INTEGER"), C4NB.A0H("is_vc_endpoint", "INTEGER"), C4NB.A0H("is_messenger_promotion_blocked_by_viewer", "INTEGER"), C4NB.A0H("user_custom_tags", "TEXT")}, 0, c6u0Arr, 0, 27);
+        System.arraycopy(new C6U0[]{C4NB.A0H("is_receiving_subscription_messages", "INTEGER"), C4NB.A0H("is_messenger_platform_bot", "INTEGER"), C4NB.A0H("user_call_to_actions", "TEXT"), C4NB.A0H("structured_menu_call_to_actions", "TEXT"), C4NB.A0H("current_country_code", "TEXT"), C4NB.A0H("home_country_code", "TEXT"), C4NB.A0H("extension_resume_url", "TEXT"), C4NB.A0H("extension_resume_text", "TEXT"), C4NB.A0H("extension_payment_policy", "TEXT"), C4NB.A0H("structured_menu_badge_count", "INTEGER"), C4NB.A0H("does_accept_user_feedback", "INTEGER"), C4NB.A0H("extension_properties", "TEXT"), C4NB.A0H("viewer_connection_status", "TEXT"), C4NB.A0H("is_memorialized", "INTEGER"), C4NB.A0H("nested_menu_call_to_actions", "TEXT"), C4NB.A0H("maximum_messenger_version", "TEXT"), C4NB.A0H("managing_ps", "TEXT"), C4NB.A0H("is_aloha_proxy_confirmed", "INTEGER"), C4NB.A0H("aloha_proxy_user_owners", "TEXT"), C4NB.A0H("instant_game_channel", "TEXT"), C4NB.A0H("is_messenger_welcome_page_cta_enabled", "INTEGER"), new C6U0("is_message_ignored_by_viewer", "INTEGER", "0", null, null, null, null, null, null, null, true, false, false, false, false), C4NB.A0H("aloha_proxy_users_owned", "TEXT"), new C6U0("is_viewer_subscribed_to_message_updates", "INTEGER", "0", null, null, null, null, null, null, null, true, false, false, false, false), new C6U0("is_conversation_ice_breaker_enabled", "INTEGER", "0", null, null, null, null, null, null, null, true, false, false, false, false), C4NB.A0H("is_work_user", "INTEGER"), C4NB.A0H("is_viewer_coworker", "INTEGER")}, 0, c6u0Arr, 27, 27);
+        System.arraycopy(new C6U0[]{C4NB.A0H("favorite_color", "TEXT"), C4NB.A0H("work_info", "TEXT"), new C6U0("is_viewer_managing_parent", "INTEGER", "0", null, null, null, null, null, null, null, true, false, false, false, false), C4NB.A0H("is_page_callable", "INTEGER"), C4NB.A0H("inbox_profile_pic_uri", "TEXT"), C4NB.A0H("inbox_profile_pic_file_path", "TEXT")}, 0, c6u0Arr, 54, 6);
+        A00 = c6u0Arr;
+        A01 = new C6U1[]{new C6U1(new String[]{"user_key"}, new String[]{""}, true)};
+    }
+}

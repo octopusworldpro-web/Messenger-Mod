@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a58" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:facebook="http://schemas.android.com/apk/facebook" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ac8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a84" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lls_drop_pin" />
+        <ImageView android:layout_gravity="center|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10c4" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lls_drop_pin" />
+        <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200605" />
+        <LinearLayout android:layout_gravity="bottom|center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1158" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2002d6" />
+            <com.facebook.resources.ui.FbFrameLayout android:layout_gravity="bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a57" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200604" />
+                <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200614" />
+                <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005d4" />
+            </com.facebook.resources.ui.FbFrameLayout>
+        </LinearLayout>
+        <include android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2002b8" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101af" />
+        <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005b8" />
+        <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005db" />
+    </com.facebook.resources.ui.FbFrameLayout>
+</LinearLayout>

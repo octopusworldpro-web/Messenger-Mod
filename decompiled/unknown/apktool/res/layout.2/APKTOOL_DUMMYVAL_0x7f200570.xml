@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f7b" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0cc9" android:visibility="gone" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200106" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" />
+    </com.facebook.resources.ui.FbFrameLayout>
+    <com.facebook.resources.ui.FbFrameLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f71" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="0.0">
+        <com.facebook.quicksilver.webviewprocess.QuicksilverSeparateProcessWebView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f7a" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.facebook.resources.ui.FbFrameLayout>
+</LinearLayout>

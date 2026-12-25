@@ -1,0 +1,157 @@
+.class public final Lcom/facebook/profilo/provider/mappings/MemoryMappingsProvider;
+.super LX/16e;
+.source ""
+
+
+# static fields
+.field public static final PROVIDER_MAPPINGS:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 0
+    const-string v0, "memory_mappings"
+
+    .line 1
+    .line 2
+    invoke-static {v0}, Lcom/facebook/profilo/core/ProvidersRegistry;->A00(Ljava/lang/String;)I
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    sput v0, Lcom/facebook/profilo/provider/mappings/MemoryMappingsProvider;->PROVIDER_MAPPINGS:I
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    .line 0
+    new-instance v1, LX/00x;
+
+    .line 1
+    .line 2
+    invoke-direct {v1}, LX/00x;-><init>()V
+
+    .line 3
+    .line 4
+    .line 5
+    const-string v0, "profilo_mappings"
+
+    .line 6
+    .line 7
+    invoke-direct {p0, v0, v1}, LX/16e;-><init>(Ljava/lang/String;Ljava/lang/Runnable;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public static native nativeLogMappings(Lcom/facebook/profilo/logger/MultiBufferLogger;)V
+.end method
+
+
+# virtual methods
+.method public disable()V
+    .locals 2
+
+    .line 0
+    const v0, -0x34c0a805    # -1.2539899E7f
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-static {v0}, LX/07F;->A03(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    invoke-virtual {p0}, LX/16e;->getLogger()Lcom/facebook/profilo/logger/MultiBufferLogger;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    invoke-static {v0}, Lcom/facebook/profilo/provider/mappings/MemoryMappingsProvider;->nativeLogMappings(Lcom/facebook/profilo/logger/MultiBufferLogger;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const v0, 0x7b0e3401
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-static {v0, v1}, LX/07F;->A09(II)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+.end method
+
+.method public enable()V
+    .locals 2
+
+    .line 0
+    const v0, -0x45c8f74e
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-static {v0}, LX/07F;->A03(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    const v0, -0x2a032a6a
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {v0, v1}, LX/07F;->A09(II)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public getSupportedProviders()I
+    .locals 1
+
+    .line 0
+    sget v0, Lcom/facebook/profilo/provider/mappings/MemoryMappingsProvider;->PROVIDER_MAPPINGS:I
+
+    .line 1
+    .line 2
+    return v0
+.end method
+
+.method public getTracingProviders()I
+    .locals 1
+
+    .line 0
+    sget v0, Lcom/facebook/profilo/provider/mappings/MemoryMappingsProvider;->PROVIDER_MAPPINGS:I
+
+    .line 1
+    .line 2
+    return v0
+.end method

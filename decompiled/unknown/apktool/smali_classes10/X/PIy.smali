@@ -1,0 +1,74 @@
+.class public final synthetic LX/PIy;
+.super LX/fb2;
+.source ""
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# static fields
+.field public static final A00:LX/PIy;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/PIy;
+
+    invoke-direct {v0}, LX/PIy;-><init>()V
+
+    sput-object v0, LX/PIy;->A00:LX/PIy;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 6
+
+    const-class v2, LX/NuI;
+
+    const-string v4, "isMuseBlocked(Lcom/facebook/auth/usersession/FbUserSession;)Z"
+
+    const/4 v1, 0x1
+
+    const-string v3, "isMuseBlocked"
+
+    move-object v0, p0
+
+    move v5, v1
+
+    invoke-direct/range {v0 .. v5}, LX/fb2;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, Lcom/facebook/auth/usersession/FbUserSession;
+
+    invoke-static {p1}, LX/Vlt;->A13(Ljava/lang/Object;)V
+
+    const/16 v0, 0x419c
+
+    invoke-static {v0}, LX/2wX;->A01(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/1aR;
+
+    const-string v0, "block_muse"
+
+    invoke-virtual {v1, p1, v0}, LX/1aR;->A07(Lcom/facebook/auth/usersession/FbUserSession;Ljava/lang/String;)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+.end method

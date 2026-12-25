@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.messaging.widget.toolbar.ThemeCompatToolbar android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?APKTOOL_DUMMYVAL_0x7f040014" fb:APKTOOL_DUMMYVAL_0x7f0409e2="@null" fb:APKTOOL_DUMMYVAL_0x7f0409e3="?APKTOOL_DUMMYVAL_0x7f040723" fb:APKTOOL_DUMMYVAL_0x7f040d2c="?APKTOOL_DUMMYVAL_0x7f040d2c" fb:APKTOOL_DUMMYVAL_0x7f040d39="?APKTOOL_DUMMYVAL_0x7f04001a"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto" />

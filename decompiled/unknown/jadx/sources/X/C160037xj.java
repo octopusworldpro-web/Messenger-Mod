@@ -1,0 +1,14 @@
+package X;
+
+import dalvik.annotation.optimization.NeverInline;
+
+/* renamed from: X.7xj, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes4.dex */
+public final class C160037xj {
+    public final C13Y A00 = C5NA.A0X();
+    public final C13Y A01 = C5NA.A0W();
+
+    @NeverInline
+    public C160037xj() {
+    }
+}

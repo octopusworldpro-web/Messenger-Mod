@@ -1,0 +1,6 @@
+.superpack_files 1
+.superpack_extension spo
+.id effects
+.requires dex
+.locator_id 5
+classes.dex 39192d5c555000e34de049189fa8848933c336c9 store7902.dex01.Canary

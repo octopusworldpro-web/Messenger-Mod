@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.messaging.rtc.incall.impl.root.RootGestureLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1032" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.widget.CustomFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0864" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.messaging.rtc.incall.impl.root.WindowInsetsReportingFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b033d" android:fitsSystemWindows="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b033e" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f19012c" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0649" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2003f8" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0646" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b059f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="noHideDescendants" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e9">
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14bc" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200603" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0619" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e8" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14bd" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200603" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0619" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e8" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d28" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200603" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0d27" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e8" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1061" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200603" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b1060" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e8" />
+    </LinearLayout>
+</com.facebook.messaging.rtc.incall.impl.root.RootGestureLayout>

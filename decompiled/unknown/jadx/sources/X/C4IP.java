@@ -1,0 +1,11 @@
+package X;
+
+/* renamed from: X.4IP, reason: invalid class name */
+/* loaded from: classes2.dex */
+public interface C4IP {
+    void FAU();
+
+    void FiZ(C0M8 c0m8);
+
+    void onSuccess();
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1389" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20003b" />
+    <FrameLayout android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <com.facebook.webview.FacebookWebViewDoNotUse android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0595" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.widget.listview.EmptyListViewItem android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0594" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

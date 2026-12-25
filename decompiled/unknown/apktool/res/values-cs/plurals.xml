@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">Zadejte aspoň %1$d znaků.</item>
+        <item quantity="one">Zadejte aspoň %1$d znak.</item>
+        <item quantity="few">Zadejte aspoň %1$d znaky.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">Konverzace (%1$d)</item>
+        <item quantity="one">%1$d konverzace</item>
+    </plurals>
+</resources>

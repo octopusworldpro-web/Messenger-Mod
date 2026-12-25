@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">សូម​វាយ​បញ្ចូល​យ៉ាង​ហោចណាស់ %1$d តួអក្សរ។</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">ការ​សន្ទនា %1$d</item>
+    </plurals>
+</resources>

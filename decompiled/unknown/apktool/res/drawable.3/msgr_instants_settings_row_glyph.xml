@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="32.0dip" android:width="32.0dip" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="22.0dip" android:width="22.0dip" android:drawable="@drawable/msgr_instants_brand_icon_outline_black" />
+</layer-list>

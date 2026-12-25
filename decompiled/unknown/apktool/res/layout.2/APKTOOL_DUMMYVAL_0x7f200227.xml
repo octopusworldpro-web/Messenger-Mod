@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03a4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a61" android:layout_width="49.919983dip" android:layout_height="49.919983dip" />
+    </com.facebook.resources.ui.FbLinearLayout>
+    <com.facebook.quicksilver.views.loading.progress.ProgressTextView android:textSize="14.0sp" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1901e3" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a69" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="56.0dip" android:layout_alignParentBottom="true" />
+    <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a6b" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b11db" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.quicksilver.views.loading.progress.CircularProgressView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a5d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</merge>

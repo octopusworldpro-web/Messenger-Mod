@@ -1,0 +1,938 @@
+package X;
+
+import android.content.Context;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.aistudio.ThreadSettingsAiStudioRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.aiupdates.metaitasksrow.ThreadSettingsMetaAiTasksRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.connectedapps.metaai.ThreadSettingsMetaAiConnectedAppsRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.memory.ThreadSettingsCreatorAssistantMemoryRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.personality.ThreadSettingsCreatorAssistantPersonalityRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.yourinfo.ThreadSettingsCreatorAssistantYourInfoRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.manageaimemory.ThreadSettingsManageAIMemoryRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.memurow.ThreadSettingsAiBotMemuRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.metaaiapprow.ThreadSettingsMetaAiAppRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.metaaiglassesrow.ThreadSettingsMetaAiGlassesRow;
+import com.facebook.messaging.aibot.plugins.core.threadsettings.voice.ThreadSettingsAiBotVoiceRow;
+import com.facebook.messaging.model.threadkey.ThreadKey;
+import com.facebook.messaging.model.threads.ThreadSummary;
+import com.facebook.messaging.notify.plugins.mutexapp.threadsettingsrow.threadlevelcustomizingenabled.ThreadSettingsThreadLevelCustomizingEnabledNotificationsRow;
+import com.facebook.mig.scheme.interfaces.MigColorScheme;
+import com.facebook.systrace.Systrace;
+import com.facebook.user.model.User;
+import com.facebook.xapp.messaging.capability.vector.Capabilities;
+import com.google.common.collect.ImmutableList;
+import java.util.List;
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* loaded from: classes9.dex */
+public final class M4L implements InterfaceC44657MfU {
+    public int A00;
+    public Context A01;
+    public AbstractC06590Wk A02;
+    public FbUserSession A03;
+    public InterfaceC27360Dr9 A04;
+    public AbstractC61773Ap A05;
+    public ThreadKey A06;
+    public ThreadSummary A07;
+    public LFU A08;
+    public C32371ll A09;
+    public C32381lm A0A;
+    public InterfaceC44690Mg2 A0B;
+    public InterfaceC44650MfN A0C;
+    public InterfaceC44623Mew A0D;
+    public LdS A0E;
+    public InterfaceC44624Mex A0F;
+    public MigColorScheme A0G;
+    public User A0H;
+    public Capabilities A0I;
+    public C36281tz A0J;
+    public C42616Lgk A0K;
+    public ImmutableList A0L;
+    public String A0M;
+    public List A0N;
+    public List A0O;
+    public List A0P;
+    public InterfaceC102348j4H A0Q;
+    public ThreadSettingsAiStudioRow A0R;
+    public ThreadSettingsMetaAiTasksRow A0S;
+    public ThreadSettingsMetaAiConnectedAppsRow A0T;
+    public ThreadSettingsCreatorAssistantMemoryRow A0U;
+    public ThreadSettingsCreatorAssistantPersonalityRow A0V;
+    public ThreadSettingsCreatorAssistantYourInfoRow A0W;
+    public ThreadSettingsManageAIMemoryRow A0X;
+    public ThreadSettingsAiBotMemuRow A0Y;
+    public ThreadSettingsMetaAiAppRow A0Z;
+    public ThreadSettingsMetaAiGlassesRow A0a;
+    public ThreadSettingsThreadLevelCustomizingEnabledNotificationsRow A0b;
+    public Object A0c;
+    public Object A0d;
+    public Object A0e;
+    public Object A0f;
+    public Object A0g;
+    public Object A0h;
+    public Object A0i;
+    public Object A0j;
+    public Object A0k;
+    public Object A0l;
+    public Object A0m;
+    public Object A0n;
+    public String[] A0o;
+
+    private boolean A00() {
+        int i;
+        Boolean A00;
+        ThreadSettingsAiStudioRow threadSettingsAiStudioRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0c == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.aistudio.ThreadSettingsAiStudioRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.aistudio.ThreadSettingsAiStudioRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if (((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.AiBotKillSwitch")) == null) && (A00 = C2UU.A00((i = AbstractC32261lZ.A00))) == null) ? C2UU.A01(c32381lm, A18, i) : A00.booleanValue()) {
+                            Capabilities capabilities = this.A0I;
+                            ThreadSummary threadSummary = this.A07;
+                            String str = this.A0M;
+                            FbUserSession fbUserSession = this.A03;
+                            if (ThreadSettingsAiStudioRow.A00(fbUserSession, threadSummary, capabilities, str)) {
+                                threadSettingsAiStudioRow = new ThreadSettingsAiStudioRow(this.A01, fbUserSession, capabilities, this.A0J);
+                                this.A0R = threadSettingsAiStudioRow;
+                                obj = AbstractC32261lZ.A02;
+                            }
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsAiStudioRow = new ThreadSettingsAiStudioRow(this.A01, this.A03, this.A0I, this.A0J);
+                            this.A0R = threadSettingsAiStudioRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0c = obj;
+                } catch (Exception e) {
+                    this.A0c = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0c != AbstractC32261lZ.A03;
+    }
+
+    private boolean A01() {
+        int i;
+        Boolean A00;
+        ThreadSettingsMetaAiTasksRow threadSettingsMetaAiTasksRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0d == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.aiupdates.metaitasksrow.ThreadSettingsMetaAiTasksRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.aiupdates.metaitasksrow.ThreadSettingsMetaAiTasksRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if ((((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.AiBotKillSwitch")) == null) && (A00 = C2UU.A00((i = AbstractC32261lZ.A00))) == null) ? C2UU.A01(c32381lm, A18, i) : A00.booleanValue()) && ThreadSettingsMetaAiTasksRow.A00(this.A03, this.A06)) {
+                            threadSettingsMetaAiTasksRow = new ThreadSettingsMetaAiTasksRow(this.A01);
+                            this.A0S = threadSettingsMetaAiTasksRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsMetaAiTasksRow = new ThreadSettingsMetaAiTasksRow(this.A01);
+                            this.A0S = threadSettingsMetaAiTasksRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0d = obj;
+                } catch (Exception e) {
+                    this.A0d = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0d != AbstractC32261lZ.A03;
+    }
+
+    private boolean A02() {
+        int i;
+        Boolean A00;
+        ThreadSettingsMetaAiConnectedAppsRow threadSettingsMetaAiConnectedAppsRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0e == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.connectedapps.metaai.ThreadSettingsMetaAiConnectedAppsRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.connectedapps.metaai.ThreadSettingsMetaAiConnectedAppsRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if (((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.AiBotKillSwitch")) == null) && (A00 = C2UU.A00((i = AbstractC32261lZ.A00))) == null) ? C2UU.A01(c32381lm, A18, i) : A00.booleanValue()) {
+                            ThreadKey threadKey = this.A06;
+                            FbUserSession fbUserSession = this.A03;
+                            if (ThreadSettingsMetaAiConnectedAppsRow.A00(fbUserSession, threadKey)) {
+                                threadSettingsMetaAiConnectedAppsRow = new ThreadSettingsMetaAiConnectedAppsRow(fbUserSession, this.A01);
+                                this.A0T = threadSettingsMetaAiConnectedAppsRow;
+                                obj = AbstractC32261lZ.A02;
+                            }
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsMetaAiConnectedAppsRow = new ThreadSettingsMetaAiConnectedAppsRow(this.A03, this.A01);
+                            this.A0T = threadSettingsMetaAiConnectedAppsRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0e = obj;
+                } catch (Exception e) {
+                    this.A0e = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0e != AbstractC32261lZ.A03;
+    }
+
+    private boolean A03() {
+        int i;
+        boolean A00;
+        Boolean bool;
+        ThreadSettingsCreatorAssistantMemoryRow threadSettingsCreatorAssistantMemoryRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0f == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.creatorassistant.memory.ThreadSettingsCreatorAssistantMemoryRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.memory.ThreadSettingsCreatorAssistantMemoryRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if ((interfaceC27360Dr9 == null || (bool = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.AibotCoreThreadsettingsCreatorassistantKillSwitch")) == null) && (AbstractC42182LRj.A00 != (i = AbstractC32261lZ.A00) || (bool = AbstractC42182LRj.A01) == null)) {
+                            A00 = AbstractC42182LRj.A00(c32381lm, A18, i);
+                            if (A00 && KDB.A1a(this.A0I)) {
+                                threadSettingsCreatorAssistantMemoryRow = new ThreadSettingsCreatorAssistantMemoryRow(this.A01);
+                                this.A0U = threadSettingsCreatorAssistantMemoryRow;
+                                obj = AbstractC32261lZ.A02;
+                            }
+                            obj = AbstractC32261lZ.A03;
+                        }
+                        A00 = bool.booleanValue();
+                        if (A00) {
+                            threadSettingsCreatorAssistantMemoryRow = new ThreadSettingsCreatorAssistantMemoryRow(this.A01);
+                            this.A0U = threadSettingsCreatorAssistantMemoryRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsCreatorAssistantMemoryRow = new ThreadSettingsCreatorAssistantMemoryRow(this.A01);
+                            this.A0U = threadSettingsCreatorAssistantMemoryRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0f = obj;
+                } catch (Exception e) {
+                    this.A0f = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0f != AbstractC32261lZ.A03;
+    }
+
+    private boolean A04() {
+        int i;
+        boolean A00;
+        Boolean bool;
+        ThreadSettingsCreatorAssistantPersonalityRow threadSettingsCreatorAssistantPersonalityRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0g == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.creatorassistant.personality.ThreadSettingsCreatorAssistantPersonalityRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.personality.ThreadSettingsCreatorAssistantPersonalityRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if ((interfaceC27360Dr9 == null || (bool = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.AibotCoreThreadsettingsCreatorassistantKillSwitch")) == null) && (AbstractC42182LRj.A00 != (i = AbstractC32261lZ.A00) || (bool = AbstractC42182LRj.A01) == null)) {
+                            A00 = AbstractC42182LRj.A00(c32381lm, A18, i);
+                            if (A00 && KDB.A1a(this.A0I)) {
+                                threadSettingsCreatorAssistantPersonalityRow = new ThreadSettingsCreatorAssistantPersonalityRow(this.A01);
+                                this.A0V = threadSettingsCreatorAssistantPersonalityRow;
+                                obj = AbstractC32261lZ.A02;
+                            }
+                            obj = AbstractC32261lZ.A03;
+                        }
+                        A00 = bool.booleanValue();
+                        if (A00) {
+                            threadSettingsCreatorAssistantPersonalityRow = new ThreadSettingsCreatorAssistantPersonalityRow(this.A01);
+                            this.A0V = threadSettingsCreatorAssistantPersonalityRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsCreatorAssistantPersonalityRow = new ThreadSettingsCreatorAssistantPersonalityRow(this.A01);
+                            this.A0V = threadSettingsCreatorAssistantPersonalityRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0g = obj;
+                } catch (Exception e) {
+                    this.A0g = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0g != AbstractC32261lZ.A03;
+    }
+
+    private boolean A05() {
+        int i;
+        boolean A00;
+        Boolean bool;
+        ThreadSettingsCreatorAssistantYourInfoRow threadSettingsCreatorAssistantYourInfoRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0h == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.creatorassistant.yourinfo.ThreadSettingsCreatorAssistantYourInfoRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.yourinfo.ThreadSettingsCreatorAssistantYourInfoRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if ((interfaceC27360Dr9 == null || (bool = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.threadsettings.creatorassistant.AibotCoreThreadsettingsCreatorassistantKillSwitch")) == null) && (AbstractC42182LRj.A00 != (i = AbstractC32261lZ.A00) || (bool = AbstractC42182LRj.A01) == null)) {
+                            A00 = AbstractC42182LRj.A00(c32381lm, A18, i);
+                            if (A00 && KDB.A1a(this.A0I)) {
+                                threadSettingsCreatorAssistantYourInfoRow = new ThreadSettingsCreatorAssistantYourInfoRow(this.A01);
+                                this.A0W = threadSettingsCreatorAssistantYourInfoRow;
+                                obj = AbstractC32261lZ.A02;
+                            }
+                            obj = AbstractC32261lZ.A03;
+                        }
+                        A00 = bool.booleanValue();
+                        if (A00) {
+                            threadSettingsCreatorAssistantYourInfoRow = new ThreadSettingsCreatorAssistantYourInfoRow(this.A01);
+                            this.A0W = threadSettingsCreatorAssistantYourInfoRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsCreatorAssistantYourInfoRow = new ThreadSettingsCreatorAssistantYourInfoRow(this.A01);
+                            this.A0W = threadSettingsCreatorAssistantYourInfoRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0h = obj;
+                } catch (Exception e) {
+                    this.A0h = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0h != AbstractC32261lZ.A03;
+    }
+
+    private boolean A06() {
+        int i;
+        Boolean A00;
+        Object obj;
+        Boolean A002;
+        if (this.A0i == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.manageaimemory.ThreadSettingsManageAIMemoryRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.manageaimemory.ThreadSettingsManageAIMemoryRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if (((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.AiBotKillSwitch")) == null) && (A00 = C2UU.A00((i = AbstractC32261lZ.A00))) == null) ? C2UU.A01(c32381lm, A18, i) : A00.booleanValue()) {
+                            Capabilities capabilities = this.A0I;
+                            ThreadSummary threadSummary = this.A07;
+                            FbUserSession fbUserSession = this.A03;
+                            if (ThreadSettingsManageAIMemoryRow.A00(fbUserSession, threadSummary, capabilities)) {
+                                this.A0X = LM1.A00(this.A01, fbUserSession, threadSummary);
+                                obj = AbstractC32261lZ.A02;
+                            }
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            this.A0X = LM1.A00(this.A01, this.A03, this.A07);
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0i = obj;
+                } catch (Exception e) {
+                    this.A0i = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0i != AbstractC32261lZ.A03;
+    }
+
+    private boolean A07() {
+        int i;
+        Boolean A00;
+        ThreadSettingsAiBotMemuRow threadSettingsAiBotMemuRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0j == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.memurow.ThreadSettingsAiBotMemuRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.memurow.ThreadSettingsAiBotMemuRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if (((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.AiBotKillSwitch")) == null) && (A00 = C2UU.A00((i = AbstractC32261lZ.A00))) == null) ? C2UU.A01(c32381lm, A18, i) : A00.booleanValue()) {
+                            ThreadKey threadKey = this.A06;
+                            FbUserSession fbUserSession = this.A03;
+                            if (ThreadSettingsAiBotMemuRow.A00(fbUserSession, threadKey)) {
+                                threadSettingsAiBotMemuRow = new ThreadSettingsAiBotMemuRow(fbUserSession, this.A01);
+                                this.A0Y = threadSettingsAiBotMemuRow;
+                                obj = AbstractC32261lZ.A02;
+                            }
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsAiBotMemuRow = new ThreadSettingsAiBotMemuRow(this.A03, this.A01);
+                            this.A0Y = threadSettingsAiBotMemuRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0j = obj;
+                } catch (Exception e) {
+                    this.A0j = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0j != AbstractC32261lZ.A03;
+    }
+
+    private boolean A08() {
+        int i;
+        Boolean A00;
+        ThreadSettingsMetaAiAppRow threadSettingsMetaAiAppRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0k == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.metaaiapprow.ThreadSettingsMetaAiAppRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.metaaiapprow.ThreadSettingsMetaAiAppRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if (((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.AiBotKillSwitch")) == null) && (A00 = C2UU.A00((i = AbstractC32261lZ.A00))) == null) ? C2UU.A01(c32381lm, A18, i) : A00.booleanValue()) {
+                            FbUserSession fbUserSession = this.A03;
+                            if (ThreadSettingsMetaAiAppRow.A00(fbUserSession, this.A06)) {
+                                threadSettingsMetaAiAppRow = new ThreadSettingsMetaAiAppRow(fbUserSession, this.A01);
+                                this.A0Z = threadSettingsMetaAiAppRow;
+                                obj = AbstractC32261lZ.A02;
+                            }
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsMetaAiAppRow = new ThreadSettingsMetaAiAppRow(this.A03, this.A01);
+                            this.A0Z = threadSettingsMetaAiAppRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0k = obj;
+                } catch (Exception e) {
+                    this.A0k = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0k != AbstractC32261lZ.A03;
+    }
+
+    private boolean A09() {
+        int i;
+        Boolean A00;
+        ThreadSettingsMetaAiGlassesRow threadSettingsMetaAiGlassesRow;
+        Object obj;
+        Boolean A002;
+        if (this.A0l == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.metaaiglassesrow.ThreadSettingsMetaAiGlassesRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.metaaiglassesrow.ThreadSettingsMetaAiGlassesRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if (((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.AiBotKillSwitch")) == null) && (A00 = C2UU.A00((i = AbstractC32261lZ.A00))) == null) ? C2UU.A01(c32381lm, A18, i) : A00.booleanValue()) {
+                            FbUserSession fbUserSession = this.A03;
+                            if (ThreadSettingsMetaAiGlassesRow.A00(fbUserSession, this.A06)) {
+                                threadSettingsMetaAiGlassesRow = new ThreadSettingsMetaAiGlassesRow(fbUserSession, this.A01);
+                                this.A0a = threadSettingsMetaAiGlassesRow;
+                                obj = AbstractC32261lZ.A02;
+                            }
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            threadSettingsMetaAiGlassesRow = new ThreadSettingsMetaAiGlassesRow(this.A03, this.A01);
+                            this.A0a = threadSettingsMetaAiGlassesRow;
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0l = obj;
+                } catch (Exception e) {
+                    this.A0l = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0l != AbstractC32261lZ.A03;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:10:0x0023, code lost:
+    
+        if (r0.booleanValue() != false) goto L11;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    private boolean A0A() {
+        int i;
+        Boolean A00;
+        Object obj;
+        if (this.A0m == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            c32381lm.A02("messaging.aibot.core.threadsettings.voice.ThreadSettingsAiBotVoiceRow");
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (r0 = c32371ll.A00("com.facebook.messaging.aibot.plugins.core.threadsettings.voice.ThreadSettingsAiBotVoiceRow")) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if ((((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.aibot.plugins.core.AiBotKillSwitch")) == null) && (A00 = C2UU.A00((i = AbstractC32261lZ.A00))) == null) ? C2UU.A01(c32381lm, A18, i) : A00.booleanValue()) && KDD.A1Y(this.A03, this.A06)) {
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0m = obj;
+                } catch (Exception e) {
+                    this.A0m = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0m != AbstractC32261lZ.A03;
+    }
+
+    private boolean A0B() {
+        int i;
+        Boolean A00;
+        Object obj;
+        Boolean A002;
+        if (this.A0n == null) {
+            AtomicInteger A18 = AbstractC213519w.A18();
+            C32381lm c32381lm = this.A0A;
+            String A0Z = KDA.A0Z(c32381lm);
+            try {
+                try {
+                    C32371ll c32371ll = this.A09;
+                    if (c32371ll == null || (A002 = c32371ll.A00(A0Z)) == null) {
+                        InterfaceC27360Dr9 interfaceC27360Dr9 = this.A04;
+                        if (((interfaceC27360Dr9 == null || (A00 = interfaceC27360Dr9.EWM("com.facebook.messaging.notify.plugins.mutexapp.NotifyMutexappKillSwitch")) == null) && (A00 = AbstractC42796Lkx.A00((i = AbstractC32261lZ.A00))) == null) ? AbstractC42796Lkx.A01(c32381lm, A18, i) : A00.booleanValue()) {
+                            Context context = this.A01;
+                            Capabilities capabilities = this.A0I;
+                            ThreadSummary threadSummary = this.A07;
+                            User user = this.A0H;
+                            if (ThreadSettingsThreadLevelCustomizingEnabledNotificationsRow.A00(context, threadSummary, user, capabilities)) {
+                                this.A0b = LP1.A00(context, this.A02, this.A03, this.A06, threadSummary, this.A0F, user);
+                                obj = AbstractC32261lZ.A02;
+                            }
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    } else {
+                        if (A002.booleanValue()) {
+                            this.A0b = LP1.A00(this.A01, this.A02, this.A03, this.A06, this.A07, this.A0F, this.A0H);
+                            obj = AbstractC32261lZ.A02;
+                        }
+                        obj = AbstractC32261lZ.A03;
+                    }
+                    this.A0n = obj;
+                } catch (Exception e) {
+                    this.A0n = AbstractC32261lZ.A03;
+                    throw e;
+                }
+            } finally {
+                AbstractC213819z.A0i();
+                C15700sj.A0U(2);
+            }
+        }
+        return this.A0n != AbstractC32261lZ.A03;
+    }
+
+    /* JADX WARN: Type inference failed for: r1v14, types: [boolean, int] */
+    @Override // X.InterfaceC44657MfU
+    public String[] Ceu() {
+        String[] strArr = this.A0o;
+        if (strArr != null) {
+            return strArr;
+        }
+        int i = this.A00;
+        int i2 = i;
+        if (i == -1) {
+            ?? A06 = A06();
+            int i3 = A06;
+            if (A0B()) {
+                i3 = A06 + 1;
+            }
+            int i4 = i3;
+            if (A0A()) {
+                i4 = i3 + 1;
+            }
+            int i5 = i4;
+            if (A02()) {
+                i5 = i4 + 1;
+            }
+            int i6 = i5;
+            if (A01()) {
+                i6 = i5 + 1;
+            }
+            int i7 = i6;
+            if (A00()) {
+                i7 = i6 + 1;
+            }
+            int i8 = i7;
+            if (A07()) {
+                i8 = i7 + 1;
+            }
+            int i9 = i8;
+            if (A08()) {
+                i9 = i8 + 1;
+            }
+            int i10 = i9;
+            if (A09()) {
+                i10 = i9 + 1;
+            }
+            int i11 = i10;
+            if (A04()) {
+                i11 = i10 + 1;
+            }
+            int i12 = i11;
+            if (A05()) {
+                i12 = i11 + 1;
+            }
+            int i13 = i12;
+            if (A03()) {
+                i13 = i12 + 1;
+            }
+            this.A00 = i13;
+            i2 = i13;
+        }
+        String[] strArr2 = new String[i2];
+        int i14 = 0;
+        if (A06()) {
+            strArr2[0] = "ai_bot_manage_ai_memory_row";
+            i14 = 1;
+        }
+        int A08 = KDB.A08(strArr2, A0B() ? 1 : 0, i14);
+        if (A0A()) {
+            strArr2[A08] = "ai_bot_voice_row";
+            A08++;
+        }
+        if (A02()) {
+            strArr2[A08] = "meta_ai_connected_apps_row";
+            A08++;
+        }
+        if (A01()) {
+            strArr2[A08] = "ai_bot_tasks_row";
+            A08++;
+        }
+        if (A00()) {
+            strArr2[A08] = "ai_bot_ai_studio_row";
+            A08++;
+        }
+        if (A07()) {
+            strArr2[A08] = "ai_bot_memu_row";
+            A08++;
+        }
+        if (A08()) {
+            strArr2[A08] = "ai_bot_meta_ai_app_row";
+            A08++;
+        }
+        if (A09()) {
+            strArr2[A08] = "ai_bot_meta_ai_glasses_row";
+            A08++;
+        }
+        if (A04()) {
+            strArr2[A08] = "creator_assistant_personality_settings_row";
+            A08++;
+        }
+        if (A05()) {
+            strArr2[A08] = "creator_assistant_your_info_settings_row";
+            A08++;
+        }
+        if (A03()) {
+            strArr2[A08] = "creator_assistant_memory_settings_row";
+        }
+        this.A0o = strArr2;
+        return strArr2;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:11:0x0132, code lost:
+    
+        if (com.facebook.systrace.Systrace.A0F(4) != false) goto L76;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:42:0x0151, code lost:
+    
+        if (com.facebook.systrace.Systrace.A0F(4) == false) goto L87;
+     */
+    @Override // X.InterfaceC44657MfU
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public InterfaceC44563Mdy DID(String str) {
+        long j;
+        long j2;
+        AtomicInteger A18 = AbstractC213519w.A18();
+        C32381lm c32381lm = this.A0A;
+        String A0a = KDA.A0a(c32381lm);
+        MDN mdn = null;
+        try {
+            try {
+                try {
+                    if (!str.equals("ai_bot_manage_ai_memory_row") || !A06()) {
+                        if (KD9.A1Y(str) && A0B()) {
+                            KDB.A1L(c32381lm, A0a, A18);
+                            mdn = this.A0b.A01();
+                            j2 = 4;
+                            if (Systrace.A0F(4L)) {
+                                C09T.A01(j2, 820237276);
+                            }
+                            C15700sj.A0U(2);
+                            return mdn;
+                        }
+                        if (str.equals("ai_bot_voice_row") && A0A()) {
+                            A18.getAndIncrement();
+                            c32381lm.A04("messaging.aibot.core.threadsettings.voice.ThreadSettingsAiBotVoiceRow", A0a);
+                            try {
+                                try {
+                                    mdn = ThreadSettingsAiBotVoiceRow.A00(this.A01, this.A03, this.A0F);
+                                    AbstractC213819z.A0j();
+                                } catch (Throwable th) {
+                                    th = th;
+                                    j = 4;
+                                }
+                            } catch (Exception e) {
+                                throw e;
+                            }
+                        } else if (str.equals("meta_ai_connected_apps_row") && A02()) {
+                            A18.getAndIncrement();
+                            c32381lm.A04("messaging.aibot.core.threadsettings.connectedapps.metaai.ThreadSettingsMetaAiConnectedAppsRow", A0a);
+                            mdn = this.A0T.A01();
+                            j2 = 4;
+                            if (Systrace.A0F(4L)) {
+                                C09T.A01(j2, 820237276);
+                            }
+                        } else if (str.equals("ai_bot_memu_row") && A07()) {
+                            A18.getAndIncrement();
+                            c32381lm.A04("messaging.aibot.core.threadsettings.memurow.ThreadSettingsAiBotMemuRow", A0a);
+                            mdn = this.A0Y.A01();
+                            j2 = 4;
+                            if (Systrace.A0F(4L)) {
+                                C09T.A01(j2, 820237276);
+                            }
+                        } else if (str.equals("creator_assistant_personality_settings_row") && A04()) {
+                            A18.getAndIncrement();
+                            c32381lm.A04("messaging.aibot.core.threadsettings.creatorassistant.personality.ThreadSettingsCreatorAssistantPersonalityRow", A0a);
+                            mdn = this.A0V.A00();
+                            j2 = 4;
+                            if (Systrace.A0F(4L)) {
+                                C09T.A01(j2, 820237276);
+                            }
+                        } else {
+                            if (!str.equals("creator_assistant_your_info_settings_row") || !A05()) {
+                                if (str.equals("creator_assistant_memory_settings_row") && A03()) {
+                                    A18.getAndIncrement();
+                                    c32381lm.A04("messaging.aibot.core.threadsettings.creatorassistant.memory.ThreadSettingsCreatorAssistantMemoryRow", A0a);
+                                    mdn = this.A0U.A00();
+                                    j2 = 4;
+                                    if (Systrace.A0F(4L)) {
+                                        C09T.A01(j2, 820237276);
+                                    }
+                                }
+                                return mdn;
+                            }
+                            A18.getAndIncrement();
+                            c32381lm.A04("messaging.aibot.core.threadsettings.creatorassistant.yourinfo.ThreadSettingsCreatorAssistantYourInfoRow", A0a);
+                            mdn = this.A0W.A00();
+                            j2 = 4;
+                            if (Systrace.A0F(4L)) {
+                                C09T.A01(j2, 820237276);
+                            }
+                        }
+                        C15700sj.A0U(2);
+                        return mdn;
+                    }
+                    A18.getAndIncrement();
+                    c32381lm.A04("messaging.aibot.core.threadsettings.manageaimemory.ThreadSettingsManageAIMemoryRow", A0a);
+                    mdn = this.A0X.A01();
+                    j2 = 4;
+                } catch (Exception e2) {
+                    throw e2;
+                }
+            } catch (Throwable th2) {
+                th = th2;
+                j = 4;
+                if (Systrace.A0F(4L)) {
+                    C09T.A01(j, 820237276);
+                }
+                C15700sj.A0U(2);
+                throw th;
+            }
+        } finally {
+            c32381lm.A00();
+        }
+    }
+
+    @Override // X.InterfaceC44657MfU
+    public ImmutableList DIM(String str) {
+        AbstractC213519w.A1I();
+        return KDE.A0P(this.A0A);
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:11:0x009d, code lost:
+    
+        if (com.facebook.systrace.Systrace.A0F(4) != false) goto L38;
+     */
+    @Override // X.InterfaceC44657MfU
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public MN5 E0y(String str) {
+        MN5 A01;
+        long j;
+        AtomicInteger A18 = AbstractC213519w.A18();
+        C32381lm c32381lm = this.A0A;
+        String A0b = KDA.A0b(c32381lm);
+        try {
+            try {
+                try {
+                    if (!str.equals("ai_bot_tasks_row") || !A01()) {
+                        if (str.equals("ai_bot_ai_studio_row") && A00()) {
+                            A18.getAndIncrement();
+                            c32381lm.A04("messaging.aibot.core.threadsettings.aistudio.ThreadSettingsAiStudioRow", A0b);
+                            A01 = this.A0R.A01();
+                            j = 4;
+                            if (Systrace.A0F(4L)) {
+                                C09T.A01(j, 820237276);
+                            }
+                            C15700sj.A0U(2);
+                            return A01;
+                        }
+                        if (str.equals("ai_bot_meta_ai_app_row") && A08()) {
+                            A18.getAndIncrement();
+                            c32381lm.A04("messaging.aibot.core.threadsettings.metaaiapprow.ThreadSettingsMetaAiAppRow", A0b);
+                            A01 = this.A0Z.A01();
+                            j = 4;
+                            if (Systrace.A0F(4L)) {
+                                C09T.A01(j, 820237276);
+                            }
+                            C15700sj.A0U(2);
+                            return A01;
+                        }
+                        if (!str.equals("ai_bot_meta_ai_glasses_row") || !A09()) {
+                            return null;
+                        }
+                        A18.getAndIncrement();
+                        c32381lm.A04("messaging.aibot.core.threadsettings.metaaiglassesrow.ThreadSettingsMetaAiGlassesRow", A0b);
+                        A01 = this.A0a.A01();
+                        j = 4;
+                        if (Systrace.A0F(4L)) {
+                            C09T.A01(j, 820237276);
+                        }
+                        C15700sj.A0U(2);
+                        return A01;
+                    }
+                    A18.getAndIncrement();
+                    c32381lm.A04("messaging.aibot.core.threadsettings.aiupdates.metaitasksrow.ThreadSettingsMetaAiTasksRow", A0b);
+                    A01 = this.A0S.A01();
+                    j = 4;
+                } catch (Exception e) {
+                    throw e;
+                }
+            } catch (Throwable th) {
+                AbstractC213819z.A0j();
+                C15700sj.A0U(2);
+                throw th;
+            }
+        } finally {
+            c32381lm.A00();
+        }
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.messaging.montage.composer.guidelines.GuidelinesOverlayView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0895" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.resources.ui.FbFrameLayout android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a1f" android:focusable="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no" />
+    <com.facebook.messaging.media.editing.MultimediaEditorScrimOverlayView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1098" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b060c" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20037e" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b130f" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20039d" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0457" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20037d" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b3a" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200380" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10a6" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20039c" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.fbui.widget.glyph.GlyphView android:layout_gravity="bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05bc" android:background="@drawable.3/msgr_editor_icon_background" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" android:visibility="gone" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101f9" />
+</merge>

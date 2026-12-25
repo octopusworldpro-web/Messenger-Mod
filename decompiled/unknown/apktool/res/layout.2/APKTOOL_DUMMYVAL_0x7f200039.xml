@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.messaging.widget.toolbar.ThemeCompatToolbar android:layout_width="fill_parent" android:layout_height="wrap_content" android:navigationContentDescription="@null" app:APKTOOL_DUMMYVAL_0x7f0409e3="?APKTOOL_DUMMYVAL_0x7f040723" app:APKTOOL_DUMMYVAL_0x7f040d39="?APKTOOL_DUMMYVAL_0x7f04001a" style="?APKTOOL_DUMMYVAL_0x7f040016"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

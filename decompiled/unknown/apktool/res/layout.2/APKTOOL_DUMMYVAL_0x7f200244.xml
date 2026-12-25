@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="3.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="3.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="9.0" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200245" />
+    <android.widget.Space android:id="@id/APKTOOL_DUMMYVAL_0x7f0b089c" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <com.facebook.resources.ui.FbImageButton android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b089b" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0015" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0015" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105ae" />
+</LinearLayout>

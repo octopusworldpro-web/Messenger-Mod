@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fbui="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="left" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0742" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040d42">
+        <com.facebook.fbui.widget.layout.ImageBlockLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073b" android:background="?APKTOOL_DUMMYVAL_0x7f040d3e" android:layout_width="wrap_content" android:layout_height="wrap_content" fbui:APKTOOL_DUMMYVAL_0x7f040d0a="APKTOOL_DUMMYVAL_0x7f0b03b7" style="@style.2/APKTOOL_DUMMYVAL_0x7f210624">
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0741" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040d46" />
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?APKTOOL_DUMMYVAL_0x7f040d3f" />
+        </com.facebook.fbui.widget.layout.ImageBlockLayout>
+    </FrameLayout>
+    <ImageView android:layout_gravity="top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073f" android:visibility="invisible" android:layout_width="24.0dip" android:layout_height="12.0dip" android:src="?APKTOOL_DUMMYVAL_0x7f040d44" />
+    <ImageView android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073e" android:visibility="invisible" android:layout_width="24.0dip" android:layout_height="16.0dip" android:src="?APKTOOL_DUMMYVAL_0x7f040d43" />
+    <ImageView android:layout_gravity="start" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0740" android:visibility="invisible" android:layout_width="24.0dip" android:layout_height="16.0dip" android:src="?APKTOOL_DUMMYVAL_0x7f040d44" />
+</FrameLayout>

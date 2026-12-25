@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">Veuillez entrer au moins %1$d caractères.</item>
+        <item quantity="one">Veuillez entrer au moins %1$d caractère.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,156 @@
+package X;
+
+import com.facebook.messaging.attachments.AudioAttachmentData;
+import com.facebook.messaging.attachments.VideoAttachmentData;
+import com.facebook.messaging.model.messages.Message;
+import com.facebook.messaging.model.threads.ThreadSummary;
+import com.facebook.secure.secrettypes.SecretString;
+import com.google.common.collect.ImmutableList;
+import java.util.List;
+
+/* renamed from: X.BlL, reason: case insensitive filesystem */
+/* loaded from: classes6.dex */
+public final class C23601BlL {
+    public int A00;
+    public AudioAttachmentData A01;
+    public VideoAttachmentData A02;
+    public Message A03;
+    public C23585Bkq A04;
+    public ThreadSummary A05;
+    public C23602BlM A06;
+    public EnumC23565BkS A07;
+    public EnumC190939au A08;
+    public SecretString A09;
+    public SecretString A0A;
+    public InterfaceC64471VcI A0B;
+    public ImmutableList A0C;
+    public Integer A0D;
+    public Integer A0E;
+    public Integer A0F;
+    public Integer A0G;
+    public Long A0H;
+    public String A0I;
+    public String A0J;
+    public String A0K;
+    public String A0L;
+    public String A0M;
+    public String A0N;
+    public String A0O;
+    public String A0P;
+    public String A0Q;
+    public String A0R;
+    public List A0S;
+    public List A0T;
+    public List A0U;
+    public boolean A0V;
+    public boolean A0W;
+    public boolean A0X;
+    public boolean A0Y;
+    public boolean A0Z;
+    public boolean A0a;
+    public boolean A0b;
+    public boolean A0c;
+    public boolean A0d;
+    public boolean A0e;
+    public boolean A0f;
+    public boolean A0g;
+    public boolean A0h;
+    public boolean A0i;
+    public boolean A0j;
+    public boolean A0k;
+    public boolean A0l;
+    public boolean A0m;
+    public boolean A0n;
+    public boolean A0o;
+    public boolean A0p;
+    public boolean A0q;
+    public boolean A0r;
+    public boolean A0s;
+
+    public C23601BlL(C23468Bib c23468Bib) {
+        if (c23468Bib == null) {
+            C65054Vlt.A1B(C0PJ.A0c("param at index = ", Integer.toString(0)));
+            throw C0PS.createAndThrow();
+        }
+        Integer num = C0PC.A00;
+        this.A0D = num;
+        this.A0S = ImmutableList.of();
+        this.A0T = ImmutableList.of();
+        this.A0U = ImmutableList.of();
+        this.A03 = new Message(new C190909aq());
+        this.A0E = num;
+        this.A0C = ImmutableList.of();
+        this.A06 = new C23602BlM();
+        this.A04 = C23585Bkq.A02;
+        this.A0F = num;
+        this.A08 = EnumC190939au.A03;
+        this.A0e = c23468Bib.A0V;
+        this.A0k = c23468Bib.A0h;
+        this.A0a = c23468Bib.A0g;
+        this.A0n = c23468Bib.A0k;
+        this.A0Y = c23468Bib.A0b;
+        this.A0i = c23468Bib.A0d;
+        this.A0H = c23468Bib.A0H;
+        this.A0o = c23468Bib.A0l;
+        this.A0p = c23468Bib.A0m;
+        this.A0l = c23468Bib.A0i;
+        this.A0m = c23468Bib.A0j;
+        this.A0r = c23468Bib.A0o;
+        this.A0D = c23468Bib.A0D;
+        this.A01 = c23468Bib.A01;
+        this.A0S = c23468Bib.A0S;
+        this.A0T = c23468Bib.A0T;
+        this.A0U = c23468Bib.A0U;
+        this.A03 = c23468Bib.A03;
+        this.A0B = c23468Bib.A0B;
+        this.A07 = c23468Bib.A07;
+        this.A0E = c23468Bib.A0E;
+        this.A0q = c23468Bib.A0n;
+        this.A0N = c23468Bib.A0R;
+        this.A02 = c23468Bib.A02;
+        this.A0h = c23468Bib.A0c;
+        this.A0V = c23468Bib.A0W;
+        this.A0I = c23468Bib.A0I;
+        this.A0j = c23468Bib.A0e;
+        this.A0C = c23468Bib.A0C;
+        this.A0g = c23468Bib.A0a;
+        this.A06 = c23468Bib.A06;
+        this.A0P = c23468Bib.A0O;
+        this.A0Z = c23468Bib.A0f;
+        this.A0Q = c23468Bib.A0P;
+        this.A0c = c23468Bib.A0q;
+        this.A00 = c23468Bib.A00;
+        this.A0s = c23468Bib.A0s;
+        this.A0d = c23468Bib.A0r;
+        this.A0M = c23468Bib.A0M;
+        this.A0R = c23468Bib.A0Q;
+        this.A0G = c23468Bib.A0G;
+        this.A0K = c23468Bib.A0K;
+        this.A0L = c23468Bib.A0L;
+        this.A0J = c23468Bib.A0J;
+        this.A04 = c23468Bib.A04;
+        this.A05 = c23468Bib.A05;
+        this.A0F = c23468Bib.A0F;
+        this.A0b = c23468Bib.A0p;
+        this.A08 = c23468Bib.A08;
+        this.A0W = c23468Bib.A0X;
+        this.A09 = c23468Bib.A09;
+        this.A0A = c23468Bib.A0A;
+        this.A0O = c23468Bib.A0N;
+    }
+
+    public C23601BlL() {
+        Integer num = C0PC.A00;
+        this.A0D = num;
+        this.A0S = ImmutableList.of();
+        this.A0T = ImmutableList.of();
+        this.A0U = ImmutableList.of();
+        this.A03 = new Message(new C190909aq());
+        this.A0E = num;
+        this.A0C = ImmutableList.of();
+        this.A06 = new C23602BlM();
+        this.A04 = C23585Bkq.A02;
+        this.A0F = num;
+        this.A08 = EnumC190939au.A03;
+    }
+}

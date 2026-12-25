@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04fa" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.messaging.rtc.incall.impl.effect.uicontrol.PickerList android:layout_gravity="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0684" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00ab" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a00ab" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1462" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:alpha="0.0" />
+    <com.facebook.messaging.rtc.incall.impl.expression.ExpressionList android:id="@id/APKTOOL_DUMMYVAL_0x7f0b145f" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.messaging.rtc.incall.impl.expression.ExpressionListHeader android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1460" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

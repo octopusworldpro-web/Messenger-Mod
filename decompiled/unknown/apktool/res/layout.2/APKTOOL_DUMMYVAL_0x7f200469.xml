@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.widget.text.BetterButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1168" android:background="?APKTOOL_DUMMYVAL_0x7f040bda" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f210238" />
+    <com.facebook.fbui.widget.glyph.GlyphView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13f2" android:layout_width="16.0dip" android:layout_height="16.0dip" android:contentDescription="@null" app:APKTOOL_DUMMYVAL_0x7f0406e5="@color.2/APKTOOL_DUMMYVAL_0x7f1900a2" app:APKTOOL_DUMMYVAL_0x7f040bea="@drawable.3/fb_ic_checkmark_16" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b13f1" android:layout_width="28.0dip" android:layout_height="28.0dip" android:max="@integer/APKTOOL_DUMMYVAL_0x7f0c0009" android:progress="0" android:indeterminate="false" android:progressDrawable="?APKTOOL_DUMMYVAL_0x7f040bdc" style="?android:progressBarStyleHorizontal" />
+</merge>

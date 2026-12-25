@@ -1,0 +1,17 @@
+package X;
+
+import kotlin.jvm.functions.Function1;
+
+/* loaded from: classes9.dex */
+public final /* synthetic */ class MZ7 extends C92372fb2 implements Function1 {
+    public static final MZ7 A00 = new MZ7();
+
+    public MZ7() {
+        super(1, C40077KRi.class, "<init>", "<init>(Lcom/facebook/graphql/modelutil/GraphQLData;)V", 0);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        return new C40077KRi(AbstractC23093Bab.A0I(obj));
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:background="@color.2/APKTOOL_DUMMYVAL_0x7f19012b" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1369" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a6d" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ScrollView android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b014c" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/APKTOOL_DUMMYVAL_0x7f0b04a3" android:layout_below="@id/APKTOOL_DUMMYVAL_0x7f0b1369">
+        <com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b01d9" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1404" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.facebook.resources.ui.FbLinearLayout>
+    </ScrollView>
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04a3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>

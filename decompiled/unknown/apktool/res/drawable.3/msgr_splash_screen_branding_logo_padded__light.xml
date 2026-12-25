@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:opacity="opaque"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="bottom|center" android:height="38.0dip" android:width="76.0dip" android:bottom="20.0dip">
+        <bitmap android:gravity="bottom|center" android:src="@drawable.2/messenger_from_meta_light" />
+    </item>
+</layer-list>

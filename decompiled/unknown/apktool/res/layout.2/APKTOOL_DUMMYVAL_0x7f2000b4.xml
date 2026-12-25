@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.fbui.widget.layout.ImageBlockLayout android:gravity="center" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.fbui.widget.text.BadgeTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textColor="?android:textColorSecondary" android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02ab" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="4" style="?APKTOOL_DUMMYVAL_0x7f0400e1" />
+</com.facebook.fbui.widget.layout.ImageBlockLayout>

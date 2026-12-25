@@ -1,0 +1,65 @@
+.class public final LX/9dP;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/BRW;
+
+
+# instance fields
+.field public final A00:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/9dP;->A00:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public CWM(LX/VcI;)LX/DtN;
+    .locals 3
+
+    iget-object v0, p0, LX/9dP;->A00:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v0, v1
+
+    check-cast v0, LX/DtN;
+
+    invoke-interface {v0, p1}, LX/DtN;->ENt(LX/VcI;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    :goto_0
+    check-cast v1, LX/DtN;
+
+    return-object v1
+
+    :cond_1
+    const/4 v1, 0x0
+
+    goto :goto_0
+.end method

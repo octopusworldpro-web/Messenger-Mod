@@ -1,0 +1,16 @@
+package X;
+
+import android.content.Context;
+import com.facebook.widget.text.BetterTextView;
+
+/* renamed from: X.Uw8, reason: case insensitive filesystem */
+/* loaded from: classes12.dex */
+public final class C63216Uw8 implements InterfaceC88954cR {
+    public static final C63216Uw8 A00 = new C63216Uw8();
+
+    @Override // X.InterfaceC88954cR
+    public /* bridge */ /* synthetic */ Object AAz(Context context) {
+        C65054Vlt.A13(context);
+        return new BetterTextView(context);
+    }
+}

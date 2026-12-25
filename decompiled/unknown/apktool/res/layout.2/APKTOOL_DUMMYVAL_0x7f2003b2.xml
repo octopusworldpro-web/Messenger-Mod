@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.resources.ui.FbLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b149c" android:layout_width="0.0dip" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0015" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" android:paddingStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+        <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b08c6" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+    </com.facebook.resources.ui.FbLinearLayout>
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10ad" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.facebook.resources.ui.FbLinearLayout>

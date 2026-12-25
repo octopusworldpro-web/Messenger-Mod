@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.messaging.montage.composer.art.circularpicker.CircularArtPickerResetButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fe0" android:visibility="gone" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0027" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0027" />
+    <com.facebook.widget.recyclerview.BetterRecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0fb4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0027" android:importantForAccessibility="no" />
+    <com.facebook.messaging.montage.composer.art.circularpicker.CircularArtPickerItemDescriptionView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b05cc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200094" />
+    <com.facebook.messaging.montage.composer.art.circularpicker.CircularArtPickerCallToActionButton android:layout_gravity="bottom|center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0549" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</merge>

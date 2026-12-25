@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable.3/meta_ai_appwidget_background" android:padding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="276.0dip" android:layout_height="186.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b013f" android:background="@drawable.3/meta_ai_appwidget_button_rounded_corner" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b013e" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_margin="8.0dip" android:src="@drawable.2/messenger_icons_gen_ai_ring_32" />
+        <TextView android:textColor="@color/APKTOOL_DUMMYVAL_0x7f06001b" android:ellipsize="end" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="8.0dip" android:text="@string/APKTOOL_DUMMYVAL_0x7f140251" android:singleLine="true" android:fontFamily="@font/m3_title_medium" android:layout_marginStart="4.0dip" android:layout_marginEnd="8.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="98.0dip" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:baselineAligned="false">
+        <LinearLayout android:gravity="start|center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b037e" android:background="@drawable.3/meta_ai_appwidget_button_rounded_corner" android:layout_width="122.0dip" android:layout_height="fill_parent" android:paddingHorizontal="16.0dip" android:paddingVertical="8.0dip">
+            <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b037b" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" android:src="@drawable.3/camera" />
+            <TextView android:textColor="@color/APKTOOL_DUMMYVAL_0x7f06001b" android:ellipsize="end" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/APKTOOL_DUMMYVAL_0x7f140252" android:singleLine="true" android:fontFamily="@font/m3_title_medium" />
+        </LinearLayout>
+        <LinearLayout android:gravity="start|center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14a4" android:background="@drawable.3/meta_ai_appwidget_button_rounded_corner" android:layout_width="122.0dip" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginStart="8.0dip" android:paddingHorizontal="16.0dip" android:paddingVertical="8.0dip">
+            <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14a3" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" android:src="@drawable.3/gen_ai_waveform" />
+            <TextView android:textColor="@color/APKTOOL_DUMMYVAL_0x7f06001b" android:ellipsize="end" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/APKTOOL_DUMMYVAL_0x7f140253" android:singleLine="true" android:fontFamily="@font/m3_title_medium" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

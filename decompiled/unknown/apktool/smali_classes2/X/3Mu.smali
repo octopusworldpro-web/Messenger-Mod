@@ -1,0 +1,38 @@
+.class public final LX/3Mu;
+.super Landroid/view/GestureDetector$SimpleOnGestureListener;
+.source ""
+
+
+# instance fields
+.field public final synthetic A00:LX/70h;
+
+
+# direct methods
+.method public constructor <init>(LX/70h;)V
+    .locals 0
+
+    iput-object p1, p0, LX/3Mu;->A00:LX/70h;
+
+    invoke-direct {p0}, Landroid/view/GestureDetector$SimpleOnGestureListener;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onSingleTapConfirmed(Landroid/view/MotionEvent;)Z
+    .locals 1
+
+    iget-object v0, p0, LX/3Mu;->A00:LX/70h;
+
+    iget-object v0, v0, LX/70h;->A0D:LX/3iq;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, LX/3iq;->A00()V
+
+    :cond_0
+    const/4 v0, 0x1
+
+    return v0
+.end method

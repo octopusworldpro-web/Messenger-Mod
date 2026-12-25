@@ -1,0 +1,26 @@
+.class public final LX/PAf;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/PTp;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public AzY(Landroid/content/Context;LX/PTU;LX/PV2;LX/OUJ;)LX/PTo;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method

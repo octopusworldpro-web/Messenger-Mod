@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b01c7" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190096" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.chatheads.view.bubble.BubbleView android:layout_gravity="center|left|top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b02fd" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:layout_gravity="bottom|center|left" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20013f" />
+    <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03da" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:splitMotionEvents="false" android:importantForAccessibility="no" />
+    <FrameLayout android:id="@android:id/content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0414" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200458" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</merge>

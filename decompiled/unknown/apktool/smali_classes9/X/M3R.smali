@@ -1,0 +1,814 @@
+.class public final LX/M3R;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/MfU;
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:Landroid/content/Context;
+
+.field public A02:LX/0Wk;
+
+.field public A03:Lcom/facebook/auth/usersession/FbUserSession;
+
+.field public A04:LX/Dr9;
+
+.field public A05:LX/3Ap;
+
+.field public A06:Lcom/facebook/messaging/model/threadkey/ThreadKey;
+
+.field public A07:Lcom/facebook/messaging/model/threads/ThreadSummary;
+
+.field public A08:LX/LFU;
+
+.field public A09:LX/1ll;
+
+.field public A0A:LX/1lm;
+
+.field public A0B:LX/Mg2;
+
+.field public A0C:LX/MfN;
+
+.field public A0D:LX/Mew;
+
+.field public A0E:LX/LdS;
+
+.field public A0F:LX/Mex;
+
+.field public A0G:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+.field public A0H:Lcom/facebook/user/model/User;
+
+.field public A0I:Lcom/facebook/xapp/messaging/capability/vector/Capabilities;
+
+.field public A0J:LX/1tz;
+
+.field public A0K:LX/Lgk;
+
+.field public A0L:Lcom/google/common/collect/ImmutableList;
+
+.field public A0M:Ljava/lang/Boolean;
+
+.field public A0N:Ljava/lang/Boolean;
+
+.field public A0O:Ljava/lang/Boolean;
+
+.field public A0P:Ljava/util/List;
+
+.field public A0Q:Ljava/util/List;
+
+.field public A0R:Ljava/util/List;
+
+.field public A0S:LX/j4H;
+
+.field public A0T:Z
+
+.field public A0U:Z
+
+.field public A0V:Lcom/facebook/messaging/sharedcontent/plugins/core/threadsettingsrow/ThreadSettingsSharedContentRow;
+
+.field public A0W:Ljava/lang/Object;
+
+.field public A0X:Ljava/lang/Object;
+
+.field public A0Y:[Ljava/lang/String;
+
+
+# direct methods
+.method private A00()Z
+    .locals 7
+
+    iget-object v0, p0, LX/M3R;->A0W:Ljava/lang/Object;
+
+    const/4 v6, 0x1
+
+    const/4 v5, 0x0
+
+    if-nez v0, :cond_4
+
+    invoke-static {}, LX/19w;->A18()Ljava/util/concurrent/atomic/AtomicInteger;
+
+    move-result-object v4
+
+    iget-object v3, p0, LX/M3R;->A0A:LX/1lm;
+
+    const-string v2, "com.facebook.messaging.search.messages.plugins.core.MessageSearchCoreKillSwitch"
+
+    invoke-static {v3}, LX/KDA;->A0e(LX/1lm;)Ljava/lang/String;
+
+    move-result-object v1
+
+    :try_start_0
+    iget-object v0, p0, LX/M3R;->A09:LX/1ll;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, v1}, LX/1ll;->A00(Ljava/lang/String;)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    :goto_0
+    sget-object v0, LX/1lZ;->A02:Ljava/lang/Object;
+
+    :goto_1
+    iput-object v0, p0, LX/M3R;->A0W:Ljava/lang/Object;
+
+    goto :goto_3
+
+    :cond_0
+    iget-object v0, p0, LX/M3R;->A04:LX/Dr9;
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {v0, v2}, LX/Dr9;->EWM(Ljava/lang/String;)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    :cond_1
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    goto :goto_2
+
+    :cond_2
+    sget v1, LX/1lZ;->A00:I
+
+    invoke-static {v1}, LX/Ll1;->A00(I)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    invoke-static {v3, v4, v1}, LX/Ll1;->A01(LX/1lm;Ljava/util/concurrent/atomic/AtomicInteger;I)Z
+
+    move-result v0
+
+    :goto_2
+    if-eqz v0, :cond_3
+
+    iget-object v4, p0, LX/M3R;->A03:Lcom/facebook/auth/usersession/FbUserSession;
+
+    iget-object v3, p0, LX/M3R;->A0I:Lcom/facebook/xapp/messaging/capability/vector/Capabilities;
+
+    iget-object v2, p0, LX/M3R;->A07:Lcom/facebook/messaging/model/threads/ThreadSummary;
+
+    iget-object v1, p0, LX/M3R;->A06:Lcom/facebook/messaging/model/threadkey/ThreadKey;
+
+    iget-object v0, p0, LX/M3R;->A0H:Lcom/facebook/user/model/User;
+
+    invoke-static {v4, v1, v2, v0, v3}, Lcom/facebook/messaging/search/messages/plugins/core/threadsettingsrow/ThreadSettingsSearchInConversationRow;->A01(Lcom/facebook/auth/usersession/FbUserSession;Lcom/facebook/messaging/model/threadkey/ThreadKey;Lcom/facebook/messaging/model/threads/ThreadSummary;Lcom/facebook/user/model/User;Lcom/facebook/xapp/messaging/capability/vector/Capabilities;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    sget-object v0, LX/1lZ;->A03:Ljava/lang/Object;
+
+    goto :goto_1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catch_0
+    move-exception v1
+
+    :try_start_1
+    sget-object v0, LX/1lZ;->A03:Ljava/lang/Object;
+
+    iput-object v0, p0, LX/M3R;->A0W:Ljava/lang/Object;
+
+    throw v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    invoke-static {}, LX/19z;->A0i()V
+
+    const/4 v0, 0x2
+
+    invoke-static {v0}, LX/0sj;->A0U(I)Z
+
+    throw v1
+
+    :goto_3
+    invoke-static {}, LX/19z;->A0i()V
+
+    const/4 v0, 0x2
+
+    invoke-static {v0}, LX/0sj;->A0U(I)Z
+
+    :cond_4
+    iget-object v1, p0, LX/M3R;->A0W:Ljava/lang/Object;
+
+    sget-object v0, LX/1lZ;->A03:Ljava/lang/Object;
+
+    if-eq v1, v0, :cond_5
+
+    return v6
+
+    :cond_5
+    return v5
+.end method
+
+.method private A01()Z
+    .locals 35
+
+    move-object/from16 v7, p0
+
+    iget-object v0, v7, LX/M3R;->A0X:Ljava/lang/Object;
+
+    if-nez v0, :cond_4
+
+    invoke-static {}, LX/19w;->A18()Ljava/util/concurrent/atomic/AtomicInteger;
+
+    move-result-object v4
+
+    iget-object v3, v7, LX/M3R;->A0A:LX/1lm;
+
+    const-string v2, "com.facebook.messaging.sharedcontent.plugins.core.SharedContentCoreKillSwitch"
+
+    invoke-static {v3}, LX/KD9;->A0n(LX/1lm;)Ljava/lang/String;
+
+    move-result-object v1
+
+    :try_start_0
+    iget-object v0, v7, LX/M3R;->A09:LX/1ll;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0, v1}, LX/1ll;->A00(Ljava/lang/String;)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, v7, LX/M3R;->A01:Landroid/content/Context;
+
+    move-object/from16 v19, v0
+
+    iget-object v0, v7, LX/M3R;->A0H:Lcom/facebook/user/model/User;
+
+    move-object/from16 v18, v0
+
+    iget-object v15, v7, LX/M3R;->A07:Lcom/facebook/messaging/model/threads/ThreadSummary;
+
+    iget-object v14, v7, LX/M3R;->A0F:LX/Mex;
+
+    iget-object v13, v7, LX/M3R;->A03:Lcom/facebook/auth/usersession/FbUserSession;
+
+    iget-object v12, v7, LX/M3R;->A06:Lcom/facebook/messaging/model/threadkey/ThreadKey;
+
+    iget-object v11, v7, LX/M3R;->A0G:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+    iget-object v10, v7, LX/M3R;->A0R:Ljava/util/List;
+
+    iget-object v9, v7, LX/M3R;->A0Q:Ljava/util/List;
+
+    iget-object v8, v7, LX/M3R;->A02:LX/0Wk;
+
+    iget-boolean v6, v7, LX/M3R;->A0U:Z
+
+    const/16 v17, 0x1
+
+    iget-object v5, v7, LX/M3R;->A0P:Ljava/util/List;
+
+    const/16 v16, 0x0
+
+    iget-object v4, v7, LX/M3R;->A0M:Ljava/lang/Boolean;
+
+    iget-boolean v3, v7, LX/M3R;->A0T:Z
+
+    iget-object v2, v7, LX/M3R;->A0N:Ljava/lang/Boolean;
+
+    iget-object v1, v7, LX/M3R;->A0O:Ljava/lang/Boolean;
+
+    iget-object v0, v7, LX/M3R;->A0S:LX/j4H;
+
+    move-object/from16 v30, v9
+
+    move-object/from16 v31, v5
+
+    move-object/from16 v32, v0
+
+    move/from16 v33, v6
+
+    move/from16 v34, v3
+
+    move-object/from16 v26, v4
+
+    move-object/from16 v27, v2
+
+    move-object/from16 v28, v1
+
+    move-object/from16 v29, v10
+
+    move-object/from16 v22, v15
+
+    move-object/from16 v23, v14
+
+    move-object/from16 v24, v11
+
+    move-object/from16 v25, v18
+
+    move-object/from16 v18, v19
+
+    move-object/from16 v19, v8
+
+    move-object/from16 v20, v13
+
+    move-object/from16 v21, v12
+
+    invoke-static/range {v18 .. v34}, LX/dX6;->A00(Landroid/content/Context;LX/0Wk;Lcom/facebook/auth/usersession/FbUserSession;Lcom/facebook/messaging/model/threadkey/ThreadKey;Lcom/facebook/messaging/model/threads/ThreadSummary;LX/Mex;Lcom/facebook/mig/scheme/interfaces/MigColorScheme;Lcom/facebook/user/model/User;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/util/List;Ljava/util/List;Ljava/util/List;LX/j4H;ZZ)Lcom/facebook/messaging/sharedcontent/plugins/core/threadsettingsrow/ThreadSettingsSharedContentRow;
+
+    move-result-object v0
+
+    iput-object v0, v7, LX/M3R;->A0V:Lcom/facebook/messaging/sharedcontent/plugins/core/threadsettingsrow/ThreadSettingsSharedContentRow;
+
+    :goto_0
+    sget-object v0, LX/1lZ;->A02:Ljava/lang/Object;
+
+    :goto_1
+    iput-object v0, v7, LX/M3R;->A0X:Ljava/lang/Object;
+
+    goto :goto_3
+
+    :cond_0
+    const/16 v17, 0x1
+
+    const/16 v16, 0x0
+
+    sget-object v0, LX/1lZ;->A03:Ljava/lang/Object;
+
+    goto :goto_1
+
+    :cond_1
+    const/16 v17, 0x1
+
+    const/16 v16, 0x0
+
+    iget-object v0, v7, LX/M3R;->A04:LX/Dr9;
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {v0, v2}, LX/Dr9;->EWM(Ljava/lang/String;)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    goto :goto_2
+
+    :cond_2
+    invoke-static {v3, v4}, LX/Ll2;->A00(LX/1lm;Ljava/util/concurrent/atomic/AtomicInteger;)Z
+
+    move-result v0
+
+    :goto_2
+    if-eqz v0, :cond_3
+
+    iget-object v13, v7, LX/M3R;->A07:Lcom/facebook/messaging/model/threads/ThreadSummary;
+
+    iget-object v0, v7, LX/M3R;->A0I:Lcom/facebook/xapp/messaging/capability/vector/Capabilities;
+
+    iget-object v12, v7, LX/M3R;->A03:Lcom/facebook/auth/usersession/FbUserSession;
+
+    invoke-static {v12, v13, v0}, Lcom/facebook/messaging/sharedcontent/plugins/core/threadsettingsrow/ThreadSettingsSharedContentRow;->A02(Lcom/facebook/auth/usersession/FbUserSession;Lcom/facebook/messaging/model/threads/ThreadSummary;Lcom/facebook/xapp/messaging/capability/vector/Capabilities;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, v7, LX/M3R;->A01:Landroid/content/Context;
+
+    move-object/from16 v19, v0
+
+    iget-object v0, v7, LX/M3R;->A0H:Lcom/facebook/user/model/User;
+
+    move-object/from16 v18, v0
+
+    iget-object v15, v7, LX/M3R;->A0F:LX/Mex;
+
+    iget-object v14, v7, LX/M3R;->A06:Lcom/facebook/messaging/model/threadkey/ThreadKey;
+
+    iget-object v11, v7, LX/M3R;->A0G:Lcom/facebook/mig/scheme/interfaces/MigColorScheme;
+
+    iget-object v10, v7, LX/M3R;->A0R:Ljava/util/List;
+
+    iget-object v9, v7, LX/M3R;->A0Q:Ljava/util/List;
+
+    iget-object v8, v7, LX/M3R;->A02:LX/0Wk;
+
+    iget-boolean v6, v7, LX/M3R;->A0U:Z
+
+    iget-object v5, v7, LX/M3R;->A0P:Ljava/util/List;
+
+    iget-object v4, v7, LX/M3R;->A0M:Ljava/lang/Boolean;
+
+    iget-boolean v3, v7, LX/M3R;->A0T:Z
+
+    iget-object v2, v7, LX/M3R;->A0N:Ljava/lang/Boolean;
+
+    iget-object v1, v7, LX/M3R;->A0O:Ljava/lang/Boolean;
+
+    iget-object v0, v7, LX/M3R;->A0S:LX/j4H;
+
+    move-object/from16 v30, v9
+
+    move-object/from16 v31, v5
+
+    move-object/from16 v32, v0
+
+    move/from16 v33, v6
+
+    move/from16 v34, v3
+
+    move-object/from16 v26, v4
+
+    move-object/from16 v27, v2
+
+    move-object/from16 v28, v1
+
+    move-object/from16 v29, v10
+
+    move-object/from16 v22, v13
+
+    move-object/from16 v23, v15
+
+    move-object/from16 v24, v11
+
+    move-object/from16 v25, v18
+
+    move-object/from16 v18, v19
+
+    move-object/from16 v19, v8
+
+    move-object/from16 v20, v12
+
+    move-object/from16 v21, v14
+
+    invoke-static/range {v18 .. v34}, LX/dX6;->A00(Landroid/content/Context;LX/0Wk;Lcom/facebook/auth/usersession/FbUserSession;Lcom/facebook/messaging/model/threadkey/ThreadKey;Lcom/facebook/messaging/model/threads/ThreadSummary;LX/Mex;Lcom/facebook/mig/scheme/interfaces/MigColorScheme;Lcom/facebook/user/model/User;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/util/List;Ljava/util/List;Ljava/util/List;LX/j4H;ZZ)Lcom/facebook/messaging/sharedcontent/plugins/core/threadsettingsrow/ThreadSettingsSharedContentRow;
+
+    move-result-object v0
+
+    iput-object v0, v7, LX/M3R;->A0V:Lcom/facebook/messaging/sharedcontent/plugins/core/threadsettingsrow/ThreadSettingsSharedContentRow;
+
+    goto :goto_0
+
+    :cond_3
+    sget-object v0, LX/1lZ;->A03:Ljava/lang/Object;
+
+    goto :goto_1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :goto_3
+    invoke-static {}, LX/19z;->A0i()V
+
+    const/4 v0, 0x2
+
+    invoke-static {v0}, LX/0sj;->A0U(I)Z
+
+    goto :goto_4
+
+    :catch_0
+    move-exception v1
+
+    :try_start_1
+    sget-object v0, LX/1lZ;->A03:Ljava/lang/Object;
+
+    iput-object v0, v7, LX/M3R;->A0X:Ljava/lang/Object;
+
+    throw v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    invoke-static {}, LX/19z;->A0i()V
+
+    const/4 v0, 0x2
+
+    invoke-static {v0}, LX/0sj;->A0U(I)Z
+
+    throw v1
+
+    :cond_4
+    const/16 v17, 0x1
+
+    const/16 v16, 0x0
+
+    :goto_4
+    iget-object v1, v7, LX/M3R;->A0X:Ljava/lang/Object;
+
+    sget-object v0, LX/1lZ;->A03:Ljava/lang/Object;
+
+    if-eq v1, v0, :cond_5
+
+    return v17
+
+    :cond_5
+    return v16
+.end method
+
+
+# virtual methods
+.method public Ceu()[Ljava/lang/String;
+    .locals 3
+
+    iget-object v2, p0, LX/M3R;->A0Y:[Ljava/lang/String;
+
+    if-nez v2, :cond_3
+
+    iget v1, p0, LX/M3R;->A00:I
+
+    const/4 v0, -0x1
+
+    if-ne v1, v0, :cond_1
+
+    invoke-direct {p0}, LX/M3R;->A01()Z
+
+    move-result v1
+
+    invoke-direct {p0}, LX/M3R;->A00()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    add-int/lit8 v1, v1, 0x1
+
+    :cond_0
+    iput v1, p0, LX/M3R;->A00:I
+
+    :cond_1
+    new-array v2, v1, [Ljava/lang/String;
+
+    invoke-direct {p0}, LX/M3R;->A01()Z
+
+    move-result v0
+
+    invoke-static {v2, v0}, LX/KDC;->A1Z([Ljava/lang/Object;I)Z
+
+    move-result v1
+
+    invoke-direct {p0}, LX/M3R;->A00()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const-string v0, "search_in_conversation_row"
+
+    aput-object v0, v2, v1
+
+    :cond_2
+    iput-object v2, p0, LX/M3R;->A0Y:[Ljava/lang/String;
+
+    :cond_3
+    return-object v2
+.end method
+
+.method public DID(Ljava/lang/String;)LX/Mdy;
+    .locals 5
+
+    invoke-static {}, LX/19w;->A18()Ljava/util/concurrent/atomic/AtomicInteger;
+
+    move-result-object v4
+
+    iget-object v3, p0, LX/M3R;->A0A:LX/1lm;
+
+    invoke-static {v3}, LX/KDA;->A0a(LX/1lm;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v1, 0x0
+
+    :try_start_0
+    invoke-static {p1}, LX/KD9;->A1X(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-direct {p0}, LX/M3R;->A01()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v3, v2, v4}, LX/KDA;->A18(LX/1lm;Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicInteger;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+
+    :try_start_1
+    iget-object v0, p0, LX/M3R;->A0V:Lcom/facebook/messaging/sharedcontent/plugins/core/threadsettingsrow/ThreadSettingsSharedContentRow;
+
+    invoke-virtual {v0}, Lcom/facebook/messaging/sharedcontent/plugins/core/threadsettingsrow/ThreadSettingsSharedContentRow;->A03()LX/Mdy;
+
+    move-result-object v4
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :try_start_2
+    const-wide/16 v1, 0x4
+
+    invoke-static {v1, v2}, Lcom/facebook/systrace/Systrace;->A0F(J)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    goto :goto_0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+
+    :catch_0
+    move-exception v0
+
+    :try_start_3
+    throw v0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    :catchall_0
+    move-exception v4
+
+    goto :goto_1
+
+    :cond_0
+    :try_start_4
+    invoke-static {p1}, LX/KD9;->A1b(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    invoke-direct {p0}, LX/M3R;->A00()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    invoke-static {v3, v2, v4}, LX/KDA;->A1R(LX/1lm;Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicInteger;)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
+
+    :try_start_5
+    iget-object v4, p0, LX/M3R;->A03:Lcom/facebook/auth/usersession/FbUserSession;
+
+    iget-object v2, p0, LX/M3R;->A01:Landroid/content/Context;
+
+    iget-object v1, p0, LX/M3R;->A07:Lcom/facebook/messaging/model/threads/ThreadSummary;
+
+    iget-object v0, p0, LX/M3R;->A0C:LX/MfN;
+
+    invoke-static {v2, v4, v1, v0}, Lcom/facebook/messaging/search/messages/plugins/core/threadsettingsrow/ThreadSettingsSearchInConversationRow;->A00(Landroid/content/Context;Lcom/facebook/auth/usersession/FbUserSession;Lcom/facebook/messaging/model/threads/ThreadSummary;LX/MfN;)LX/MDN;
+
+    move-result-object v4
+    :try_end_5
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_1
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+
+    :try_start_6
+    const-wide/16 v1, 0x4
+
+    invoke-static {v1, v2}, Lcom/facebook/systrace/Systrace;->A0F(J)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :goto_0
+    const v0, 0x30e3d3dc
+
+    invoke-static {v1, v2, v0}, LX/09T;->A01(JI)V
+
+    :cond_1
+    const/4 v0, 0x2
+
+    invoke-static {v0}, LX/0sj;->A0U(I)Z
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_2
+
+    invoke-virtual {v3}, LX/1lm;->A00()V
+
+    return-object v4
+
+    :catch_1
+    move-exception v0
+
+    :try_start_7
+    throw v0
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+
+    :catchall_1
+    move-exception v4
+
+    :try_start_8
+    const-wide/16 v1, 0x4
+
+    invoke-static {v1, v2}, Lcom/facebook/systrace/Systrace;->A0F(J)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    goto :goto_2
+
+    :goto_1
+    const-wide/16 v1, 0x4
+
+    invoke-static {v1, v2}, Lcom/facebook/systrace/Systrace;->A0F(J)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    :goto_2
+    const v0, 0x30e3d3dc
+
+    invoke-static {v1, v2, v0}, LX/09T;->A01(JI)V
+
+    :cond_2
+    const/4 v0, 0x2
+
+    invoke-static {v0}, LX/0sj;->A0U(I)Z
+
+    throw v4
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_2
+
+    :cond_3
+    invoke-virtual {v3}, LX/1lm;->A00()V
+
+    return-object v1
+
+    :catchall_2
+    move-exception v0
+
+    invoke-virtual {v3}, LX/1lm;->A00()V
+
+    throw v0
+.end method
+
+.method public DIM(Ljava/lang/String;)Lcom/google/common/collect/ImmutableList;
+    .locals 1
+
+    invoke-static {}, LX/19w;->A1I()V
+
+    iget-object v0, p0, LX/M3R;->A0A:LX/1lm;
+
+    invoke-static {v0}, LX/KDE;->A0P(LX/1lm;)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public E0y(Ljava/lang/String;)LX/MN5;
+    .locals 1
+
+    invoke-static {}, LX/19w;->A1I()V
+
+    iget-object v0, p0, LX/M3R;->A0A:LX/1lm;
+
+    invoke-static {v0}, LX/KDC;->A0t(LX/1lm;)LX/MN5;
+
+    move-result-object v0
+
+    return-object v0
+.end method

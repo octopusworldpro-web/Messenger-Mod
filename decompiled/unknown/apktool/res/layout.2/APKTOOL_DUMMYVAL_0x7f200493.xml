@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ecb" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ec8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000d">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ec9" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" fb:APKTOOL_DUMMYVAL_0x7f040a4b="@color.2/APKTOOL_DUMMYVAL_0x7f190056" fb:APKTOOL_DUMMYVAL_0x7f040af0="true" />
+            <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0030" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0eca" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" android:maxLines="2" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" fb:APKTOOL_DUMMYVAL_0x7f040363="APKTOOL_DUMMYVAL_0x7f0b102e" fb:APKTOOL_DUMMYVAL_0x7f040364="APKTOOL_DUMMYVAL_0x7f0b0fbe" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="end|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ecc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a006e" android:src="@drawable.3/fb_ic_dots_3_horizontal_20" android:tint="@color.2/APKTOOL_DUMMYVAL_0x7f190024" android:layout_marginEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a006e" />
+    </com.facebook.resources.ui.FbFrameLayout>
+    <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190024" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ec6" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.facebook.resources.ui.FbFrameLayout>

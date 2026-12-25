@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.facebook.resources.ui.FbTextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0bf2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0bf1" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0bf3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.resources.ui.FbTextView android:textSize="16.0sp" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" />
+    </LinearLayout>
+    <com.facebook.widget.recyclerview.BetterRecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0bf4" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

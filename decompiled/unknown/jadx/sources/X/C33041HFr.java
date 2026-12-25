@@ -1,0 +1,32 @@
+package X;
+
+/* renamed from: X.HFr, reason: case insensitive filesystem */
+/* loaded from: classes8.dex */
+public final class C33041HFr extends C65073VmG implements K6K {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C33041HFr(InterfaceC39780KCt interfaceC39780KCt) {
+        super(interfaceC39780KCt);
+        C65054Vlt.A13(interfaceC39780KCt);
+    }
+
+    @Override // X.K6K
+    public String Cz8() {
+        return this.A00.Cnd(-391211750);
+    }
+
+    @Override // X.K6K
+    public /* bridge */ /* synthetic */ K9W DsV() {
+        InterfaceC39780KCt interfaceC39780KCt = this.A00;
+        Class<?> cls = getClass();
+        Object C0Y = interfaceC39780KCt.C0Y(cls, 112202875);
+        if (C0Y == null) {
+            InterfaceC39780KCt Cne = interfaceC39780KCt.Cne(112202875);
+            C33040HFq c33040HFq = Cne != null ? new C33040HFq(Cne) : null;
+            C0Y = c33040HFq;
+            interfaceC39780KCt.FzG(cls, c33040HFq, 112202875);
+        } else if (C0Y == AbstractC86974Wk.A00) {
+            C0Y = null;
+        }
+        return (C33040HFq) C0Y;
+    }
+}

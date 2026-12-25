@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomRelativeLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04cb" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10ea" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2005bc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="32.0dip" android:layout_alignParentBottom="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    <SeekBar android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10e3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="2.0dip" android:progressDrawable="@drawable.3/reels_seek_bar_drawable" android:minHeight="2.0dip" android:thumbOffset="0.0dip" android:layout_alignParentBottom="true" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" android:splitTrack="false" android:thumbTint="@android:color/transparent" />
+    <com.facebook.video.plugins.SeekBarPreviewThumbnailPlugin android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10e9" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.facebook.widget.CustomRelativeLayout>

@@ -1,0 +1,144 @@
+package X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.gbw, reason: case insensitive filesystem */
+/* loaded from: classes16.dex */
+public final class EnumC95372gbw {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ EnumC95372gbw[] A01;
+    public static final EnumC95372gbw A02;
+    public final String serverValue;
+
+    static {
+        EnumC95372gbw A002 = A00("UNSET_OR_UNRECOGNIZED_ENUM_VALUE", 0);
+        A02 = A002;
+        EnumC95372gbw A003 = A00("ADS_IAB_LINK_HISTORY", 1);
+        EnumC95372gbw A004 = A00("ADS_INTERESTS_HEADER", 2);
+        EnumC95372gbw A005 = A00("ADS_NEW_SIGNAL_EXPANSION", 3);
+        EnumC95372gbw A006 = A00("ADS_NON_PROFIT_SOCIAL_CONTEXT", 4);
+        EnumC95372gbw A007 = A00("ADS_RATINGS_AND_REVIEWS", 5);
+        EnumC95372gbw A008 = A00("ADS_RECONSIDERATION", 6);
+        EnumC95372gbw A009 = A00("ADS_SOCIAL_CONTEXT", 7);
+        EnumC95372gbw A0010 = A00("ALBUM", 8);
+        EnumC95372gbw A0011 = A00("AMA_AUTO_UPGRADE_OPT_OUT_UPSELL", 9);
+        EnumC95372gbw A0012 = A00("BASIC_ADS", 10);
+        EnumC95372gbw A0013 = A00("BLOOD_REQUEST_UPSELL", 11);
+        EnumC95372gbw A0014 = A00("BUMPED_SAVED_STORY", 12);
+        EnumC95372gbw A0015 = A00("BUSINESS_MEMORIES", 13);
+        EnumC95372gbw A0016 = A00("CLICKABLE_TITLE", 14);
+        EnumC95372gbw A0017 = A00("COMMERCE_POST", 15);
+        EnumC95372gbw A0018 = A00("COMMUNITY_INTEREST", 16);
+        EnumC95372gbw A0019 = A00("COMMUNITY_NOTEWORTHY", 17);
+        EnumC95372gbw A0020 = A00("COMMUNITY_POPULAR", 18);
+        EnumC95372gbw A0021 = A00("COMMUNITY_QA_DOWNGRADE_PROMPT", 19);
+        EnumC95372gbw A0022 = A00("COMMUNITY_QA_UPGRADE_PROMPT", 20);
+        EnumC95372gbw A0023 = A00("COMMUNITY_RISING", 21);
+        EnumC95372gbw A0024 = A00("COMMUNITY_TRENDING", 22);
+        EnumC95372gbw A0025 = A00("COMMUNITY_UNCONNECTED", 23);
+        EnumC95372gbw A0026 = A00("CONNECTION_QUESTIONS", 24);
+        EnumC95372gbw A0027 = A00("CORONAVIRUS_GATHER_UPSELL", 25);
+        EnumC95372gbw A0028 = A00("CRISIS_CLOSE_LISTING", 26);
+        EnumC95372gbw A0029 = A00("CRISIS_NEWS_UPSELL", 27);
+        EnumC95372gbw A0030 = A00("DAILY_DIALOGUE_LIGHTWEIGHT", 28);
+        EnumC95372gbw A0031 = A00("EARLY_ACCESS_STORY", 29);
+        EnumC95372gbw A0032 = A00("EGO", 30);
+        EnumC95372gbw A0033 = A00("EXPLORE_RECOMMENDATIONS_UPSELL", 31);
+        EnumC95372gbw A0034 = A00("FACEBOOK_VOICE", 32);
+        EnumC95372gbw A0035 = A00("FAILED_SCHEDULED_POST", 33);
+        EnumC95372gbw A0036 = A00("FALLBACK", 34);
+        EnumC95372gbw A0037 = A00("FEED_HOISTED_STORY", 35);
+        EnumC95372gbw A0038 = A00("FEED_POSITIVE_REACTIONS_BUMP", 36);
+        EnumC95372gbw A0039 = A00("FEED_RESPONSIVE_CONTEXT", 37);
+        EnumC95372gbw A0040 = A00("FISHBOWL_POST_UPSELL", 38);
+        EnumC95372gbw A0041 = A00("FOX_NOTIFIED_ABOUT_POST", 39);
+        EnumC95372gbw A0042 = A00("FOX_SEE_PROFILE", 40);
+        EnumC95372gbw A0043 = A00("FRIENDING_PREVIEW_PUBLIC_CONTENT_HEADER", 41);
+        EnumC95372gbw A0044 = A00("FUNDRAISER_FOR_CAUSE_UPSELL", 42);
+        EnumC95372gbw A0045 = A00("FUNDRAISER_GUIDESTAR_OPT_OUT", 43);
+        EnumC95372gbw A0046 = A00("FUNDRAISER_PERSONAL_CAUSE_UPSELL", 44);
+        EnumC95372gbw A0047 = A00("FUNDRAISER_TIP", 45);
+        EnumC95372gbw A0048 = A00("FUNDRAISER_UPSELL", 46);
+        EnumC95372gbw A0049 = A00("GROUPS_ADMIN_AUTONOMY", 47);
+        EnumC95372gbw A0050 = A00("GROUPS_ADMIN_AUTONOMY_ALERTED", 48);
+        EnumC95372gbw A0051 = A00("GROUPS_ALERTED_CONTENT", 49);
+        EnumC95372gbw A0052 = A00("GROUPS_CONFLICT_ALERT", 50);
+        EnumC95372gbw A0053 = A00("GROUPS_IFR_SOCIAL_CONTEXT", 51);
+        EnumC95372gbw A0054 = A00("GROUPS_MEMBER_BIO", 52);
+        EnumC95372gbw A0055 = A00("GROUPS_MEMBER_WARNING", 53);
+        EnumC95372gbw A0056 = A00("GROUPS_PENDING_POST_APPROVAL", 54);
+        EnumC95372gbw A0057 = A00("GROUPS_SEARCH_SOCIAL_CONTEXT", 55);
+        EnumC95372gbw A0058 = A00("GROUPS_SEO_LLM_TITLE", 56);
+        EnumC95372gbw A0059 = A00("GROUP_EVENTS_UPSELL_CONVERSION", 57);
+        EnumC95372gbw A0060 = A00("GROUP_PRAYER_POST_UPSELL_CONVERSION", 58);
+        EnumC95372gbw A0061 = A00("HAPPY_BIRTHDAY", 59);
+        EnumC95372gbw A0062 = A00("IMPORT_EVENT", 60);
+        EnumC95372gbw A0063 = A00("JOBS_AUTO_CONVERSION", 61);
+        EnumC95372gbw A0064 = A00("JOBS_INTEGRITY", 62);
+        EnumC95372gbw A0065 = A00("JOBS_UPSELL_CONVERSION", 63);
+        EnumC95372gbw A0066 = A00("LEARNING_MODULE", 64);
+        EnumC95372gbw A0067 = A00("LIFE_EVENT_POST_UPGRADE_UPSELL", 65);
+        EnumC95372gbw A0068 = A00("LOOKING_FOR_PLAYERS_POST_UPRADE_PROMPT", 66);
+        EnumC95372gbw A0069 = A00("MOVING_MLE_UPSELL", 67);
+        EnumC95372gbw A0070 = A00("MY_ACTIVITY", 68);
+        EnumC95372gbw A0071 = A00("NATIVE_TEMPLATES", 69);
+        EnumC95372gbw A0072 = A00("PAGES_FEED", 70);
+        EnumC95372gbw A0073 = A00("PAGE_EVENTS_UPSELL_CONVERSION", 71);
+        EnumC95372gbw A0074 = A00("PAGE_JOBS_UPSELL_CONVERSION", 72);
+        EnumC95372gbw A0075 = A00("PAGE_LIKE", 73);
+        EnumC95372gbw A0076 = A00("PAGE_MARKETPLACE_VERTICALS_LISTING_CONVERSION_UPSELL", 74);
+        EnumC95372gbw A0077 = A00("PHOTO_REVIEW_CTA", 75);
+        EnumC95372gbw A0078 = A00("PRODUCT_MATCH_TRANSPARENCY", 76);
+        EnumC95372gbw A0079 = A00("PRODUCT_RECOMMENDATIONS_POST_DOWNGRADE_PROMPT", 77);
+        EnumC95372gbw A0080 = A00("PROFILE_CHANNEL", 78);
+        EnumC95372gbw A0081 = A00("REVIEW_KEYWORDS", 79);
+        EnumC95372gbw A0082 = A00("SHOPS_SYFS", 80);
+        EnumC95372gbw A0083 = A00("SIMPLE_STORY_HEADER", 81);
+        EnumC95372gbw A0084 = A00("SOCIAL_CONTEXT_FRIENDS_FOLLOW", 82);
+        EnumC95372gbw A0085 = A00("SOCIAL_CONTEXT_FRIENDS_REACTIONS", 83);
+        EnumC95372gbw A0086 = A00("STG_SPINOFF_POST_HEADER_UPSELL", 84);
+        EnumC95372gbw A0087 = A00("THROWBACK_SHARED_STORY", 85);
+        EnumC95372gbw A0088 = A00("THROWBACK_SHARED_STORY_V2", 86);
+        EnumC95372gbw A0089 = A00("TITLE_ONLY", 87);
+        EnumC95372gbw A0090 = A00("TITLE_ONLY_WITH_MARGIN_BOTTOM", 88);
+        EnumC95372gbw A0091 = A00("TOPIC_ANNOTAIONS", 89);
+        EnumC95372gbw A0092 = A00("UGC_RECOMMENDATION", 90);
+        EnumC95372gbw A0093 = A00("VIEWER_CONTENT_FLAGGED", 91);
+        EnumC95372gbw A0094 = A00("VOLUNTEERING_PAGE_POST_UPSELL", 92);
+        EnumC95372gbw A0095 = A00("VOLUNTEERING_UPSELL", 93);
+        EnumC95372gbw A0096 = A00("VOLUNTEER_OPPORTUNITY_AUTO_CONVERSION", 94);
+        EnumC95372gbw A0097 = A00("VOTING_POST_UPSELL", 95);
+        EnumC95372gbw A0098 = A00("WAIST", 96);
+        EnumC95372gbw A0099 = A00("WORK_LEARNING", 97);
+        EnumC95372gbw[] enumC95372gbwArr = new EnumC95372gbw[98];
+        System.arraycopy(new EnumC95372gbw[]{A002, A003, A004, A005, A006, A007, A008, A009, A0010, A0011, A0012, A0013, A0014, A0015, A0016, A0017, A0018, A0019, A0020, A0021, A0022, A0023, A0024, A0025, A0026, A0027, A0028}, 0, enumC95372gbwArr, 0, 27);
+        System.arraycopy(new EnumC95372gbw[]{A0029, A0030, A0031, A0032, A0033, A0034, A0035, A0036, A0037, A0038, A0039, A0040, A0041, A0042, A0043, A0044, A0045, A0046, A0047, A0048, A0049, A0050, A0051, A0052, A0053, A0054, A0055}, 0, enumC95372gbwArr, 27, 27);
+        System.arraycopy(new EnumC95372gbw[]{A0056, A0057, A0058, A0059, A0060, A0061, A0062, A0063, A0064, A0065, A0066, A0067, A0068, A0069, A0070, A0071, A0072, A0073, A0074, A0075, A0076, A0077, A0078, A0079, A0080, A0081, A0082}, 0, enumC95372gbwArr, 54, 27);
+        System.arraycopy(new EnumC95372gbw[]{A0083, A0084, A0085, A0086, A0087, A0088, A0089, A0090, A0091, A0092, A0093, A0094, A0095, A0096, A0097, A0098, A0099}, 0, enumC95372gbwArr, 81, 17);
+        A01 = enumC95372gbwArr;
+        A00 = C3BA.A00(enumC95372gbwArr);
+    }
+
+    public EnumC95372gbw(String str, int i, String str2) {
+        this.serverValue = str2;
+    }
+
+    public static EnumC95372gbw A00(String str, int i) {
+        return new EnumC95372gbw(str, i, str);
+    }
+
+    public static EnumC95372gbw valueOf(String str) {
+        return (EnumC95372gbw) Enum.valueOf(EnumC95372gbw.class, str);
+    }
+
+    public static EnumC95372gbw[] values() {
+        return (EnumC95372gbw[]) A01.clone();
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return this.serverValue;
+    }
+}

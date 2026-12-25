@@ -1,0 +1,10 @@
+package com.facebook.cameracore.mediapipeline.services.persistence.implementation;
+
+import com.facebook.cameracore.mediapipeline.arengineservices.interfaces.ServiceConfiguration;
+import com.facebook.cameracore.mediapipeline.services.persistence.interfaces.PersistenceServiceDelegateHybrid;
+import com.facebook.jni.HybridData;
+
+/* loaded from: classes15.dex */
+public final class PersistenceServiceConfigurationHybrid extends ServiceConfiguration {
+    public static final native HybridData initHybrid(PersistenceServiceDelegateHybrid persistenceServiceDelegateHybrid, PersistenceServiceDelegateHybrid persistenceServiceDelegateHybrid2, PersistenceServiceDelegateHybrid persistenceServiceDelegateHybrid3, PersistenceServiceDelegateHybrid persistenceServiceDelegateHybrid4, PersistenceServiceDelegateHybrid persistenceServiceDelegateHybrid5);
+}

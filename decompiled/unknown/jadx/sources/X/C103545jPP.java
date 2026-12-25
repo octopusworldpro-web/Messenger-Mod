@@ -1,0 +1,27 @@
+package X;
+
+/* renamed from: X.jPP, reason: case insensitive filesystem */
+/* loaded from: classes17.dex */
+public final class C103545jPP extends C65073VmG implements InterfaceC108590l80 {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C103545jPP(InterfaceC39780KCt interfaceC39780KCt) {
+        super(interfaceC39780KCt);
+        C65054Vlt.A13(interfaceC39780KCt);
+    }
+
+    @Override // X.InterfaceC108590l80
+    public /* bridge */ /* synthetic */ InterfaceC108753lAi E1y() {
+        InterfaceC39780KCt interfaceC39780KCt = this.A00;
+        Class<?> cls = getClass();
+        Object C0Y = interfaceC39780KCt.C0Y(cls, -108388314);
+        if (C0Y == null) {
+            InterfaceC39780KCt Cne = interfaceC39780KCt.Cne(-108388314);
+            C103544jPO c103544jPO = Cne != null ? new C103544jPO(Cne) : null;
+            C0Y = c103544jPO;
+            interfaceC39780KCt.FzG(cls, c103544jPO, -108388314);
+        } else if (C0Y == AbstractC86974Wk.A00) {
+            C0Y = null;
+        }
+        return (C103544jPO) C0Y;
+    }
+}

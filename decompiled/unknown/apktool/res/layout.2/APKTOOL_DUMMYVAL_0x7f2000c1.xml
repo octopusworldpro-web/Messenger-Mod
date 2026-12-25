@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.browser.lite.chrome.widgets.menu.MenuItemTextView android:orientation="vertical" style="@style.2/APKTOOL_DUMMYVAL_0x7f2100e5"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1370" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101c1" />
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b41" android:visibility="gone" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101c0" />
+</com.facebook.browser.lite.chrome.widgets.menu.MenuItemTextView>

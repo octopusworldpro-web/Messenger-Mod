@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">Введите хотя бы %1$d символов.</item>
+        <item quantity="one">Введите хотя бы %1$d символ.</item>
+        <item quantity="few">Введите хотя бы %1$d символа.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">%1$d переписок</item>
+        <item quantity="one">%1$d переписка</item>
+        <item quantity="few">%1$d переписки</item>
+    </plurals>
+</resources>

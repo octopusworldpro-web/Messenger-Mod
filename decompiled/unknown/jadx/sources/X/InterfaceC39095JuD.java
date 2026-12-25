@@ -1,0 +1,9 @@
+package X;
+
+import com.google.common.collect.ImmutableList;
+
+/* renamed from: X.JuD, reason: case insensitive filesystem */
+/* loaded from: classes8.dex */
+public interface InterfaceC39095JuD extends InterfaceC87874aG {
+    ImmutableList Blj();
+}

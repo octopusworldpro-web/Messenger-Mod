@@ -1,0 +1,83 @@
+.class public final LX/OgZ;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/c56;
+
+
+# instance fields
+.field public A00:LX/1K5;
+
+.field public final A01:Lcom/facebook/graphql/query/GraphQlQueryParamSet;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, LX/5N9;->A0M()Lcom/facebook/graphql/query/GraphQlQueryParamSet;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/OgZ;->A01:Lcom/facebook/graphql/query/GraphQlQueryParamSet;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic AXg()LX/4Kl;
+    .locals 14
+
+    iget-object v1, p0, LX/OgZ;->A00:LX/1K5;
+
+    if-eqz v1, :cond_0
+
+    const-string v0, "EBFetchIsMinosEnabledResponse"
+
+    invoke-static {v0}, LX/Gq0;->A1W(Ljava/lang/String;)V
+
+    return-object v1
+
+    :cond_0
+    const-class v2, LX/NAz;
+
+    sget-object v6, LX/PI2;->A00:LX/PI2;
+
+    const v7, 0x33ce9ca3
+
+    const-wide v9, 0x8fa65d78L
+
+    const/4 v8, 0x0
+
+    const-string v3, "EBFetchIsMinosEnabled"
+
+    const/4 v4, 0x0
+
+    const/4 v0, 0x6
+
+    invoke-static {v0}, LX/5N8;->A00(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    new-instance v1, LX/1K3;
+
+    move-wide v11, v9
+
+    move v13, v8
+
+    invoke-direct/range {v1 .. v13}, LX/1K3;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;IIJJZ)V
+
+    iget-object v0, p0, LX/OgZ;->A01:Lcom/facebook/graphql/query/GraphQlQueryParamSet;
+
+    invoke-static {v0, v1}, LX/Gq0;->A0G(Lcom/facebook/graphql/query/GraphQlQueryParamSet;LX/1K3;)LX/1K5;
+
+    move-result-object v1
+
+    iput-object v1, p0, LX/OgZ;->A00:LX/1K5;
+
+    return-object v1
+.end method

@@ -1,0 +1,164 @@
+.class public final LX/f2t;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# static fields
+.field public static final __redex_internal_original_name:Ljava/lang/String; = "AbstractAudioEncoder$3"
+
+
+# instance fields
+.field public final synthetic A00:Landroid/os/Handler;
+
+.field public final synthetic A01:LX/fMM;
+
+.field public final synthetic A02:LX/ea5;
+
+
+# direct methods
+.method public constructor <init>(Landroid/os/Handler;LX/fMM;LX/ea5;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            null,
+            null,
+            null
+        }
+    .end annotation
+
+    iput-object p2, p0, LX/f2t;->A01:LX/fMM;
+
+    iput-object p1, p0, LX/f2t;->A00:Landroid/os/Handler;
+
+    iput-object p3, p0, LX/f2t;->A02:LX/ea5;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 7
+
+    iget-object v3, p0, LX/f2t;->A02:LX/ea5;
+
+    iget-object v5, p0, LX/f2t;->A01:LX/fMM;
+
+    iget-object v4, p0, LX/f2t;->A00:Landroid/os/Handler;
+
+    const/4 v2, 0x0
+
+    :try_start_0
+    instance-of v0, v3, LX/cz2;
+
+    if-eqz v0, :cond_0
+
+    move-object v6, v3
+
+    check-cast v6, LX/cz2;
+
+    iget-object v0, v6, LX/ea5;->A03:LX/e5B;
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, v6, LX/ea5;->A08:Ljava/lang/Integer;
+
+    sget-object v0, LX/0PC;->A0C:Ljava/lang/Integer;
+
+    if-ne v1, v0, :cond_0
+
+    iget-object v0, v6, LX/ea5;->A03:LX/e5B;
+
+    invoke-static {v0, v6}, LX/cz2;->A00(LX/e5B;LX/cz2;)V
+
+    :cond_0
+    iget-object v0, v3, LX/ea5;->A03:LX/e5B;
+
+    if-eqz v0, :cond_2
+
+    iget-object v1, v3, LX/ea5;->A08:Ljava/lang/Integer;
+
+    sget-object v0, LX/0PC;->A0C:Ljava/lang/Integer;
+
+    if-ne v1, v0, :cond_1
+
+    iget-object v0, v3, LX/ea5;->A03:LX/e5B;
+
+    invoke-static {v0}, LX/dVW;->A00(LX/e5B;)Ljava/lang/Exception;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    throw v0
+
+    :cond_1
+    sget-object v1, LX/dZN;->A00:LX/duF;
+
+    iget-object v0, v3, LX/ea5;->A03:LX/e5B;
+
+    invoke-virtual {v1, v0}, LX/duF;->A03(LX/e5B;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_2
+    sget-object v0, LX/0PC;->A00:Ljava/lang/Integer;
+
+    iput-object v0, v3, LX/ea5;->A08:Ljava/lang/Integer;
+
+    iput-object v2, v3, LX/ea5;->A03:LX/e5B;
+
+    iput-object v2, v3, LX/ea5;->A00:Landroid/media/MediaCodec$BufferInfo;
+
+    iput-object v2, v3, LX/ea5;->A01:Landroid/media/MediaFormat;
+
+    invoke-static {v4, v5}, LX/dvJ;->A00(Landroid/os/Handler;LX/fMM;)V
+
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    :try_start_1
+    invoke-static {v4, v5, v0}, LX/dvJ;->A01(Landroid/os/Handler;LX/fMM;Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    sget-object v0, LX/0PC;->A00:Ljava/lang/Integer;
+
+    iput-object v0, v3, LX/ea5;->A08:Ljava/lang/Integer;
+
+    iput-object v2, v3, LX/ea5;->A03:LX/e5B;
+
+    iput-object v2, v3, LX/ea5;->A00:Landroid/media/MediaCodec$BufferInfo;
+
+    iput-object v2, v3, LX/ea5;->A01:Landroid/media/MediaFormat;
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    sget-object v0, LX/0PC;->A00:Ljava/lang/Integer;
+
+    iput-object v0, v3, LX/ea5;->A08:Ljava/lang/Integer;
+
+    iput-object v2, v3, LX/ea5;->A03:LX/e5B;
+
+    iput-object v2, v3, LX/ea5;->A00:Landroid/media/MediaCodec$BufferInfo;
+
+    iput-object v2, v3, LX/ea5;->A01:Landroid/media/MediaFormat;
+
+    throw v1
+.end method

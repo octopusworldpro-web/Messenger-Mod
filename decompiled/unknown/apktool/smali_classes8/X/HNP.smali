@@ -1,0 +1,30 @@
+.class public final LX/HNP;
+.super LX/VmG;
+.source ""
+
+# interfaces
+.implements LX/PZY;
+
+
+# direct methods
+.method public constructor <init>(LX/KCt;)V
+    .locals 0
+
+    invoke-static {p1}, LX/Vlt;->A13(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p1}, LX/VmG;-><init>(LX/KCt;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic AJK()LX/Pjy;
+    .locals 1
+
+    invoke-static {p0}, LX/HNq;->A00(LX/VmG;)LX/HNq;
+
+    move-result-object v0
+
+    return-object v0
+.end method

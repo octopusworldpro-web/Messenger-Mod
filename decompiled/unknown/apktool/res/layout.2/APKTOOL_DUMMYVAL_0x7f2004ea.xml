@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:paddingHorizontal="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009">
+        <com.facebook.payments.ui.DollarIconEditText android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0139" android:gravity="center" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e1a" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190128" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <com.facebook.widget.text.BetterTextView android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e3d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.facebook.widget.CustomLinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e31" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" android:layout_centerInParent="true" />
+        <com.facebook.widget.text.BetterTextView android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e35" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:maxLines="1" />
+    </com.facebook.widget.CustomLinearLayout>
+</com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>

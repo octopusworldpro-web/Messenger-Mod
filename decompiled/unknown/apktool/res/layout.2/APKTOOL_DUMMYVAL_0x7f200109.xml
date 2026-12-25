@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbFrameLayout style="@style.2/APKTOOL_DUMMYVAL_0x7f210596">
+        <com.facebook.messaging.composer.ComposerActionButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0496" android:layout_width="fill_parent" android:layout_height="fill_parent" android:contentDescription="@null" />
+    </com.facebook.resources.ui.FbFrameLayout>
+    <com.facebook.messaging.composer.ComposerActionButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b048c" android:src="@drawable.4/msgr_ic_composer_collapse_custom" android:contentDescription="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f210596" />
+    <com.facebook.messaging.composer.ComposerActionButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b048b" android:contentDescription="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f210596" />
+    <com.facebook.messaging.composer.ComposerActionButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b048f" android:contentDescription="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f210596" />
+</merge>

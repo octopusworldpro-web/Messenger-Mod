@@ -1,0 +1,19 @@
+package X;
+
+import java.util.BitSet;
+
+/* renamed from: X.TMx, reason: case insensitive filesystem */
+/* loaded from: classes12.dex */
+public final class C59620TMx extends C3G4 {
+    public C25611Wa A00;
+    public C60141Tcu A01;
+    public BitSet A02;
+    public String[] A03;
+
+    @Override // X.C3G4
+    public /* bridge */ /* synthetic */ C1HM A26() {
+        C3G4.A07(this.A02, this.A03, 7);
+        A0E();
+        return this.A01;
+    }
+}

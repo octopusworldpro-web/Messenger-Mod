@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03d1" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a007f" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a007f" android:src="@drawable/orca_chat_head_overlay" android:adjustViewBounds="true" />
+    <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03d0" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0076" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0076" android:adjustViewBounds="true" />
+</merge>

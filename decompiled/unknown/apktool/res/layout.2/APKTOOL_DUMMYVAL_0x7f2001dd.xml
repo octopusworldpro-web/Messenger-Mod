@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.fbui.popover.PopoverViewFlipper android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073a" android:background="?APKTOOL_DUMMYVAL_0x7f040a65" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</merge>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">Vnesi najmanj %1$d znakov.</item>
+        <item quantity="one">Vnesi najmanj %1$d znak.</item>
+        <item quantity="two">Vnesi najmanj %1$d znaka.</item>
+        <item quantity="few">Vnesi najmanj %1$d znake.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">Št. pogovorov: %1$d</item>
+    </plurals>
+</resources>

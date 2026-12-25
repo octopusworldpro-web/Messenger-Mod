@@ -1,0 +1,186 @@
+package X;
+
+import com.facebook.auth.usersession.FbUserSession;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.functions.Function3;
+
+/* loaded from: classes12.dex */
+public final class U90 {
+    public float A00;
+    public float A01;
+    public int A02;
+    public long A03;
+    public long A04;
+    public long A05;
+    public FbUserSession A06;
+    public VZK A07;
+    public C1HM A08;
+    public XUB A09;
+    public U4F A0A;
+    public C61179TzD A0B;
+    public C61247U1e A0C;
+    public C98226hbQ A0D;
+    public RXW A0E;
+    public C61800UOa A0F;
+    public U4G A0G;
+    public InterfaceC64559Vdj A0H;
+    public UNj A0I;
+    public InterfaceC64560Vdk A0J;
+    public C61665UIb A0K;
+    public C62707Uni A0L;
+    public UO6 A0M;
+    public URF A0N;
+    public C62074Uas A0O;
+    public C61067TxJ A0P;
+    public C61410U8a A0Q;
+    public SZJ A0R;
+    public InterfaceC84854Kj A0S;
+    public Function0 A0T;
+    public Function0 A0U;
+    public Function0 A0V;
+    public Function0 A0W;
+    public Function0 A0X;
+    public Function0 A0Y;
+    public Function0 A0Z;
+    public Function0 A0a;
+    public Function0 A0b;
+    public Function0 A0c;
+    public Function0 A0d;
+    public Function0 A0e;
+    public Function0 A0f;
+    public Function0 A0g;
+    public Function0 A0h;
+    public Function0 A0i;
+    public Function0 A0j;
+    public Function0 A0k;
+    public Function0 A0l;
+    public Function0 A0m;
+    public Function0 A0n;
+    public Function0 A0o;
+    public Function1 A0p;
+    public Function1 A0q;
+    public Function1 A0r;
+    public Function1 A0s;
+    public Function1 A0t;
+    public Function1 A0u;
+    public Function1 A0v;
+    public Function1 A0w;
+    public Function1 A0x;
+    public Function1 A0y;
+    public Function1 A0z;
+    public Function1 A10;
+    public Function1 A11;
+    public Function1 A12;
+    public Function1 A13;
+    public Function1 A14;
+    public Function1 A15;
+    public Function1 A16;
+    public Function1 A17;
+    public Function1 A18;
+    public Function1 A19;
+    public Function1 A1A;
+    public Function1 A1B;
+    public Function1 A1C;
+    public Function1 A1D;
+    public Function1 A1E;
+    public Function1 A1F;
+    public Function1 A1G;
+    public InterfaceC102348j4H A1H;
+    public InterfaceC102348j4H A1I;
+    public InterfaceC102348j4H A1J;
+    public InterfaceC102348j4H A1K;
+    public InterfaceC102348j4H A1L;
+    public InterfaceC102348j4H A1M;
+    public InterfaceC102348j4H A1N;
+    public InterfaceC102348j4H A1O;
+    public InterfaceC102348j4H A1P;
+    public InterfaceC102348j4H A1Q;
+    public InterfaceC102348j4H A1R;
+    public InterfaceC102348j4H A1S;
+    public InterfaceC102348j4H A1T;
+    public InterfaceC102348j4H A1U;
+    public InterfaceC102348j4H A1V;
+    public InterfaceC102348j4H A1W;
+    public InterfaceC102348j4H A1X;
+    public InterfaceC102348j4H A1Y;
+    public InterfaceC102348j4H A1Z;
+    public Function3 A1a;
+    public Function3 A1b;
+    public Function3 A1c;
+    public InterfaceC87864aF A1d;
+    public InterfaceC27615Dvv A1e;
+    public InterfaceC27615Dvv A1f;
+    public InterfaceC27615Dvv A1g;
+    public InterfaceC27615Dvv A1h;
+    public InterfaceC27615Dvv A1i;
+    public InterfaceC27615Dvv A1j;
+    public InterfaceC27615Dvv A1k;
+    public InterfaceC27615Dvv A1l;
+    public InterfaceC27615Dvv A1m;
+    public InterfaceC27615Dvv A1n;
+    public InterfaceC27615Dvv A1o;
+    public InterfaceC27615Dvv A1p;
+    public InterfaceC27615Dvv A1q;
+    public InterfaceC27615Dvv A1r;
+    public InterfaceC27615Dvv A1s;
+    public InterfaceC27615Dvv A1t;
+    public boolean A1u;
+    public boolean A1v;
+    public boolean A1w;
+    public boolean A1x;
+    public boolean A1y;
+    public boolean A1z;
+    public boolean A20;
+    public boolean A21;
+    public boolean A22;
+    public boolean A23;
+    public boolean A24;
+    public boolean A25;
+    public boolean A26;
+    public boolean A27;
+    public boolean A28;
+    public boolean A29;
+    public boolean A2A;
+    public boolean A2B;
+    public boolean A2C;
+    public boolean A2D;
+    public boolean A2E;
+    public boolean A2F;
+    public boolean A2G;
+    public boolean A2H;
+    public boolean A2I;
+    public boolean A2J;
+    public boolean A2K;
+    public boolean A2L;
+    public boolean A2M;
+    public boolean A2N;
+    public boolean A2O;
+    public boolean A2P;
+    public boolean A2Q;
+    public boolean A2R;
+    public boolean A2S;
+    public boolean A2T;
+    public boolean A2U;
+    public boolean A2V;
+    public boolean A2W;
+    public boolean A2X;
+    public boolean A2Y;
+    public boolean A2Z;
+
+    public boolean equals(Object obj) {
+        if (this != obj) {
+            if (obj instanceof U90) {
+                U90 u90 = (U90) obj;
+                if (!C65054Vlt.areEqual(this.A0L, u90.A0L) || this.A02 != u90.A02 || !C65054Vlt.areEqual(this.A0H, u90.A0H) || !C65054Vlt.areEqual(this.A0J, u90.A0J) || !C65054Vlt.areEqual(this.A06, u90.A06) || this.A2X != u90.A2X || !C65054Vlt.areEqual(this.A0K, u90.A0K) || this.A04 != u90.A04 || this.A03 != u90.A03 || this.A2Q != u90.A2Q || this.A22 != u90.A22 || this.A23 != u90.A23 || this.A2W != u90.A2W || !C65054Vlt.areEqual(this.A0B, u90.A0B) || !C65054Vlt.areEqual(this.A0t, u90.A0t) || !C65054Vlt.areEqual(this.A1f, u90.A1f) || !C65054Vlt.areEqual(this.A0s, u90.A0s) || !C65054Vlt.areEqual(this.A1e, u90.A1e) || !C65054Vlt.areEqual(this.A0l, u90.A0l) || !C65054Vlt.areEqual(this.A08, u90.A08) || !C65054Vlt.areEqual(this.A1t, u90.A1t) || this.A2M != u90.A2M || !C65054Vlt.areEqual(this.A0m, u90.A0m) || !C65054Vlt.areEqual(this.A0Y, u90.A0Y) || !C65054Vlt.areEqual(this.A0X, u90.A0X) || !C65054Vlt.areEqual(this.A07, u90.A07) || !C65054Vlt.areEqual(this.A0W, u90.A0W) || !C65054Vlt.areEqual(this.A0S, u90.A0S) || this.A2T != u90.A2T || this.A2U != u90.A2U || this.A2S != u90.A2S || this.A26 != u90.A26 || this.A1v != u90.A1v || this.A27 != u90.A27 || this.A1u != u90.A1u || this.A24 != u90.A24 || this.A28 != u90.A28 || this.A2K != u90.A2K || this.A2L != u90.A2L || !C65054Vlt.areEqual(this.A0E, u90.A0E) || !C65054Vlt.areEqual(this.A0D, u90.A0D) || !C65054Vlt.areEqual(this.A09, u90.A09) || this.A2H != u90.A2H || this.A25 != u90.A25 || this.A2N != u90.A2N || !C65054Vlt.areEqual(this.A1Z, u90.A1Z) || !C65054Vlt.areEqual(this.A1j, u90.A1j) || this.A2B != u90.A2B || !C65054Vlt.areEqual(this.A0a, u90.A0a) || !C65054Vlt.areEqual(this.A0G, u90.A0G) || !C65054Vlt.areEqual(this.A0o, u90.A0o) || this.A2D != u90.A2D || this.A2E != u90.A2E || this.A2I != u90.A2I || this.A2Y != u90.A2Y || this.A21 != u90.A21 || !C65054Vlt.areEqual(this.A1r, u90.A1r) || this.A2Z != u90.A2Z || !C65054Vlt.areEqual(this.A1h, u90.A1h) || !C65054Vlt.areEqual(this.A0R, u90.A0R) || !C65054Vlt.areEqual(this.A1l, u90.A1l) || this.A2C != u90.A2C || !C65054Vlt.areEqual(this.A1k, u90.A1k) || !C65054Vlt.areEqual(this.A1s, u90.A1s) || !C65054Vlt.areEqual(this.A1i, u90.A1i) || !C65054Vlt.areEqual(this.A0P, u90.A0P) || this.A05 != u90.A05 || Float.compare(this.A01, u90.A01) != 0 || !C65054Vlt.areEqual(this.A1N, u90.A1N) || !C65054Vlt.areEqual(this.A12, u90.A12) || !C65054Vlt.areEqual(this.A0q, u90.A0q) || !C65054Vlt.areEqual(this.A0p, u90.A0p) || !C65054Vlt.areEqual(this.A1W, u90.A1W) || this.A2V != u90.A2V || !C65054Vlt.areEqual(this.A0M, u90.A0M) || !C65054Vlt.areEqual(this.A0N, u90.A0N) || !C65054Vlt.areEqual(this.A0I, u90.A0I) || !C65054Vlt.areEqual(this.A1g, u90.A1g) || !C65054Vlt.areEqual(this.A0T, u90.A0T) || !C65054Vlt.areEqual(this.A0r, u90.A0r) || this.A1z != u90.A1z || this.A2G != u90.A2G || this.A2J != u90.A2J || !C65054Vlt.areEqual(this.A1m, u90.A1m) || !C65054Vlt.areEqual(this.A0V, u90.A0V) || !C65054Vlt.areEqual(this.A0U, u90.A0U) || Float.compare(this.A00, u90.A00) != 0 || !C65054Vlt.areEqual(this.A13, u90.A13) || !C65054Vlt.areEqual(this.A1C, u90.A1C) || !C65054Vlt.areEqual(this.A14, u90.A14) || !C65054Vlt.areEqual(this.A1B, u90.A1B) || !C65054Vlt.areEqual(this.A0g, u90.A0g) || !C65054Vlt.areEqual(this.A0u, u90.A0u) || !C65054Vlt.areEqual(this.A0Z, u90.A0Z) || !C65054Vlt.areEqual(this.A0v, u90.A0v) || !C65054Vlt.areEqual(this.A1F, u90.A1F) || !C65054Vlt.areEqual(this.A1d, u90.A1d) || !C65054Vlt.areEqual(this.A1U, u90.A1U) || !C65054Vlt.areEqual(this.A1T, u90.A1T) || !C65054Vlt.areEqual(this.A1S, u90.A1S) || !C65054Vlt.areEqual(this.A1D, u90.A1D) || !C65054Vlt.areEqual(this.A1E, u90.A1E) || !C65054Vlt.areEqual(this.A10, u90.A10) || !C65054Vlt.areEqual(this.A0x, u90.A0x) || !C65054Vlt.areEqual(this.A0y, u90.A0y) || !C65054Vlt.areEqual(this.A0w, u90.A0w) || !C65054Vlt.areEqual(this.A0z, u90.A0z) || !C65054Vlt.areEqual(this.A19, u90.A19) || !C65054Vlt.areEqual(this.A17, u90.A17) || !C65054Vlt.areEqual(this.A16, u90.A16) || !C65054Vlt.areEqual(this.A15, u90.A15) || !C65054Vlt.areEqual(this.A18, u90.A18) || !C65054Vlt.areEqual(this.A0b, u90.A0b) || !C65054Vlt.areEqual(this.A0c, u90.A0c) || !C65054Vlt.areEqual(this.A0e, u90.A0e) || !C65054Vlt.areEqual(this.A0d, u90.A0d) || !C65054Vlt.areEqual(this.A0f, u90.A0f) || !C65054Vlt.areEqual(this.A1J, u90.A1J) || !C65054Vlt.areEqual(this.A1I, u90.A1I) || !C65054Vlt.areEqual(this.A1O, u90.A1O) || !C65054Vlt.areEqual(this.A1H, u90.A1H) || !C65054Vlt.areEqual(this.A1Q, u90.A1Q) || !C65054Vlt.areEqual(this.A1c, u90.A1c) || !C65054Vlt.areEqual(this.A1R, u90.A1R) || !C65054Vlt.areEqual(this.A1X, u90.A1X) || !C65054Vlt.areEqual(this.A1Y, u90.A1Y) || !C65054Vlt.areEqual(this.A1K, u90.A1K) || !C65054Vlt.areEqual(this.A1V, u90.A1V) || !C65054Vlt.areEqual(this.A1b, u90.A1b) || !C65054Vlt.areEqual(this.A1P, u90.A1P) || !C65054Vlt.areEqual(this.A1a, u90.A1a) || !C65054Vlt.areEqual(this.A1L, u90.A1L) || !C65054Vlt.areEqual(this.A11, u90.A11) || !C65054Vlt.areEqual(this.A1A, u90.A1A) || this.A2F != u90.A2F || this.A29 != u90.A29 || this.A2P != u90.A2P || this.A2O != u90.A2O || this.A1y != u90.A1y || this.A1x != u90.A1x || this.A1w != u90.A1w || this.A20 != u90.A20 || !C65054Vlt.areEqual(this.A1q, u90.A1q) || !C65054Vlt.areEqual(this.A0A, u90.A0A) || !C65054Vlt.areEqual(this.A0Q, u90.A0Q) || !C65054Vlt.areEqual(this.A1o, u90.A1o) || !C65054Vlt.areEqual(this.A0O, u90.A0O) || this.A2A != u90.A2A || this.A2R != u90.A2R || !C65054Vlt.areEqual(this.A0C, u90.A0C) || !C65054Vlt.areEqual(this.A0F, u90.A0F) || !C65054Vlt.A1E() || !C65054Vlt.areEqual(this.A1G, u90.A1G) || !C65054Vlt.areEqual(this.A1M, u90.A1M) || !C65054Vlt.areEqual(this.A1n, u90.A1n) || !C65054Vlt.areEqual(this.A1p, u90.A1p) || !C65054Vlt.areEqual(this.A0j, u90.A0j) || !C65054Vlt.areEqual(this.A0i, u90.A0i) || !C65054Vlt.areEqual(this.A0k, u90.A0k) || !C65054Vlt.areEqual(this.A0h, u90.A0h) || !C65054Vlt.areEqual(this.A0n, u90.A0n)) {
+                }
+            }
+            return false;
+        }
+        return true;
+    }
+
+    public int hashCode() {
+        return ((((((((((((((((((((AbstractC52542mD.A03(this.A2R, AbstractC52542mD.A03(this.A2A, (AnonymousClass002.A05(this.A1o, (((AnonymousClass002.A05(this.A1q, AbstractC52542mD.A03(this.A20, AbstractC52542mD.A03(this.A1w, AbstractC52542mD.A03(this.A1x, AbstractC52542mD.A03(this.A1y, AbstractC52542mD.A03(this.A2O, AbstractC52542mD.A03(this.A2P, AbstractC52542mD.A03(this.A29, AbstractC52542mD.A03(this.A2F, AnonymousClass002.A05(this.A1A, AnonymousClass002.A05(this.A11, AnonymousClass002.A05(this.A1L, AnonymousClass002.A05(this.A1a, AnonymousClass002.A05(this.A1P, AnonymousClass002.A05(this.A1b, AnonymousClass002.A05(this.A1V, (AnonymousClass002.A05(this.A1K, AnonymousClass002.A05(this.A1Y, AnonymousClass002.A05(this.A1X, AnonymousClass002.A05(this.A1R, AnonymousClass002.A05(this.A1c, AnonymousClass002.A05(this.A1Q, AnonymousClass002.A05(this.A1H, AnonymousClass002.A05(this.A1O, AnonymousClass002.A05(this.A1I, AnonymousClass002.A05(this.A1J, AnonymousClass002.A05(this.A0f, AnonymousClass002.A05(this.A0d, AnonymousClass002.A05(this.A0e, AnonymousClass002.A05(this.A0c, AnonymousClass002.A05(this.A0b, AnonymousClass002.A05(this.A18, AnonymousClass002.A05(this.A15, AnonymousClass002.A05(this.A16, AnonymousClass002.A05(this.A17, AnonymousClass002.A05(this.A19, AnonymousClass002.A05(this.A0z, AnonymousClass002.A05(this.A0w, AnonymousClass002.A05(this.A0y, AnonymousClass002.A05(this.A0x, AnonymousClass002.A05(this.A10, AnonymousClass002.A05(this.A1E, AnonymousClass002.A05(this.A1D, AnonymousClass002.A05(this.A1S, AnonymousClass002.A05(this.A1T, AnonymousClass002.A05(this.A1U, AnonymousClass002.A05(this.A1d, AnonymousClass002.A05(this.A1F, AnonymousClass002.A05(this.A0v, (AnonymousClass002.A05(this.A0u, (AnonymousClass002.A05(this.A1B, AnonymousClass002.A05(this.A14, AnonymousClass002.A05(this.A1C, AnonymousClass002.A05(this.A13, C1A0.A01(AnonymousClass002.A05(this.A0U, AnonymousClass002.A05(this.A0V, AnonymousClass002.A05(this.A1m, AbstractC52542mD.A03(this.A2J, AbstractC52542mD.A03(this.A2G, AbstractC52542mD.A03(this.A1z, AnonymousClass002.A05(this.A0r, AnonymousClass002.A05(this.A0T, AnonymousClass002.A05(this.A1g, AnonymousClass002.A05(this.A0I, AnonymousClass002.A05(this.A0N, AnonymousClass002.A05(this.A0M, AbstractC52542mD.A03(this.A2V, AnonymousClass002.A05(this.A1W, AnonymousClass002.A05(this.A0p, AnonymousClass002.A05(this.A0q, AnonymousClass002.A05(this.A12, AnonymousClass002.A05(this.A1N, C1A0.A01(AnonymousClass002.A02(this.A05, AnonymousClass002.A05(this.A0P, AnonymousClass002.A05(this.A1i, AnonymousClass002.A05(this.A1s, AnonymousClass002.A05(this.A1k, AbstractC52542mD.A03(this.A2C, AnonymousClass002.A05(this.A1l, AnonymousClass002.A05(this.A0R, AnonymousClass002.A05(this.A1h, AbstractC52542mD.A03(this.A2Z, AnonymousClass002.A05(this.A1r, AbstractC52542mD.A03(this.A21, AbstractC52542mD.A03(this.A2Y, AbstractC52542mD.A03(this.A2I, AbstractC52542mD.A03(this.A2E, AbstractC52542mD.A03(this.A2D, AnonymousClass002.A05(this.A0o, (AnonymousClass002.A05(this.A0a, AbstractC52542mD.A03(this.A2B, AnonymousClass002.A05(this.A1j, AnonymousClass002.A05(this.A1Z, AbstractC52542mD.A03(this.A2N, AbstractC52542mD.A03(this.A25, AbstractC52542mD.A03(this.A2H, AnonymousClass002.A05(this.A09, AnonymousClass002.A05(this.A0D, AnonymousClass002.A05(this.A0E, AbstractC52542mD.A03(this.A2L, AbstractC52542mD.A03(this.A2K, AbstractC52542mD.A03(this.A28, AbstractC52542mD.A03(this.A24, AbstractC52542mD.A03(this.A1u, AbstractC52542mD.A03(this.A27, AbstractC52542mD.A03(this.A1v, AbstractC52542mD.A03(this.A26, AbstractC52542mD.A03(this.A2S, AbstractC52542mD.A03(this.A2U, AbstractC52542mD.A03(this.A2T, AnonymousClass002.A05(this.A0S, AnonymousClass002.A05(this.A0W, AnonymousClass002.A05(this.A07, AnonymousClass002.A05(this.A0X, AnonymousClass002.A05(this.A0Y, AnonymousClass002.A05(this.A0m, AbstractC52542mD.A03(this.A2M, (((((((AnonymousClass002.A05(this.A0s, (AnonymousClass002.A05(this.A0t, (AbstractC52542mD.A03(this.A2W, AbstractC52542mD.A03(this.A23, AbstractC52542mD.A03(this.A22, AbstractC52542mD.A03(this.A2Q, AnonymousClass002.A02(this.A03, AnonymousClass002.A02(this.A04, AnonymousClass002.A05(this.A0K, AbstractC52542mD.A03(this.A2X, AnonymousClass002.A05(this.A06, AnonymousClass002.A05(this.A0J, AnonymousClass002.A05(this.A0H, (AbstractC213519w.A04(this.A0L) + this.A02) * 31))))))))))) + AnonymousClass002.A04(this.A0B)) * 31) + AnonymousClass002.A04(this.A1f)) * 31) + AnonymousClass002.A04(this.A1e)) * 31) + AnonymousClass002.A04(this.A0l)) * 31) + AnonymousClass002.A04(this.A08)) * 31) + AnonymousClass002.A04(this.A1t)) * 31)))))))))))))))))))))))))))) + AnonymousClass002.A04(this.A0G)) * 31))))))))))))))))), this.A01))))))))))))))))))), this.A00))))) + AnonymousClass002.A04(this.A0g)) * 31) + AnonymousClass002.A04(this.A0Z)) * 31))))))))))))))))))))))))))))))))) + AbstractC52542mD.A00()) * 31)))))))))))))))) + AnonymousClass002.A04(this.A0A)) * 31) + AnonymousClass002.A04(this.A0Q)) * 31) + AnonymousClass002.A04(this.A0O)) * 31)) + AnonymousClass002.A04(this.A0C)) * 31) + AnonymousClass002.A04(this.A0F)) * 31 * 31) + AnonymousClass002.A04(this.A1G)) * 31) + AnonymousClass002.A04(this.A1M)) * 31) + AnonymousClass002.A04(this.A1n)) * 31) + AnonymousClass002.A04(this.A1p)) * 31) + AnonymousClass002.A04(this.A0j)) * 31) + AnonymousClass002.A04(this.A0i)) * 31) + AnonymousClass002.A04(this.A0k)) * 31) + AnonymousClass002.A04(this.A0h)) * 31) + C1A0.A02(this.A0n);
+    }
+}

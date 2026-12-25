@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0cc5" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="fill_parent" android:foreground="@drawable.3/titlebar_icon_button_fds_pressstate_foreground" android:scaleType="center" android:minWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:foregroundGravity="center" android:contentDescription="@null" fb:APKTOOL_DUMMYVAL_0x7f0406e5="?APKTOOL_DUMMYVAL_0x7f040d20" />
+        <LinearLayout android:gravity="left" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a31" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+        <FrameLayout android:gravity="start|bottom|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b098b" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <com.facebook.resources.ui.FbTextView android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1360" android:layout_width="wrap_content" android:layout_height="fill_parent" style="@style.2/APKTOOL_DUMMYVAL_0x7f210139" />
+            <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0565" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10b2" android:visibility="gone" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b10b1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+        <LinearLayout android:gravity="right" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b006b" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minWidth="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+    </LinearLayout>
+    <ViewStub android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0615" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200656" android:inflatedId="@id/APKTOOL_DUMMYVAL_0x7f0b0613" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0074" />
+</com.facebook.resources.ui.FbFrameLayout>

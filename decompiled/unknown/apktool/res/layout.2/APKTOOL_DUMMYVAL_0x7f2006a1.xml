@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14c7" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14c9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.2/wifi_top_bar" android:tintMode="src_in" />
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14c8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.2/wifi_middle_bar" android:tintMode="src_in" />
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b14c5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.2/wifi_bottom_bar" android:tintMode="src_in" />
+</FrameLayout>

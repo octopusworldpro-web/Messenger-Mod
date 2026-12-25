@@ -1,0 +1,12 @@
+.class public final LX/Wao;
+.super LX/XJi;
+.source ""
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# instance fields
+.field public A00:Lcom/google/common/collect/ImmutableList;

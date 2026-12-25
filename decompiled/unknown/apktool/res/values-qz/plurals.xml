@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">စကားေျပာခန္း %1$d ခု</item>
+    </plurals>
+</resources>

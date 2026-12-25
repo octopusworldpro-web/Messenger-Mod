@@ -1,0 +1,57 @@
+.class public final LX/8ei;
+.super LX/51n;
+.source ""
+
+
+# static fields
+.field public static final A00:LX/Jmc;
+
+.field public static final A01:Lcom/google/common/collect/ImmutableList;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    sget-object v1, LX/8ej;->A00:LX/1Cb;
+
+    invoke-static {v1}, Lcom/google/common/collect/ImmutableList;->of(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object v0
+
+    sput-object v0, LX/8ei;->A01:Lcom/google/common/collect/ImmutableList;
+
+    invoke-static {v1}, Lcom/google/common/collect/ImmutableList;->of(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object v1
+
+    new-instance v0, LX/1qe;
+
+    invoke-direct {v0, v1}, LX/1qe;-><init>(Lcom/google/common/collect/ImmutableList;)V
+
+    sput-object v0, LX/8ei;->A00:LX/Jmc;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 3
+
+    sget-object v2, LX/8ei;->A01:Lcom/google/common/collect/ImmutableList;
+
+    sget-object v1, LX/8ei;->A00:LX/Jmc;
+
+    const-string v0, "closed_download_preview_sticker_packs"
+
+    invoke-direct {p0, v1, v2, v0}, LX/51n;-><init>(LX/Jmc;Lcom/google/common/collect/ImmutableList;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public A08(Landroid/database/sqlite/SQLiteDatabase;II)V
+    .locals 0
+
+    return-void
+.end method

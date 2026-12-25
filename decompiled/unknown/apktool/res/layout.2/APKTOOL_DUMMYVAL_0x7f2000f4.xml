@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="?APKTOOL_DUMMYVAL_0x7f040441" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="2.0dip" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0412" android:padding="8.0dip" android:focusable="true" android:visibility="visible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:src="@drawable.3/fb_ic_cross_24" android:layout_marginStart="4.0dip" app:APKTOOL_DUMMYVAL_0x7f0407d4="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407ee="APKTOOL_DUMMYVAL_0x7f0b0de6" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginVertical="8.0dip" app:APKTOOL_DUMMYVAL_0x7f0407d4="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407da="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407e4="0.5" app:APKTOOL_DUMMYVAL_0x7f0407ee="APKTOOL_DUMMYVAL_0x7f0b0de6">
+            <TextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textStyle="bold" android:textColor="?APKTOOL_DUMMYVAL_0x7f040476" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0115" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b11d0" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.2/fb_ic_privacy_filled_8" android:paddingHorizontal="6.0dip" />
+                <TextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textColor="?APKTOOL_DUMMYVAL_0x7f0404a2" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b141d" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ProgressBar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f24" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="1.0dip" style="?android:progressBarStyleHorizontal" />
+    <com.facebook.secure.securewebview.SecureWebView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b03e6" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06cc" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="16.0dip">
+        <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06cd" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable.2/fb_ic_cross_circle_filled_24" />
+        <TextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0059" android:textStyle="bold" android:textColor="?APKTOOL_DUMMYVAL_0x7f040476" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06d1" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="center" />
+        <TextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002f" android:textColor="?APKTOOL_DUMMYVAL_0x7f0404a2" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06d0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="center" />
+    </LinearLayout>
+</LinearLayout>

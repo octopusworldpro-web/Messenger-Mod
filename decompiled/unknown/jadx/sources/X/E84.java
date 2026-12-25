@@ -1,0 +1,8 @@
+package X;
+
+/* loaded from: classes7.dex */
+public final class E84 extends C3I9 implements InterfaceC87874aG {
+    public E84(int i, int[] iArr) {
+        super(i, iArr);
+    }
+}

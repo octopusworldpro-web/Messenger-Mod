@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomFrameLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b128f" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1294" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e8f" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0010" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1295" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200629" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.fbui.widget.text.ImageWithTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1293" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@null" android:drawablePadding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" fb:APKTOOL_DUMMYVAL_0x7f0402d0="APKTOOL_DUMMYVAL_0x7f0b1397" />
+        <com.facebook.fbui.widget.text.ImageWithTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b127f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@null" android:drawablePadding="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" fb:APKTOOL_DUMMYVAL_0x7f0402cc="@drawable.4/media_error_icon" fb:APKTOOL_DUMMYVAL_0x7f0402d0="APKTOOL_DUMMYVAL_0x7f0b1397" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0017" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1292" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@null" />
+    </LinearLayout>
+    <com.facebook.litho.LithoView android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b127e" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.facebook.widget.CustomFrameLayout>

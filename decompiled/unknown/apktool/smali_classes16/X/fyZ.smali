@@ -1,0 +1,62 @@
+.class public final LX/fyZ;
+.super LX/VmG;
+.source ""
+
+# interfaces
+.implements LX/iyg;
+
+
+# direct methods
+.method public constructor <init>(LX/KCt;)V
+    .locals 0
+
+    invoke-static {p1}, LX/Vlt;->A13(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p1}, LX/VmG;-><init>(LX/KCt;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic ALd()LX/iug;
+    .locals 2
+
+    invoke-static {p0}, LX/faq;->A0Y(LX/VmG;)LX/KCt;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    new-instance v0, LX/fyW;
+
+    invoke-direct {v0, v1}, LX/fyW;-><init>(LX/KCt;)V
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic ANu()LX/j1A;
+    .locals 2
+
+    invoke-static {p0}, LX/faq;->A0Z(LX/VmG;)LX/KCt;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    new-instance v0, LX/fyY;
+
+    invoke-direct {v0, v1}, LX/fyY;-><init>(LX/KCt;)V
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method

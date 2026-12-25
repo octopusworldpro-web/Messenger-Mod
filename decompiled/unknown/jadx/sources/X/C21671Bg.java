@@ -1,0 +1,380 @@
+package X;
+
+import com.facebook.common.util.TriState;
+import com.facebook.messaging.business.messengerextensions.model.MessengerExtensionProperties;
+import com.facebook.messaging.games.model.InstantGameChannel;
+import com.facebook.user.model.Name;
+import com.facebook.user.model.NeoUserStatusSetting;
+import com.facebook.user.model.User;
+import com.facebook.user.model.UserLightWeightStatus;
+import com.facebook.user.model.WorkUserForeignEntityInfo;
+import com.facebook.user.model.WorkUserInfo;
+import com.facebook.user.profilepic.PicSquare;
+import com.facebook.user.profilepic.ProfilePicUriWithFilePath;
+import com.google.common.collect.ImmutableList;
+import java.util.List;
+
+/* renamed from: X.1Bg, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes2.dex */
+public final class C21671Bg {
+    public float A00;
+    public float A01;
+    public int A03;
+    public int A04;
+    public int A05;
+    public int A06;
+    public int A07;
+    public int A08;
+    public int A09;
+    public int A0A;
+    public int A0B;
+    public long A0C;
+    public long A0D;
+    public long A0E;
+    public long A0F;
+    public long A0G;
+    public long A0H;
+    public long A0I;
+    public long A0J;
+    public long A0K;
+    public long A0L;
+    public long A0M;
+    public TriState A0N;
+    public TriState A0O;
+    public EnumC21711Bk A0P;
+    public MessengerExtensionProperties A0Q;
+    public InstantGameChannel A0R;
+    public Name A0S;
+    public Name A0T;
+    public NeoUserStatusSetting A0U;
+    public EnumC100724z6 A0V;
+    public EnumC99144vj A0W;
+    public EnumC21691Bi A0X;
+    public EnumC100894zS A0Y;
+    public C1C4 A0Z;
+    public C29C A0a;
+    public EnumC21661Bf A0b;
+    public User A0c;
+    public User A0d;
+    public C29S A0e;
+    public UserLightWeightStatus A0f;
+    public WorkUserForeignEntityInfo A0g;
+    public WorkUserInfo A0h;
+    public PicSquare A0i;
+    public ProfilePicUriWithFilePath A0j;
+    public C1Bn A0k;
+    public ImmutableList A0l;
+    public ImmutableList A0m;
+    public ImmutableList A0n;
+    public ImmutableList A0o;
+    public ImmutableList A0p;
+    public Integer A0q;
+    public Integer A0r;
+    public Integer A0s;
+    public Integer A0t;
+    public String A0u;
+    public String A0v;
+    public String A0w;
+    public String A0x;
+    public String A0y;
+    public String A0z;
+    public String A10;
+    public String A11;
+    public String A12;
+    public String A13;
+    public String A14;
+    public String A15;
+    public String A16;
+    public String A17;
+    public String A18;
+    public String A19;
+    public String A1A;
+    public String A1B;
+    public String A1C;
+    public String A1D;
+    public String A1E;
+    public String A1F;
+    public String A1G;
+    public String A1H;
+    public String A1I;
+    public String A1J;
+    public String A1K;
+    public String A1L;
+    public String A1M;
+    public String A1N;
+    public String A1O;
+    public String A1P;
+    public String A1Q;
+    public String A1R;
+    public String A1S;
+    public String A1T;
+    public String A1U;
+    public String A1W;
+    public String A1X;
+    public boolean A1a;
+    public boolean A1b;
+    public boolean A1c;
+    public boolean A1d;
+    public boolean A1e;
+    public boolean A1f;
+    public boolean A1g;
+    public boolean A1h;
+    public boolean A1i;
+    public boolean A1j;
+    public boolean A1k;
+    public boolean A1l;
+    public boolean A1m;
+    public boolean A1n;
+    public boolean A1o;
+    public boolean A1p;
+    public boolean A1q;
+    public boolean A1r;
+    public boolean A1s;
+    public boolean A1t;
+    public boolean A1u;
+    public boolean A1v;
+    public boolean A1w;
+    public boolean A1x;
+    public boolean A1y;
+    public boolean A1z;
+    public boolean A20;
+    public boolean A21;
+    public boolean A22;
+    public boolean A23;
+    public boolean A24;
+    public boolean A25;
+    public boolean A26;
+    public boolean A27;
+    public boolean A28;
+    public boolean A29;
+    public boolean A2A;
+    public boolean A2B;
+    public boolean A2C;
+    public boolean A2D;
+    public boolean A2E;
+    public boolean A2F;
+    public boolean A2G;
+    public boolean A2H;
+    public boolean A2I;
+    public boolean A2J;
+    public boolean A2K;
+    public boolean A2L;
+    public boolean A2M;
+    public boolean A2N;
+    public boolean A2O;
+    public boolean A2P;
+    public boolean A2Q;
+    public boolean A2R;
+    public boolean A2S;
+    public String A1V = null;
+    public List A1Y = null;
+    public List A1Z = null;
+    public int A02 = 0;
+
+    public C21671Bg() {
+        TriState triState = TriState.UNSET;
+        this.A0N = triState;
+        this.A0X = EnumC21691Bi.UNKNOWN;
+        this.A0O = triState;
+        this.A0r = C0PC.A00;
+        this.A0t = C0PC.A0C;
+        this.A0M = -1L;
+        this.A1g = true;
+        this.A0P = EnumC21711Bk.A0D;
+        this.A0k = C1Bn.A05;
+        this.A1F = null;
+        this.A1P = null;
+        this.A10 = null;
+    }
+
+    public void A00(EnumC21661Bf enumC21661Bf, String str) {
+        this.A0b = enumC21661Bf;
+        this.A0x = str;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:12:0x0227, code lost:
+    
+        if ("AiBot".equals(r3) != false) goto L13;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:26:0x0282, code lost:
+    
+        if (r5.A0t.A00.get(76) != false) goto L30;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:30:0x0296, code lost:
+    
+        if (r5.A0t.A00.get(83) != false) goto L35;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:38:0x0239, code lost:
+    
+        if (r5.A06 == false) goto L20;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public void A01(User user) {
+        if (user == null) {
+            throw AbstractC213719y.A0k("user must not be null");
+        }
+        this.A0b = user.A0j;
+        this.A0x = user.A18;
+        this.A1V = user.A1a;
+        this.A0M = user.A0V;
+        this.A1Y = user.A0w;
+        this.A0p = user.A10;
+        this.A1Z = user.A03();
+        Name name = user.A0b;
+        this.A0S = name;
+        this.A0v = name.displayName;
+        this.A1O = user.A1T;
+        this.A02 = user.A0F;
+        String str = user.A1Y;
+        if (str == null) {
+            str = user.A2U != null ? user.A2U.mPicSquareUrlsWithSizes.get(0).url : null;
+        }
+        this.A1U = str;
+        this.A1T = user.A1X;
+        this.A0u = user.A16;
+        this.A0i = user.A02();
+        this.A0j = user.A2V;
+        this.A1R = user.A1W;
+        this.A01 = user.A0B;
+        this.A0N = user.A0W;
+        this.A1d = user.A1i;
+        this.A1f = user.A1o;
+        this.A1b = user.A1g;
+        this.A1X = user.A1d;
+        String str2 = user.A1b;
+        this.A1W = str2;
+        this.A1Q = user.A1V;
+        this.A1e = user.A1m;
+        this.A1a = user.A1f;
+        this.A1c = user.A1h;
+        this.A0q = user.A11;
+        this.A0l = user.A0v;
+        this.A0J = user.A0U;
+        this.A0C = user.A0M;
+        this.A21 = user.A1k;
+        this.A20 = user.A1j;
+        this.A0X = user.A0f;
+        this.A06 = user.A0E;
+        this.A05 = user.A0D;
+        this.A04 = user.A0C;
+        this.A13 = user.A15;
+        this.A1I = user.A1Z;
+        this.A1K = user.A1c;
+        this.A17 = user.A17;
+        this.A2J = user.A2J;
+        this.A2Q = user.A2N;
+        this.A2I = user.A2I;
+        this.A0O = user.A0X;
+        this.A1m = user.A1v;
+        this.A1s = user.A1z;
+        this.A2C = user.A2D;
+        this.A0I = user.A0R;
+        this.A0D = user.A0N;
+        this.A1g = user.A1p;
+        this.A0H = user.A00;
+        this.A1x = user.A23;
+        this.A00 = user.A0A;
+        this.A2G = user.A2G;
+        this.A0K = user.A0S;
+        this.A1t = user.A1e;
+        this.A0o = user.A0z;
+        this.A1h = user.A1q;
+        this.A2F = user.A2F;
+        this.A1i = user.A1r;
+        this.A0Z = user.A0h;
+        this.A2R = user.A2O;
+        this.A1l = user.A1u;
+        this.A1k = user.A1t;
+        this.A0Q = user.A0Z;
+        this.A0d = user.A0l;
+        this.A0r = user.A12;
+        this.A0t = user.A14;
+        this.A0c = user.A0k;
+        this.A2B = user.A2C;
+        this.A14 = user.A1D;
+        this.A0R = user.A0a;
+        this.A07 = user.A0H;
+        this.A1E = user.A1M;
+        this.A1p = user.A1w;
+        this.A0m = user.A0x;
+        this.A2H = user.A2H;
+        this.A2D = user.A2E;
+        this.A0n = user.A0y;
+        this.A1v = user.A21;
+        this.A2O = user.A2L;
+        this.A0L = user.A0T;
+        this.A1A = user.A1I;
+        this.A0h = user.A0s;
+        this.A0g = user.A0r;
+        this.A27 = user.A29;
+        this.A26 = user.A28;
+        this.A2P = user.A2M;
+        this.A18 = user.A1G;
+        this.A0z = user.A19;
+        this.A1G = user.A1O;
+        this.A0s = user.A13;
+        this.A2A = user.A2B;
+        this.A11 = user.A1B;
+        this.A1q = user.A1x;
+        this.A12 = user.A1C;
+        this.A09 = user.A0J;
+        this.A0P = user.A0Y;
+        this.A1w = user.A22;
+        this.A1u = user.A20;
+        this.A03 = user.A0G;
+        this.A1z = user.A25;
+        this.A08 = user.A0I;
+        this.A0A = user.A0K;
+        this.A0U = user.A0c;
+        this.A0f = user.A0q;
+        this.A1r = user.A1y;
+        this.A1H = user.A1P;
+        this.A2L = user.A2K;
+        this.A28 = user.A2A;
+        this.A0k = user.A0u;
+        this.A0a = user.A0i;
+        this.A2S = user.A2P;
+        this.A0E = user.A0O;
+        this.A0F = user.A0P;
+        this.A24 = user.A26;
+        this.A25 = user.A27;
+        this.A1F = user.A1N;
+        this.A1P = user.A1U;
+        this.A0G = user.A0Q;
+        this.A15 = user.A1E;
+        this.A0e = user.A0m;
+        this.A1B = user.A1J;
+        this.A1C = user.A1K;
+        this.A10 = user.A1A;
+        this.A19 = user.A1H;
+        boolean z = user.A05;
+        boolean z2 = z;
+        this.A22 = z2;
+        boolean z3 = z || "AiBot".equals(str2);
+        this.A23 = z3;
+        this.A1D = (z || "AiBot".equals(str2)) ? user.A1L : null;
+        this.A1o = user.A04;
+        this.A1n = user.A03;
+        this.A29 = user.A07;
+        this.A1N = user.A1S;
+        this.A0B = user.A0L;
+        this.A1M = user.A1R;
+        this.A0Y = user.A0g;
+        this.A0W = user.A0e;
+        this.A16 = user.A1F;
+        this.A1L = user.A1Q;
+        boolean z4 = user.A1s;
+        this.A1j = z4;
+        boolean z5 = user.A24;
+        this.A1y = z5;
+        this.A2M = user.A09;
+        this.A2K = user.A08;
+        this.A0V = user.A0d;
+    }
+
+    public final void A02(String str) {
+        A00(EnumC21661Bf.FACEBOOK, str);
+    }
+}

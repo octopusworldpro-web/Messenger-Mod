@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a54" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ScrollView android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190068" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.facebook.widget.text.BetterTextView android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b124f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f2105ea" />
+            <LinearLayout android:orientation="horizontal" android:addStatesFromChildren="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0009" android:baselineAligned="false">
+                <com.google.android.material.textfield.TextInputLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.facebook.widget.text.BetterEditTextView android:textColorHint="@color.2/APKTOOL_DUMMYVAL_0x7f1902c9" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0526" android:background="@drawable.3/code_text_field" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="@null" android:minEms="5" style="@style.2/APKTOOL_DUMMYVAL_0x7f210237" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <com.facebook.widget.text.BetterEditTextView android:textColorHint="@color.2/APKTOOL_DUMMYVAL_0x7f1902c9" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e79" android:background="@drawable.3/code_text_field" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@null" android:inputType="phone" style="@style.2/APKTOOL_DUMMYVAL_0x7f210237" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <com.facebook.widget.text.BetterButton android:enabled="false" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04f0" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0015" android:text="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f21058e" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

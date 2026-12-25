@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <com.facebook.user.tiles.UserTileView android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b142a" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0002" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" fb:APKTOOL_DUMMYVAL_0x7f04007a="true" fb:APKTOOL_DUMMYVAL_0x7f04009f="@android:color/white" fb:APKTOOL_DUMMYVAL_0x7f040340="@drawable.4/msgr_ic_facebook_user_badge_material_borderless" fb:APKTOOL_DUMMYVAL_0x7f0409a2="@drawable.4/msgr_ic_messenger_user_badge_material_borderless" />
+    <com.facebook.payments.p2p.messenger.core.prefs.transactions.SimpleMessengerPayHistoryItemView android:layout_gravity="center_vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1165" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

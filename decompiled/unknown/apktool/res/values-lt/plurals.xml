@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">Įveskite bent %1$d simbolių.</item>
+        <item quantity="one">Įveskite bent %1$d simbolį.</item>
+        <item quantity="few">Įveskite bent %1$d simbolius.</item>
+    </plurals>
+</resources>

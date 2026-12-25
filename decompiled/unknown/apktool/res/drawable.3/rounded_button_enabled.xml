@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:layout_width="2.0dip" android:layout_height="2.0dip" android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190238" />
+    <padding android:left="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0041" android:top="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0041" android:right="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0041" android:bottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0041" />
+    <corners android:topLeftRadius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:topRightRadius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:bottomLeftRadius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:bottomRightRadius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+</shape>

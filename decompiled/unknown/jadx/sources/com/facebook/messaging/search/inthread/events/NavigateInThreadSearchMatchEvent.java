@@ -1,0 +1,19 @@
+package com.facebook.messaging.search.inthread.events;
+
+import X.InterfaceC85054Lj;
+import java.util.List;
+
+/* loaded from: classes5.dex */
+public final class NavigateInThreadSearchMatchEvent implements InterfaceC85054Lj {
+    public Integer A00;
+
+    @Override // X.InterfaceC83694Dx
+    public String A50() {
+        return "com.facebook.messaging.search.inthread.events.NavigateInThreadSearchMatchEvent";
+    }
+
+    @Override // X.InterfaceC85054Lj
+    public List CsX() {
+        return null;
+    }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190352" />
+            <corners android:bottomLeftRadius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" android:bottomRightRadius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001f" />
+        </shape>
+    </item>
+</selector>

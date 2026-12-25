@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ecf" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20045c" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0eb5" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200495" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</merge>

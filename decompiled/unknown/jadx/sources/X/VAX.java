@@ -1,0 +1,25 @@
+package X;
+
+import java.util.concurrent.atomic.AtomicBoolean;
+import kotlin.jvm.functions.Function0;
+
+/* loaded from: classes12.dex */
+public final class VAX implements Runnable {
+    public static final String __redex_internal_original_name = "MessengerQuicksnapViewerFireworksProvider$buildChooserSetup$1$2";
+    public final /* synthetic */ AtomicBoolean A00;
+    public final /* synthetic */ Function0 A01;
+
+    public VAX(AtomicBoolean atomicBoolean, Function0 function0) {
+        this.A01 = function0;
+        this.A00 = atomicBoolean;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        try {
+            this.A01.invoke();
+        } finally {
+            this.A00.set(false);
+        }
+    }
+}

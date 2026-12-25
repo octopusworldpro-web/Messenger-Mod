@@ -1,0 +1,10 @@
+package X;
+
+/* loaded from: classes11.dex */
+public final class QFN extends C65073VmG implements InterfaceC57567Sau {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public QFN(InterfaceC39780KCt interfaceC39780KCt) {
+        super(interfaceC39780KCt);
+        C65054Vlt.A13(interfaceC39780KCt);
+    }
+}

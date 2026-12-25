@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a83" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101ad"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:minHeight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0037">
+            <ImageView android:layout_gravity="start|center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b092f" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000b" android:src="@drawable/lls_pin" android:scaleType="fitXY" />
+            <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.facebook.resources.ui.FbTextView android:textStyle="bold" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1360" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                <com.facebook.resources.ui.FbTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b124f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" />
+                <com.facebook.resources.ui.FbTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0bb0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            </LinearLayout>
+        </LinearLayout>
+        <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2002b9" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

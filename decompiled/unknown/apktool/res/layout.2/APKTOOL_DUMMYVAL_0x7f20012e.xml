@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.quicksilver.webviewprocess.QuicksilverMainProcessWebView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f7a" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.messaging.rtc.incall.impl.coplay.views.CoplayProgressView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b050c" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b050e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b050d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</merge>

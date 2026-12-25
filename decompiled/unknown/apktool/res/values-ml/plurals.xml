@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120027">
+        <item quantity="other">കുറഞ്ഞത് %1$d ക്യാരക്‌ടറുകളെങ്കിലും ടൈപ്പുചെയ്യുക.</item>
+        <item quantity="one">കുറഞ്ഞത് %1$d ക്യാരക്‌ടറെങ്കിലും ടൈപ്പുചെയ്യുക.</item>
+    </plurals>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f120038">
+        <item quantity="other">%1$d സംഭാഷണങ്ങള്‍</item>
+        <item quantity="one">%1$d സംഭാഷണം</item>
+    </plurals>
+</resources>

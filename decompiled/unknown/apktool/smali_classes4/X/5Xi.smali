@@ -1,0 +1,284 @@
+.class public final LX/5Xi;
+.super LX/12I;
+.source ""
+
+# interfaces
+.implements LX/0Z3;
+
+
+# instance fields
+.field public A00:J
+
+.field public A01:[Ljava/lang/StackTraceElement;
+
+.field public final A02:Landroid/content/Context;
+
+.field public final A03:LX/0oQ;
+
+.field public final A04:Z
+
+
+# direct methods
+.method public constructor <init>(LX/12J;)V
+    .locals 3
+
+    invoke-direct {p0, p1}, LX/12I;-><init>(LX/12J;)V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, LX/5Xi;->A01:[Ljava/lang/StackTraceElement;
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, LX/5Xi;->A00:J
+
+    const/4 v1, 0x3
+
+    new-instance v0, LX/7Xs;
+
+    invoke-direct {v0, p0, v1}, LX/7Xs;-><init>(Ljava/lang/Object;I)V
+
+    iput-object v0, p0, LX/5Xi;->A03:LX/0oQ;
+
+    check-cast p1, LX/12K;
+
+    iget-object v0, p1, LX/12K;->A01:Landroid/content/Context;
+
+    iput-object v0, p0, LX/5Xi;->A02:Landroid/content/Context;
+
+    invoke-virtual {p0}, LX/12I;->A03()LX/12J;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, LX/3Aq;->A0C()V
+
+    invoke-static {}, LX/2zN;->A07()LX/YoH;
+
+    move-result-object v2
+
+    const-wide v0, 0x8103c4000c214dL
+
+    invoke-static {v2, v0, v1}, Lcom/facebook/mobileconfig/factory/MobileConfigUnsafeContext;->A0C(Ljava/lang/Object;J)Z
+
+    move-result v1
+
+    const/4 v0, 0x1
+
+    if-nez v1, :cond_1
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :cond_1
+    iput-boolean v0, p0, LX/5Xi;->A04:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getName()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "BadNotificationDebugger"
+
+    return-object v0
+.end method
+
+.method public handleUncaughtException(Ljava/lang/Thread;Ljava/lang/Throwable;LX/0nq;)I
+    .locals 16
+
+    const/4 v15, 0x0
+
+    move-object/from16 v6, p2
+
+    if-eqz p2, :cond_4
+
+    invoke-virtual {v6}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    invoke-virtual {v6}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v0, "Bad notification posted"
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    invoke-virtual {v6}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object v14
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v7
+
+    move-object/from16 v0, p0
+
+    iget-object v13, v0, LX/5Xi;->A01:[Ljava/lang/StackTraceElement;
+
+    if-eqz v13, :cond_4
+
+    iget-wide v4, v0, LX/5Xi;->A00:J
+
+    sub-long v1, v7, v4
+
+    const-wide/32 v9, 0x1d4c0
+
+    cmp-long v0, v1, v9
+
+    if-gtz v0, :cond_4
+
+    array-length v12, v13
+
+    const/4 v11, 0x6
+
+    sub-int v0, v12, v11
+
+    if-lez v0, :cond_4
+
+    new-array v3, v0, [Ljava/lang/StackTraceElement;
+
+    const/4 v10, 0x0
+
+    :goto_0
+    if-ge v11, v12, :cond_0
+
+    add-int/lit8 v9, v10, 0x1
+
+    aget-object v0, v13, v11
+
+    aput-object v0, v3, v10
+
+    add-int/lit8 v11, v11, 0x1
+
+    move v10, v9
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {v14}, LX/001;->A0x(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v9
+
+    const-string v0, "\nCurrent UptimeMs="
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v0, "\nLast UptimeMs for enqueueNotificationWithTag="
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v0, "(+"
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string/jumbo v0, "ms)"
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v0, LX/7xO;->A01:LX/7xO;
+
+    if-nez v0, :cond_1
+
+    new-instance v0, LX/7xO;
+
+    invoke-direct {v0}, LX/7xO;-><init>()V
+
+    sput-object v0, LX/7xO;->A01:LX/7xO;
+
+    :cond_1
+    invoke-virtual {v9}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    iget-object v1, v0, LX/7xO;->A00:Ljava/lang/reflect/Constructor;
+
+    if-nez v1, :cond_3
+
+    new-instance v1, Landroid/util/AndroidRuntimeException;
+
+    invoke-direct {v1, v2}, Landroid/util/AndroidRuntimeException;-><init>(Ljava/lang/String;)V
+
+    :goto_1
+    invoke-virtual {v1, v3}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
+
+    invoke-virtual {v6}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v1, v0}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    :cond_2
+    invoke-virtual {v6, v1}, Ljava/lang/Throwable;->initCause(Ljava/lang/Throwable;)Ljava/lang/Throwable;
+
+    return v15
+
+    :cond_3
+    :try_start_0
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/util/AndroidRuntimeException;
+
+    goto :goto_1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    new-instance v1, Landroid/util/AndroidRuntimeException;
+
+    invoke-direct {v1, v2}, Landroid/util/AndroidRuntimeException;-><init>(Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_4
+    return v15
+.end method
+
+.method public init()V
+    .locals 2
+
+    iget-boolean v0, p0, LX/5Xi;->A04:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, LX/5Xi;->A03:LX/0oQ;
+
+    invoke-static {v0}, LX/02y;->A01(LX/0oP;)V
+
+    iget-object v1, p0, LX/5Xi;->A02:Landroid/content/Context;
+
+    const-string/jumbo v0, "notification"
+
+    invoke-static {v1, v0}, LX/02y;->A00(Landroid/content/Context;Ljava/lang/String;)V
+
+    const/16 v0, 0x64
+
+    invoke-static {p0, v0}, LX/0nv;->A03(LX/0Z3;I)V
+
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ListView android:id="@android:id/list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:dividerHeight="0.0dip" android:layout_above="@id/APKTOOL_DUMMYVAL_0x7f0b07ac" />
+        <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b07ac" android:background="@drawable.3/payments_footer_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:elevation="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" />
+    </com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>
+    <com.facebook.widget.loadingindicator.LoadingIndicatorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a6f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.FitWindowsLinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:ellipsize="end" android:layout_gravity="start" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1360" android:paddingLeft="?APKTOOL_DUMMYVAL_0x7f0402ab" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000a" android:paddingRight="?APKTOOL_DUMMYVAL_0x7f0402ab" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:textAlignment="viewStart" style="?android:windowTitleStyle" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20002d" />
+</androidx.appcompat.widget.FitWindowsLinearLayout>

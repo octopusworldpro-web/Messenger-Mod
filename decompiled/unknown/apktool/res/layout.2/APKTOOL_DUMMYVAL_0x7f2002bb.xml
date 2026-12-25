@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1173" android:background="@drawable.3/smart_sticker_background_color" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a86" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0000" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0020" android:src="@drawable/location_smart_sticker_icon" android:tint="@color.2/APKTOOL_DUMMYVAL_0x7f19021d" />
+    <com.facebook.widget.text.BetterTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a009f" android:textStyle="bold" android:textColor="?APKTOOL_DUMMYVAL_0x7f0409de" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a87" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:singleLine="true" android:includeFontPadding="false" android:fontFamily="sans-serif-black" />
+</LinearLayout>

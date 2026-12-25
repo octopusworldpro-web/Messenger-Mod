@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20063a" />
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200638" />
+    <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200637" />
+</merge>

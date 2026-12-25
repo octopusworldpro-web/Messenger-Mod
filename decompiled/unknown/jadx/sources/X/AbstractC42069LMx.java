@@ -1,0 +1,29 @@
+package X;
+
+import android.content.Context;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.messaging.communitymessaging.plugins.memberactions.mutememberfromgroupmenuitem.MuteMemberFromGroupMenuItemImplementation;
+import com.facebook.mig.scheme.interfaces.MigColorScheme;
+import com.facebook.user.model.User;
+import redex.C$StoreFenceHelper;
+
+/* renamed from: X.LMx, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public abstract class AbstractC42069LMx {
+    public static MuteMemberFromGroupMenuItemImplementation A00(Context context, AbstractC06590Wk abstractC06590Wk, FbUserSession fbUserSession, C25611Wa c25611Wa, C42408Lad c42408Lad, InterfaceC64551Vdb interfaceC64551Vdb, MigColorScheme migColorScheme, User user) {
+        KDD.A1N(context, c25611Wa, migColorScheme, abstractC06590Wk, user);
+        KDB.A1W(c42408Lad, interfaceC64551Vdb, fbUserSession);
+        MuteMemberFromGroupMenuItemImplementation muteMemberFromGroupMenuItemImplementation = new MuteMemberFromGroupMenuItemImplementation();
+        muteMemberFromGroupMenuItemImplementation.A01 = context;
+        muteMemberFromGroupMenuItemImplementation.A04 = c25611Wa;
+        muteMemberFromGroupMenuItemImplementation.A07 = migColorScheme;
+        muteMemberFromGroupMenuItemImplementation.A02 = abstractC06590Wk;
+        muteMemberFromGroupMenuItemImplementation.A08 = user;
+        muteMemberFromGroupMenuItemImplementation.A05 = c42408Lad;
+        muteMemberFromGroupMenuItemImplementation.A06 = interfaceC64551Vdb;
+        muteMemberFromGroupMenuItemImplementation.A03 = fbUserSession;
+        muteMemberFromGroupMenuItemImplementation.A0A = new C100378iPd();
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+        return muteMemberFromGroupMenuItemImplementation;
+    }
+}

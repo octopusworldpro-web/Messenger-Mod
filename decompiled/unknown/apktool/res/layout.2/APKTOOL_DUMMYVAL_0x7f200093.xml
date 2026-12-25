@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:layout_gravity="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b01f1" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" app:APKTOOL_DUMMYVAL_0x7f040092="@color.2/APKTOOL_DUMMYVAL_0x7f19002d" app:APKTOOL_DUMMYVAL_0x7f040b01="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" />
+    <com.facebook.drawee.fbpipeline.FbLegacyVitoView android:layout_gravity="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b01f2" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f19002d" android:visibility="gone" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" android:alpha="0.0" app:APKTOOL_DUMMYVAL_0x7f040b01="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" />
+</merge>

@@ -1,0 +1,56 @@
+package X;
+
+import android.content.Context;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import kotlin.jvm.functions.Function0;
+
+/* loaded from: classes7.dex */
+public final class FiS implements InterfaceC32061Gnm {
+    public Context A00;
+    public String A01;
+    public Function0 A02;
+
+    @Override // X.InterfaceC32061Gnm
+    public String Bk0(Context context) {
+        return "[DEV] PDP Debug";
+    }
+
+    @Override // X.InterfaceC32061Gnm
+    public Drawable C95(Context context) {
+        C65054Vlt.A13(context);
+        return EXZ.A00(context, 2132476261);
+    }
+
+    @Override // X.InterfaceC32061Gnm
+    public View.OnClickListener CmO() {
+        return ViewOnClickListenerC27689DxD.A00(this, 16);
+    }
+
+    @Override // X.InterfaceC32061Gnm
+    public Drawable Cp9(Context context) {
+        C65054Vlt.A13(context);
+        return EXZ.A00(context, 2132476261);
+    }
+
+    @Override // X.InterfaceC32061Gnm
+    public /* synthetic */ void Ekf() {
+    }
+
+    @Override // X.InterfaceC32061Gnm
+    public /* synthetic */ void FFM() {
+    }
+
+    @Override // X.InterfaceC32061Gnm
+    public /* synthetic */ void FFN() {
+    }
+
+    @Override // X.InterfaceC32061Gnm
+    public void FQR(String str) {
+    }
+
+    @Override // X.InterfaceC32061Gnm
+    public boolean isEnabled() {
+        return true;
+    }
+}

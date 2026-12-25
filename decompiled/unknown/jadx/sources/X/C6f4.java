@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.6f4, reason: invalid class name */
+/* loaded from: classes4.dex */
+public final class C6f4 {
+}

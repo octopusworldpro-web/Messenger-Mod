@@ -1,0 +1,66 @@
+package X;
+
+/* renamed from: X.87W, reason: invalid class name */
+/* loaded from: classes4.dex */
+public final class C87W implements C5Oj {
+    public long A00;
+    public EnumC177808pj A01;
+    public String A02;
+    public String A03;
+    public String A04;
+
+    @Override // X.C5Oj, X.C8OX
+    public /* synthetic */ java.util.Set B5v() {
+        return C6Qf.A00(this);
+    }
+
+    @Override // X.C5Oj
+    public /* synthetic */ String CKx() {
+        return null;
+    }
+
+    @Override // X.InterfaceC105895Oe
+    public long DN0() {
+        return this.A00;
+    }
+
+    @Override // X.C5Oj
+    public String DfW() {
+        return this.A04;
+    }
+
+    public boolean equals(Object obj) {
+        if (this != obj) {
+            if (obj instanceof C87W) {
+                C87W c87w = (C87W) obj;
+                if (this.A00 != c87w.A00 || !C65054Vlt.areEqual(this.A04, c87w.A04) || !C65054Vlt.areEqual(this.A02, c87w.A02) || !C65054Vlt.areEqual(this.A03, c87w.A03) || this.A01 != c87w.A01) {
+                }
+            }
+            return false;
+        }
+        return true;
+    }
+
+    @Override // X.InterfaceC105895Oe
+    public String getTAG() {
+        return "FbnAcceptGroupThreadDelta";
+    }
+
+    public int hashCode() {
+        return ((AnonymousClass002.A06(this.A02, AnonymousClass002.A06(this.A04, C5NB.A04(this.A00))) + AbstractC213719y.A05(this.A03)) * 31) + C1A0.A02(this.A01);
+    }
+
+    public String toString() {
+        long j = this.A00;
+        String str = this.A04;
+        String str2 = this.A02;
+        String str3 = this.A03;
+        EnumC177808pj enumC177808pj = this.A01;
+        StringBuilder A0i = C5NC.A0i("FbnAcceptGroupThreadDelta(sequenceId=", str, j);
+        A0i.append(", contactId=");
+        A0i.append(str2);
+        A0i.append(", subscribeSource=");
+        A0i.append(str3);
+        return AbstractC213819z.A0Y(enumC177808pj, ", groupParticipantJoinState=", A0i);
+    }
+}

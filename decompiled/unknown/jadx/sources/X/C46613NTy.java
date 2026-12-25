@@ -1,0 +1,154 @@
+package X;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+import kotlin.jvm.functions.Function1;
+import redex.C$StoreFenceHelper;
+
+/* renamed from: X.NTy, reason: case insensitive filesystem */
+/* loaded from: classes10.dex */
+public final class C46613NTy extends AbstractC24801Rh {
+    public static final List A04 = Arrays.asList(EnumC47742Nry.A13, EnumC47742Nry.A14, EnumC47742Nry.A15, EnumC47742Nry.A16, EnumC47742Nry.A17);
+    public C1Yw A00;
+    public C45225Moj A01;
+    public List A02;
+    public Function1 A03;
+
+    /* JADX WARN: Code restructure failed: missing block: B:4:0x0030, code lost:
+    
+        if (r1.isEmpty() != false) goto L6;
+     */
+    @Override // X.AbstractC24801Rh
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public C1HM render(C2KW c2kw) {
+        String str;
+        ArrayList A11;
+        String A0b;
+        Object obj;
+        String obj2;
+        String str2;
+        C65054Vlt.A17(c2kw, 0);
+        EnumC47742Nry enumC47742Nry = EnumC47742Nry.A0N;
+        String str3 = this.A01.A0S;
+        int A06 = AbstractC48951OaY.A06(c2kw, enumC47742Nry, str3);
+        int A062 = AbstractC48951OaY.A06(c2kw, EnumC47742Nry.A1O, str3);
+        List list = this.A02;
+        List A14 = AbstractC45133MnC.A14(list);
+        int size = list.size() - A14.size();
+        boolean z = this.A03 != null;
+        c2kw.A0B(1436843696, 0);
+        try {
+            Function1 A1A = AbstractC23094Bac.A1A(c2kw, new VRV(this, 34));
+            C2LQ c2lq = C2LQ.A04;
+            C1Yw A0X = C23K.A0X(this.A00, A1A, z);
+            ArrayList A112 = AnonymousClass001.A11();
+            int i = 0;
+            for (Object obj3 : A14) {
+                int i2 = i + 1;
+                if (i < 0) {
+                    AbstractC92367fax.A22();
+                    throw C0PS.createAndThrow();
+                }
+                OLS ols = (OLS) obj3;
+                String str4 = ols.A01;
+                String A0y = C5NA.A0y(str4);
+                if (A0y.length() == 0 && ((str2 = ols.A00) == null || (A0y = C5NA.A0y(str2)) == null)) {
+                    A0y = "";
+                }
+                int hashCode = A0y.hashCode();
+                List list2 = A04;
+                EnumC47742Nry enumC47742Nry2 = (EnumC47742Nry) list2.get(((hashCode % list2.size()) + list2.size()) % list2.size());
+                String str5 = ols.A00;
+                if (str5 == null || (str = C5NA.A0y(str5)) == null) {
+                    str = "";
+                }
+                if (str.length() > 0) {
+                    List A0X2 = C4NB.A0X(str, "\\s+", 0);
+                    A11 = AnonymousClass001.A11();
+                    Iterator it = A0X2.iterator();
+                    while (it.hasNext()) {
+                        C5NC.A1O(A11, it);
+                    }
+                    int size2 = A11.size();
+                    obj = A11.get(0);
+                    if (size2 < 2) {
+                        obj2 = C55452s0.A07((String) obj, 2);
+                        A0b = AbstractC27617Dvx.A0b(obj2);
+                        int A063 = (AbstractC48951OaY.A06(c2kw, enumC47742Nry2, str3) & 16777215) | 855638016;
+                        boolean A0x = AnonymousClass002.A0x(i);
+                        NPX npx = new NPX();
+                        npx.A03 = A0b;
+                        npx.A00 = A063;
+                        npx.A01 = A06;
+                        npx.A02 = enumC47742Nry2;
+                        npx.A04 = A0x;
+                        i = AbstractC45133MnC.A03(npx, A112, i2);
+                    }
+                } else {
+                    String A0y2 = C5NA.A0y(str4);
+                    String A0x2 = AbstractC27628Dw9.A0x(A0y2, A0y2, '@');
+                    List A0X3 = C4NB.A0X(A0x2, "[._+-]+", 0);
+                    A11 = AnonymousClass001.A11();
+                    Iterator it2 = A0X3.iterator();
+                    while (it2.hasNext()) {
+                        C5NC.A1O(A11, it2);
+                    }
+                    if (A11.size() >= 2) {
+                        obj = A11.get(0);
+                    } else {
+                        A0b = AbstractC27617Dvx.A0b(C55452s0.A07(A0x2, 2));
+                        if (A0b.length() == 0) {
+                            A0b = "?";
+                        }
+                        int A0632 = (AbstractC48951OaY.A06(c2kw, enumC47742Nry2, str3) & 16777215) | 855638016;
+                        boolean A0x3 = AnonymousClass002.A0x(i);
+                        NPX npx2 = new NPX();
+                        npx2.A03 = A0b;
+                        npx2.A00 = A0632;
+                        npx2.A01 = A06;
+                        npx2.A02 = enumC47742Nry2;
+                        npx2.A04 = A0x3;
+                        i = AbstractC45133MnC.A03(npx2, A112, i2);
+                    }
+                }
+                char A00 = C55452s0.A00((CharSequence) obj);
+                char A002 = C55452s0.A00((CharSequence) A11.get(1));
+                StringBuilder A0s = AnonymousClass001.A0s();
+                A0s.append(A00);
+                A0s.append(A002);
+                obj2 = A0s.toString();
+                A0b = AbstractC27617Dvx.A0b(obj2);
+                int A06322 = (AbstractC48951OaY.A06(c2kw, enumC47742Nry2, str3) & 16777215) | 855638016;
+                boolean A0x32 = AnonymousClass002.A0x(i);
+                NPX npx22 = new NPX();
+                npx22.A03 = A0b;
+                npx22.A00 = A06322;
+                npx22.A01 = A06;
+                npx22.A02 = enumC47742Nry2;
+                npx22.A04 = A0x32;
+                i = AbstractC45133MnC.A03(npx22, A112, i2);
+            }
+            if (size > 0) {
+                String A0V = C0PJ.A0V("+", size);
+                EnumC47742Nry enumC47742Nry3 = EnumC47742Nry.A2r;
+                boolean A1a = AbstractC166108Oq.A1a(A14);
+                NPX npx3 = new NPX();
+                npx3.A03 = A0V;
+                npx3.A00 = A062;
+                npx3.A01 = A06;
+                npx3.A02 = enumC47742Nry3;
+                npx3.A04 = A1a;
+                C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+                A112.add(npx3);
+            }
+            return new C2LR(A0X, null, null, null, null, c2lq, null, null, null, A112, false);
+        } catch (Throwable th) {
+            c2kw.A08();
+            throw th;
+        }
+    }
+}

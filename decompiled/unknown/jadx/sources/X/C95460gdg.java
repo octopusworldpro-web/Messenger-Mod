@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.gdg, reason: case insensitive filesystem */
+/* loaded from: classes16.dex */
+public final class C95460gdg extends Exception {
+}

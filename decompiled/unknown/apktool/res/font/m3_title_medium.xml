@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<font-family
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <font android:textSize="16.0sp" android:fontFamily="Roboto-Regular" android:letterSpacing="0.15" android:fontWeight="700" android:fontStyle="normal" app:APKTOOL_DUMMYVAL_0x7f04050a="APKTOOL_DUMMYVAL_0x7f0b0cef" app:APKTOOL_DUMMYVAL_0x7f04050c="700" />
+</font-family>

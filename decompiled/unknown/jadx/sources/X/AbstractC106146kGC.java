@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.kGC, reason: case insensitive filesystem */
+/* loaded from: classes17.dex */
+public abstract class AbstractC106146kGC {
+    public static final java.util.Map A00 = AbstractC45141MnL.A0M(AbstractC213719y.A11("CONTACT", 0), AbstractC213719y.A11("NON_CONTACT", 1), AbstractC213719y.A11("GROUP", 2), AbstractC213719y.A11("PAGE", 3), AbstractC213719y.A11("BOT", 4), AbstractC213719y.A11("GAME", 5), AbstractC213719y.A11("IG_USER", 6), AbstractC213719y.A11("IG_THREAD", 7), AbstractC213719y.A11("STICKER", 8), AbstractC213719y.A11("INTEROP_THREAD", 9), AbstractC213719y.A11("MSGR_THREAD", 10), AbstractC213719y.A11("TEXT_SUGGESTION", 11), AbstractC213719y.A11("COMMUNITY_MESSAGING_THREAD", 12), AbstractC213719y.A11("IG_PUBLIC_CHANNELS", 13), AbstractC213719y.A11("SIDE_CONVERSATIONS_COMMUNITY_MESSAGING_THREAD", 14), AbstractC213719y.A11("COMMUNITY_MESSAGING_THREAD_FOR_CC_SECTION", 15), AbstractC213719y.A11("BROADCAST_CHAT", 16), AbstractC213719y.A11("MSGR_PUBLIC_CHANNEL", 17), AbstractC213719y.A11("MSGR_SOCIAL_CHANNEL", 18), AbstractC213719y.A11("NETEGO_IG_PUBLIC_CHANNELS", 19), AbstractC213719y.A11("CONTACT_BIRTHDAY", 20));
+}

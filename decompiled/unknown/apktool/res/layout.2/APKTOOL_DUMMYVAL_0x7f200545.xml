@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.payments.ui.ProgressLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f31" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="wrap_content" fb:APKTOOL_DUMMYVAL_0x7f040a92="?APKTOOL_DUMMYVAL_0x7f0401fa" fb:APKTOOL_DUMMYVAL_0x7f040a97="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" fb:APKTOOL_DUMMYVAL_0x7f040a9b="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" fb:APKTOOL_DUMMYVAL_0x7f040a9c="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ca4" android:paddingLeft="@dimen/APKTOOL_DUMMYVAL_0x7f070049" android:paddingRight="@dimen/APKTOOL_DUMMYVAL_0x7f070049" android:paddingBottom="@dimen/APKTOOL_DUMMYVAL_0x7f070049" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="@dimen/APKTOOL_DUMMYVAL_0x7f070049" android:paddingEnd="@dimen/APKTOOL_DUMMYVAL_0x7f070049" style="?APKTOOL_DUMMYVAL_0x7f04096d">
+        <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0ca6" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:layout_width="@dimen/APKTOOL_DUMMYVAL_0x7f07004d" android:layout_height="0.0dip" android:layout_weight="1.0" android:paddingStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b">
+            <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200416" />
+            <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200415" />
+        </FrameLayout>
+        <include layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200417" />
+    </LinearLayout>
+    <View android:layout_gravity="end" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a002e" android:layout_height="fill_parent" style="?APKTOOL_DUMMYVAL_0x7f04096c" />
+</merge>

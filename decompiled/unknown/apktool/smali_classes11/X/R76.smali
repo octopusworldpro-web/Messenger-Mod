@@ -1,0 +1,19 @@
+.class public final LX/R76;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final synthetic A00:LX/Q5d;
+
+
+# direct methods
+.method public constructor <init>(LX/Q5d;)V
+    .locals 0
+
+    iput-object p1, p0, LX/R76;->A00:LX/Q5d;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

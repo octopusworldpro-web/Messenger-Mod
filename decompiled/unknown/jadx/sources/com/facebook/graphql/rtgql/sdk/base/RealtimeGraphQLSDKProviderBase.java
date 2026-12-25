@@ -1,0 +1,18 @@
+package com.facebook.graphql.rtgql.sdk.base;
+
+import X.C65054Vlt;
+import com.facebook.jni.HybridData;
+
+/* loaded from: classes6.dex */
+public class RealtimeGraphQLSDKProviderBase {
+    public final HybridData mHybridData;
+
+    public RealtimeGraphQLSDKProviderBase(HybridData hybridData) {
+        C65054Vlt.A13(hybridData);
+        this.mHybridData = hybridData;
+    }
+
+    public final HybridData getMHybridData() {
+        return this.mHybridData;
+    }
+}

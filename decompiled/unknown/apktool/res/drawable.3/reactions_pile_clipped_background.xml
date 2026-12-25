@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e99">
+        <shape android:shape="rectangle">
+            <padding android:top="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0008" />
+            <corners android:radius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+            <solid android:color="@android:color/white" />
+        </shape>
+    </item>
+    <item android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e98" android:drawable="@drawable.3/reactions_pile_background_layer" />
+</layer-list>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f210001">
+        <com.facebook.iorg.common.upsell.ui.UpsellDialogExtraTitleBarView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1411" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.facebook.iorg.common.upsell.IorgTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a004a" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900fb" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1414" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:paddingTop="@dimen/APKTOOL_DUMMYVAL_0x7f07008e" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0014" android:paddingBottom="@dimen/APKTOOL_DUMMYVAL_0x7f07008e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+        <ScrollView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b141a" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b04d5" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.facebook.iorg.common.upsell.IorgTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1413" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f210639" />
+                    <com.facebook.iorg.common.upsell.ui.UpsellDontShowAgainCheckbox android:id="@id/APKTOOL_DUMMYVAL_0x7f0b140b" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <com.facebook.iorg.common.upsell.ui.UpsellDialogContentView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1410" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <ProgressBar android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1419" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001a" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001a" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="wrap_content" android:indeterminate="true" style="@android:style/Widget.ProgressBar.Inverse" />
+                </LinearLayout>
+                <com.facebook.iorg.common.upsell.IorgTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1412" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f210638" />
+                <LinearLayout android:gravity="right" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1408" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005">
+                    <com.facebook.iorg.common.upsell.ui.UpsellDialogButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1418" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <com.facebook.iorg.common.upsell.ui.UpsellDialogButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b141c" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <com.facebook.iorg.common.upsell.ui.UpsellDialogButton android:id="@id/APKTOOL_DUMMYVAL_0x7f0b141b" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</merge>

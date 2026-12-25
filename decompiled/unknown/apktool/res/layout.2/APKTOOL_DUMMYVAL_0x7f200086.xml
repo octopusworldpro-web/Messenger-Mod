@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0176" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:apps="http://schemas.android.com/apk/res-auto">
+    <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="0.25" />
+    <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0b98" android:layout_width="75.0dip" android:layout_height="75.0dip" android:src="@drawable.2/messenger_logo_light" android:scaleType="fitXY" />
+    <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <com.facebook.widget.text.BetterTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b017b" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@null" apps:APKTOOL_DUMMYVAL_0x7f040d95="true" style="@style.2/APKTOOL_DUMMYVAL_0x7f21058d" />
+</LinearLayout>

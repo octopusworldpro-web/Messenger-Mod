@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="?android:colorControlHighlight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@color.2/APKTOOL_DUMMYVAL_0x7f190068" />
+            <corners android:radius="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0090" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable.3/live_location_icon_button" />
+</ripple>

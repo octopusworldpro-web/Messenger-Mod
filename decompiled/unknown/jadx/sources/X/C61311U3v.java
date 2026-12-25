@@ -1,0 +1,72 @@
+package X;
+
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* renamed from: X.U3v, reason: case insensitive filesystem */
+/* loaded from: classes12.dex */
+public final class C61311U3v {
+    public double A00;
+    public double A01;
+    public int A02;
+    public int A03;
+    public int A04;
+    public int A05;
+    public int A06;
+    public int A07;
+    public C61759ULy A08;
+    public U27 A09;
+    public String A0A;
+    public AtomicInteger A0B;
+    public boolean A0C;
+    public boolean A0D;
+    public boolean A0E;
+    public boolean A0F;
+    public boolean A0G;
+    public boolean A0H;
+    public boolean A0I;
+    public boolean A0J;
+    public boolean A0K;
+    public boolean A0L;
+    public boolean A0M;
+    public boolean A0N;
+    public boolean A0O;
+    public boolean A0P;
+    public boolean A0Q;
+    public boolean A0R;
+    public boolean A0S;
+    public boolean A0T;
+    public boolean A0U;
+    public boolean A0V;
+    public boolean A0W;
+    public boolean A0X;
+    public boolean A0Y;
+    public boolean A0Z;
+    public boolean A0a;
+    public boolean A0b;
+    public boolean A0c;
+    public boolean A0d;
+    public boolean A0e;
+    public boolean A0f;
+    public boolean A0g;
+    public boolean A0h;
+    public boolean A0i;
+    public boolean A0j;
+    public boolean A0k;
+    public boolean A0l;
+    public boolean A0m;
+    public boolean A0n;
+    public boolean A0o;
+    public boolean A0p;
+    public boolean A0q;
+    public boolean A0r;
+    public boolean A0s;
+    public boolean A0t;
+    public boolean A0u;
+    public boolean A0v;
+    public boolean A0w;
+    public boolean A0x;
+    public boolean A0y;
+    public boolean A0z;
+    public boolean A10;
+    public byte[] A11;
+}

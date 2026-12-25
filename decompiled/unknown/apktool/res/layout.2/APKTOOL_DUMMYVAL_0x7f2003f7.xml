@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.messaging.quicksnap.consumption.viewer.MsgrQuicksnapViewerSingleStackHost android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0037" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layerType="hardware"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f7e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</com.facebook.messaging.quicksnap.consumption.viewer.MsgrQuicksnapViewerSingleStackHost>

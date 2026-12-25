@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.wearable.mediastream.layouts.StatusIndicator android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1266" android:background="@drawable.3/sup_toggle_status" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/APKTOOL_DUMMYVAL_0x7f0b11fa" android:layout_centerVertical="true" android:translationY="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0158" android:layout_toStartOf="@id/APKTOOL_DUMMYVAL_0x7f0b11fa"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

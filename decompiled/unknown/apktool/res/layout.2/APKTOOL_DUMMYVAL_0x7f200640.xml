@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomLinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1035" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fb="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" android:overScrollMode="never">
+        <com.facebook.resources.ui.FbFrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0aba" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a21" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+                    <View android:focusableInTouchMode="true" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0019" android:layout_height="0.0dip" />
+                    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b039a" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21024e">
+                        <com.facebook.payments.ui.PaymentFormEditTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b039b" android:layout_width="fill_parent" android:layout_height="wrap_content" fb:APKTOOL_DUMMYVAL_0x7f04071b="@null" fb:APKTOOL_DUMMYVAL_0x7f040985="@integer/APKTOOL_DUMMYVAL_0x7f0c001e" />
+                        <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b039c" android:contentDescription="@null" style="@style.2/APKTOOL_DUMMYVAL_0x7f21024d" />
+                    </com.facebook.resources.ui.FbFrameLayout>
+                    <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06dc" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21024e">
+                        <com.facebook.payments.ui.PaymentFormEditTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b06db" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0019" android:layout_height="wrap_content" android:layout_weight="1.0" fb:APKTOOL_DUMMYVAL_0x7f04071b="@null" fb:APKTOOL_DUMMYVAL_0x7f040985="@integer/APKTOOL_DUMMYVAL_0x7f0c001f" />
+                        <com.facebook.payments.ui.PaymentFormEditTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10dc" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0019" android:layout_height="wrap_content" android:layout_weight="1.0" fb:APKTOOL_DUMMYVAL_0x7f04071b="@null" fb:APKTOOL_DUMMYVAL_0x7f040985="@integer/APKTOOL_DUMMYVAL_0x7f0c0012" />
+                        <com.facebook.payments.ui.PaymentFormEditTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0209" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0019" android:layout_height="wrap_content" android:layout_weight="1.0" fb:APKTOOL_DUMMYVAL_0x7f04071b="@null" />
+                    </LinearLayout>
+                    <com.facebook.payments.ui.PaymentsErrorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f50" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21024f" />
+                    <com.facebook.payments.ui.PaymentsErrorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f51" android:paddingTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" android:paddingBottom="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0004" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21024f" />
+                    <com.facebook.payments.ui.PaymentFormEditTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0208" android:layout_width="fill_parent" android:layout_height="wrap_content" fb:APKTOOL_DUMMYVAL_0x7f04071b="@null" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0204" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21024e">
+                        <com.facebook.payments.ui.PaymentFormEditTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0205" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0019" android:layout_height="wrap_content" android:layout_weight="1.0" fb:APKTOOL_DUMMYVAL_0x7f04071b="@null" />
+                        <com.facebook.payments.ui.PaymentFormEditTextView android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0207" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0019" android:layout_height="wrap_content" android:layout_weight="1.0" fb:APKTOOL_DUMMYVAL_0x7f04071b="@null" fb:APKTOOL_DUMMYVAL_0x7f040985="@integer/APKTOOL_DUMMYVAL_0x7f0c0016" />
+                    </LinearLayout>
+                    <com.facebook.payments.common.country.PaymentsCountrySelectorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0526" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21024e" />
+                    <com.facebook.payments.ui.PaymentsErrorView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d1e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style.2/APKTOOL_DUMMYVAL_0x7f21024f" />
+                    <com.facebook.payments.ui.PaymentMethodBubbleView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b071e" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+                    <include android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0e2f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200178" />
+                    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0295" android:background="?APKTOOL_DUMMYVAL_0x7f0404b1" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" />
+                </LinearLayout>
+                <com.facebook.payments.ui.ctabutton.PrimaryCtaButtonView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b124c" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0005" android:textAllCaps="true" />
+            </LinearLayout>
+            <ProgressBar android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0398" android:visibility="gone" android:layout_width="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a008c" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a008c" style="?android:progressBarStyle" />
+        </com.facebook.resources.ui.FbFrameLayout>
+    </ScrollView>
+</com.facebook.widget.CustomLinearLayout>

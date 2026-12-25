@@ -1,0 +1,39 @@
+package X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.gZ2, reason: case insensitive filesystem */
+/* loaded from: classes16.dex */
+public final class EnumC95214gZ2 {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ EnumC95214gZ2[] A01;
+    public static final EnumC95214gZ2 A02;
+    public final String serverValue;
+
+    static {
+        EnumC95214gZ2 enumC95214gZ2 = new EnumC95214gZ2("UNSET_OR_UNRECOGNIZED_ENUM_VALUE", 0, "UNSET_OR_UNRECOGNIZED_ENUM_VALUE");
+        A02 = enumC95214gZ2;
+        EnumC95214gZ2[] enumC95214gZ2Arr = {enumC95214gZ2, new EnumC95214gZ2("COMMENT_REACTIONS", 1, "COMMENT_REACTIONS"), new EnumC95214gZ2("COMMENT_REACTIONS_UPDATES", 2, "COMMENT_REACTIONS_UPDATES"), new EnumC95214gZ2("DEFAULT_LIVING_ROOM_SHARESHEET", 3, "DEFAULT_LIVING_ROOM_SHARESHEET"), new EnumC95214gZ2("FULLSCREEN_FADING_LIVE_BADGE", 4, "FULLSCREEN_FADING_LIVE_BADGE"), new EnumC95214gZ2("FULLSCREEN_PORTRAIT_REDUCED_COMMENT_LIST_HEIGHT", 5, "FULLSCREEN_PORTRAIT_REDUCED_COMMENT_LIST_HEIGHT"), new EnumC95214gZ2("FULLSCREEN_PROMPT_NEWSFEED", 6, "FULLSCREEN_PROMPT_NEWSFEED"), new EnumC95214gZ2("FULLSCREEN_PROMPT_NEWSFEED_AUTOHIDE", 7, "FULLSCREEN_PROMPT_NEWSFEED_AUTOHIDE"), new EnumC95214gZ2("FULLSCREEN_PROMPT_NEWSFEED_LONG_DELAY", 8, "FULLSCREEN_PROMPT_NEWSFEED_LONG_DELAY"), new EnumC95214gZ2("FULLSCREEN_PROMPT_NEWSFEED_SHORT_DELAY", 9, "FULLSCREEN_PROMPT_NEWSFEED_SHORT_DELAY"), new EnumC95214gZ2("LIVING_ROOM_GODZILLA_NUX", 10, "LIVING_ROOM_GODZILLA_NUX"), new EnumC95214gZ2("MORE_REACTION_SUBMIT_PEEKABOO", 11, "MORE_REACTION_SUBMIT_PEEKABOO"), new EnumC95214gZ2("PRODUCE_STICKER_COMMENT", 12, "PRODUCE_STICKER_COMMENT"), new EnumC95214gZ2("QUICK_COMMENTS", 13, "QUICK_COMMENTS"), new EnumC95214gZ2("QUICK_COMMENTS_STICKY", 14, "QUICK_COMMENTS_STICKY"), new EnumC95214gZ2("QUICK_COMMENTS_VOD", 15, "QUICK_COMMENTS_VOD"), new EnumC95214gZ2("REACTION_SUBMISSION_RATE_LIMIT", 16, "REACTION_SUBMISSION_RATE_LIMIT"), new EnumC95214gZ2("RECOMMENDED_SHARE_TARGET_GROUP_LIST", 17, "RECOMMENDED_SHARE_TARGET_GROUP_LIST"), new EnumC95214gZ2("SCHEDULED_LIVE_V2_DESIGN", 18, "SCHEDULED_LIVE_V2_DESIGN"), new EnumC95214gZ2("STICKER_COMMENTS", 19, "STICKER_COMMENTS"), new EnumC95214gZ2("THREADED_COMMENTS", 20, "THREADED_COMMENTS"), new EnumC95214gZ2("TIP_JAR_PAYMENT", 21, "TIP_JAR_PAYMENT"), new EnumC95214gZ2("VOD_FOLLOW_CTA", 22, "VOD_FOLLOW_CTA"), new EnumC95214gZ2("WAVE", 23, "WAVE"), new EnumC95214gZ2("WAVE_BACK_CTA", 24, "WAVE_BACK_CTA"), new EnumC95214gZ2("WAVE_COMMENT_CTA", 25, "WAVE_COMMENT_CTA"), new EnumC95214gZ2("WAVE_RTJ_CTA", 26, "WAVE_RTJ_CTA")};
+        A01 = enumC95214gZ2Arr;
+        A00 = C3BA.A00(enumC95214gZ2Arr);
+    }
+
+    public EnumC95214gZ2(String str, int i, String str2) {
+        this.serverValue = str2;
+    }
+
+    public static EnumC95214gZ2 valueOf(String str) {
+        return (EnumC95214gZ2) Enum.valueOf(EnumC95214gZ2.class, str);
+    }
+
+    public static EnumC95214gZ2[] values() {
+        return (EnumC95214gZ2[]) A01.clone();
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return this.serverValue;
+    }
+}

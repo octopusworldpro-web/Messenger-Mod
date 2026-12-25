@@ -1,0 +1,46 @@
+.class public final LX/8Sv;
+.super LX/3I9;
+.source ""
+
+# interfaces
+.implements LX/8LL;
+
+
+# direct methods
+.method public constructor <init>(I[I)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, LX/fbX;-><init>(I[I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public C0O()Ljava/lang/String;
+    .locals 1
+
+    const v0, 0x52b74eee
+
+    invoke-virtual {p0, v0}, LX/3I9;->getCachedNullableString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public DTC()Lcom/google/common/collect/ImmutableList;
+    .locals 3
+
+    const-class v2, LX/8Sw;
+
+    const v1, -0x6f8fa8d4
+
+    const v0, 0x3e30b0af
+
+    invoke-virtual {p0, v0, v2, v1}, LX/3I9;->getCachedTreeList(ILjava/lang/Class;I)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,29 @@
+package com.messagepersistencestore.sequencemanager;
+
+import com.facebook.msys.mci.AccountSession;
+import com.facebook.soloader.SoLoader;
+import com.mcftypeholder.McfTypeHolder;
+import com.messagepersistencestore.sequencemanager.MPSSequenceManagerMCFBridgeCallbacks;
+
+/* loaded from: classes6.dex */
+public class MPSSequenceManagerMCFBridgejniDispatcher {
+    static {
+        SoLoader.loadLibrary("MPSSequenceManagerMCFBridgejni");
+    }
+
+    public static native McfTypeHolder MPSSequenceManagerCreateNative(McfTypeHolder mcfTypeHolder, McfTypeHolder mcfTypeHolder2, McfTypeHolder mcfTypeHolder3, McfTypeHolder mcfTypeHolder4, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerSyncCallback mPSSequenceManagerSyncCallback, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerResnapshotRequestedCallback mPSSequenceManagerResnapshotRequestedCallback);
+
+    public static native McfTypeHolder MPSSequenceManagerCreateWithAccountSessionNative(AccountSession accountSession, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerSyncCallback mPSSequenceManagerSyncCallback, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerResnapshotRequestedCallback mPSSequenceManagerResnapshotRequestedCallback);
+
+    public static native void MPSSequenceManagerFetchLatestSyncInfoNative(McfTypeHolder mcfTypeHolder, McfTypeHolder mcfTypeHolder2, boolean z, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerSyncInfoCallback mPSSequenceManagerSyncInfoCallback);
+
+    public static native void MPSSequenceManagerFetchLatestSyncInfoWithAccountSessionNative(AccountSession accountSession, boolean z, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerSyncInfoCallback mPSSequenceManagerSyncInfoCallback);
+
+    public static native int MPSSequenceManagerForceResnapshotNative(AccountSession accountSession, String str);
+
+    public static native int MPSSequenceManagerPublishForceThreadSnapshotsForOneToOneThreadsInMsysNative(AccountSession accountSession);
+
+    public static native void MPSSequenceManagerStartSyncNative(McfTypeHolder mcfTypeHolder, long j, String str, boolean z, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerSubscriptionInitializedCallback mPSSequenceManagerSubscriptionInitializedCallback, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerSubscriptionAlreadyInitializedCallback mPSSequenceManagerSubscriptionAlreadyInitializedCallback, MPSSequenceManagerMCFBridgeCallbacks.MPSSequenceManagerSubscriptionInitializationFailureCallback mPSSequenceManagerSubscriptionInitializationFailureCallback);
+
+    public static native void MPSSequenceManagerStopSyncNative(McfTypeHolder mcfTypeHolder);
+}

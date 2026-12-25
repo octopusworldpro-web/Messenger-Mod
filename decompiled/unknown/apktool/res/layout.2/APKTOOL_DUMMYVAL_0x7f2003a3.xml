@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.messaging.montage.widget.tile.MontageTileView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c15" android:layout_width="38.0dip" android:layout_height="52.0dip" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_weight="1.0" android:layout_marginStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e">
+        <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f0c" style="@style.2/APKTOOL_DUMMYVAL_0x7f210208" />
+        <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b10d7" style="@style.2/APKTOOL_DUMMYVAL_0x7f210209" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b054c" android:background="?APKTOOL_DUMMYVAL_0x7f040b66" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a000e" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.fbui.widget.glyph.GlyphView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b054e" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable.4/msgr_montage_item_cta_chat" app:APKTOOL_DUMMYVAL_0x7f0406e5="@color.2/APKTOOL_DUMMYVAL_0x7f190288" />
+        <com.facebook.resources.ui.FbTextView android:textSize="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001d" android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f190288" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0551" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" android:maxLines="1" />
+    </LinearLayout>
+</merge>

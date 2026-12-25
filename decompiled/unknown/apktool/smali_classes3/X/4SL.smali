@@ -1,0 +1,46 @@
+.class public final LX/4SL;
+.super LX/3I9;
+.source ""
+
+# interfaces
+.implements LX/4LS;
+
+
+# direct methods
+.method public constructor <init>(I[I)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, LX/fbX;-><init>(I[I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public Cjm()Lcom/google/common/collect/ImmutableList;
+    .locals 3
+
+    const-class v2, LX/4SM;
+
+    const v1, -0x1773eae2
+
+    const v0, 0x64212b1
+
+    invoke-virtual {p0, v0, v2, v1}, LX/3I9;->getCachedTreeList(ILjava/lang/Class;I)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public DoR()I
+    .locals 1
+
+    const v0, 0x18fadda4
+
+    invoke-virtual {p0, v0}, Lcom/facebook/graphservice/tree/TreeJNI;->getIntValue(I)I
+
+    move-result v0
+
+    return v0
+.end method

@@ -1,0 +1,107 @@
+.class public final enum LX/L5p;
+.super Ljava/lang/Enum;
+.source ""
+
+
+# static fields
+.field public static final synthetic A00:Lkotlin/enums/EnumEntries;
+
+.field public static final synthetic A01:[LX/L5p;
+
+.field public static final enum A02:LX/L5p;
+
+.field public static final enum A03:LX/L5p;
+
+
+# instance fields
+.field public final contactRowsType:LX/L3R;
+
+.field public final titleResId:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 6
+
+    const v3, 0x7f141d85
+
+    sget-object v2, LX/L3R;->A03:LX/L3R;
+
+    const-string v1, "MEMBERS"
+
+    const/4 v0, 0x0
+
+    new-instance v5, LX/L5p;
+
+    invoke-direct {v5, v2, v1, v0, v3}, LX/L5p;-><init>(LX/L3R;Ljava/lang/String;II)V
+
+    sput-object v5, LX/L5p;->A03:LX/L5p;
+
+    const v4, 0x7f141d8e    # 1.968792E38f
+
+    sget-object v3, LX/L3R;->A02:LX/L3R;
+
+    const-string v2, "ADMINS"
+
+    const/4 v1, 0x1
+
+    new-instance v0, LX/L5p;
+
+    invoke-direct {v0, v3, v2, v1, v4}, LX/L5p;-><init>(LX/L3R;Ljava/lang/String;II)V
+
+    sput-object v0, LX/L5p;->A02:LX/L5p;
+
+    filled-new-array {v5, v0}, [LX/L5p;
+
+    move-result-object v0
+
+    sput-object v0, LX/L5p;->A01:[LX/L5p;
+
+    invoke-static {v0}, LX/3BA;->A00([Ljava/lang/Enum;)LX/3BA;
+
+    move-result-object v0
+
+    sput-object v0, LX/L5p;->A00:Lkotlin/enums/EnumEntries;
+
+    return-void
+.end method
+
+.method public constructor <init>(LX/L3R;Ljava/lang/String;II)V
+    .locals 0
+
+    invoke-direct {p0, p2, p3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    iput p4, p0, LX/L5p;->titleResId:I
+
+    iput-object p1, p0, LX/L5p;->contactRowsType:LX/L3R;
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LX/L5p;
+    .locals 1
+
+    const-class v0, LX/L5p;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object v0
+
+    check-cast v0, LX/L5p;
+
+    return-object v0
+.end method
+
+.method public static values()[LX/L5p;
+    .locals 1
+
+    sget-object v0, LX/L5p;->A01:[LX/L5p;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LX/L5p;
+
+    return-object v0
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0f25" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190037" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable.3/msgr_camera_processing_view_background" android:paddingLeft="20.0dip" android:paddingTop="10.0dip" android:paddingRight="20.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:paddingRight="15.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" style="@style.2/APKTOOL_DUMMYVAL_0x7f2101f4" />
+        <com.facebook.resources.ui.FbTextView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" />
+    </LinearLayout>
+</com.facebook.resources.ui.FbFrameLayout>

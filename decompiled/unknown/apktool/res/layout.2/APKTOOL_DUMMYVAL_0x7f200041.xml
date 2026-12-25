@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.widget.CustomFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0086" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0087" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0085" android:clipChildren="false" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f20003f" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0a82" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0cfc" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.facebook.messaging.rtc.incall.impl.notification.NotificationView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0d09" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ViewStub android:layout_gravity="top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0378" android:layout="@layout.2/APKTOOL_DUMMYVAL_0x7f2000df" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="50.0dip" android:layout_marginRight="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    </com.facebook.resources.ui.FbFrameLayout>
+</com.facebook.widget.CustomFrameLayout>

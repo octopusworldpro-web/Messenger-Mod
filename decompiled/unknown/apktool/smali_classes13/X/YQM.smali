@@ -1,0 +1,100 @@
+.class public final LX/YQM;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# static fields
+.field public static final __redex_internal_original_name:Ljava/lang/String; = "CDSBloksBottomSheetController$openFullScreen$1"
+
+
+# instance fields
+.field public final synthetic A00:LX/0B9;
+
+.field public final synthetic A01:Landroidx/fragment/app/FragmentActivity;
+
+.field public final synthetic A02:LX/YiY;
+
+.field public final synthetic A03:Lcom/instagram/common/bloks/BloksParseResult;
+
+.field public final synthetic A04:LX/YbW;
+
+.field public final synthetic A05:LX/W0x;
+
+.field public final synthetic A06:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(LX/0B9;Landroidx/fragment/app/FragmentActivity;LX/YiY;Lcom/instagram/common/bloks/BloksParseResult;LX/YbW;LX/W0x;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, LX/YQM;->A00:LX/0B9;
+
+    iput-object p2, p0, LX/YQM;->A01:Landroidx/fragment/app/FragmentActivity;
+
+    iput-object p7, p0, LX/YQM;->A06:Ljava/lang/String;
+
+    iput-object p3, p0, LX/YQM;->A02:LX/YiY;
+
+    iput-object p5, p0, LX/YQM;->A04:LX/YbW;
+
+    iput-object p4, p0, LX/YQM;->A03:Lcom/instagram/common/bloks/BloksParseResult;
+
+    iput-object p6, p0, LX/YQM;->A05:LX/W0x;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 9
+
+    iget-object v1, p0, LX/YQM;->A00:LX/0B9;
+
+    check-cast v1, LX/YgQ;
+
+    invoke-interface {v1}, LX/YgQ;->BK0()LX/Yob;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/VyU;->A01(LX/Yob;)LX/VxZ;
+
+    move-result-object v5
+
+    iget-object v3, p0, LX/YQM;->A01:Landroidx/fragment/app/FragmentActivity;
+
+    iget-object v8, p0, LX/YQM;->A06:Ljava/lang/String;
+
+    iget-object v4, p0, LX/YQM;->A02:LX/YiY;
+
+    iget-object v7, p0, LX/YQM;->A04:LX/YbW;
+
+    iget-object v6, p0, LX/YQM;->A03:Lcom/instagram/common/bloks/BloksParseResult;
+
+    invoke-static/range {v3 .. v8}, LX/VyU;->A02(Landroid/content/Context;LX/YiY;LX/VxZ;Lcom/instagram/common/bloks/BloksParseResult;LX/YbW;Ljava/lang/String;)LX/Yik;
+
+    move-result-object v3
+
+    invoke-interface {v1}, LX/YgQ;->BK0()LX/Yob;
+
+    move-result-object v2
+
+    iget-object v1, p0, LX/YQM;->A05:LX/W0x;
+
+    invoke-static {v4}, LX/VyU;->A00(LX/YiY;)LX/YBB;
+
+    move-result-object v0
+
+    invoke-static {v0, v1}, LX/VyX;->A00(LX/Yeq;LX/W0w;)LX/VxX;
+
+    move-result-object v0
+
+    invoke-interface {v2, v3, v0}, LX/YiD;->FrQ(LX/Yik;LX/VxX;)V
+
+    return-void
+.end method

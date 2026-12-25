@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <view android:id="@id/APKTOOL_DUMMYVAL_0x7f0b094a" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f19002e" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/APKTOOL_DUMMYVAL_0x7f0b0318" android:layout_alignParentTop="true" android:contentDescription="@null" class="com.facebook.messaging.camerautil.CropImageView" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0318" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f190238" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:showDividers="middle">
+            <com.facebook.resources.ui.FbButton android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900b4" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0609" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" android:layout_weight="1.0" android:layout_alignParentRight="true" />
+            <com.facebook.resources.ui.FbButton android:textColor="@color.2/APKTOOL_DUMMYVAL_0x7f1900b4" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1079" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" android:layout_weight="1.0" android:layout_alignParentLeft="true" />
+            <View android:layout_gravity="left" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b1374" android:background="@color.2/APKTOOL_DUMMYVAL_0x7f1900c4" android:layout_width="@dimen/APKTOOL_DUMMYVAL_0x7f07002f" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </com.facebook.ui.compat.fbrelativelayout.FbRelativeLayout>
+</FrameLayout>

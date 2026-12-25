@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fbui="http://schemas.android.com/apk/res-auto">
+    <com.facebook.resources.ui.FbFrameLayout android:layout_gravity="start" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="8.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.facebook.fbui.widget.layout.ImageBlockLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073b" android:background="@drawable.3/fb_entry_point_tooltip_background" android:paddingLeft="10.0dip" android:paddingTop="4.0dip" android:paddingRight="10.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" fbui:APKTOOL_DUMMYVAL_0x7f040d0a="APKTOOL_DUMMYVAL_0x7f0b03b7">
+            <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0715" android:layout_width="24.0dip" android:layout_height="24.0dip" android:scaleType="fitCenter" fbui:APKTOOL_DUMMYVAL_0x7f040812="true" />
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0741" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.facebook.resources.ui.FbTextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073d" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </com.facebook.fbui.widget.layout.ImageBlockLayout>
+    </com.facebook.resources.ui.FbFrameLayout>
+    <ImageView android:layout_gravity="top" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073f" android:visibility="invisible" android:layout_width="24.0dip" android:layout_height="8.0dip" android:src="@drawable.3/fb_entry_point_tooltip_nub_below" />
+    <ImageView android:layout_gravity="bottom" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b073e" android:visibility="invisible" android:layout_width="24.0dip" android:layout_height="10.0dip" android:src="@drawable.3/fb_entry_point_tooltip_nub_above" />
+</com.facebook.resources.ui.FbFrameLayout>

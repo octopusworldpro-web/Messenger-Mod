@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0094" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.meta.metaai.aistudio.immersivethread.view.NetworkImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0974" android:layout_width="fill_parent" android:layout_height="fill_parent" app:APKTOOL_DUMMYVAL_0x7f04010a="AiBotImmersiveActiveFragment" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b008c" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ProgressBar android:id="@id/APKTOOL_DUMMYVAL_0x7f0b008d" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0407d4="APKTOOL_DUMMYVAL_0x7f0b0de6" app:APKTOOL_DUMMYVAL_0x7f0407f2="APKTOOL_DUMMYVAL_0x7f0b0de6" style="?android:progressBarStyle" />
+        <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b008b" android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a0010" app:APKTOOL_DUMMYVAL_0x7f0407f2="APKTOOL_DUMMYVAL_0x7f0b0de6" />
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0089" android:layout_width="fill_parent" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0407d4="APKTOOL_DUMMYVAL_0x7f0b0de6" />
+        <com.facebook.resources.ui.FbFrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b008a" android:layout_width="fill_parent" android:layout_height="0.0dip" app:APKTOOL_DUMMYVAL_0x7f0407d5="@id/APKTOOL_DUMMYVAL_0x7f0b0089" app:APKTOOL_DUMMYVAL_0x7f0407f1="@id/APKTOOL_DUMMYVAL_0x7f0b008b">
+            <com.facebook.litho.LithoView android:id="@id/APKTOOL_DUMMYVAL_0x7f0b105b" android:layout_width="fill_parent" android:layout_height="fill_parent" android:elevation="1.0dip" />
+        </com.facebook.resources.ui.FbFrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.resources.ui.FbFrameLayout>

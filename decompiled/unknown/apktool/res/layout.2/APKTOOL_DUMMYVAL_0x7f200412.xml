@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="@integer/APKTOOL_DUMMYVAL_0x7f0c0023" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/APKTOOL_DUMMYVAL_0x7f0e000e" />
+    <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c9d" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/APKTOOL_DUMMYVAL_0x7f0b0c9c" android:paddingLeft="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingRight="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingBottom="@dimen/APKTOOL_DUMMYVAL_0x7f070042" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:paddingStart="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" android:paddingEnd="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a001b" />
+        <include android:layout_width="fill_parent" android:layout_height="@dimen.2/APKTOOL_DUMMYVAL_0x7f1a003c" layout="@layout.2/APKTOOL_DUMMYVAL_0x7f200411" />
+    </LinearLayout>
+</LinearLayout>
