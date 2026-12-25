@@ -86,7 +86,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p jadx-source/messenger
-          jadx --show-bad-code --comments-level info -d jadx-source/messenger input/messenger.apk
+          jadx --no-res --show-bad-code --comments-level info -d jadx-source/messenger input/messenger.apk
           test -d jadx-source/messenger/sources
 
       - name: Generate APK metadata and file inventory
